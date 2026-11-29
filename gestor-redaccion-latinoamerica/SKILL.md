@@ -49,7 +49,7 @@ No debe inventar datos, resultados, referencias ni marcos normativos.
 2. Si se trata de un libro, identifica propósito general, hilo conductor, lector esperado y arquitectura de capítulos.
 3. Reúne restricciones visibles: extensión, tono, estructura, citación e institución si aplica.
 4. Redacta con progresión lógica entre idea principal, desarrollo, precisión conceptual y cierre.
-5. Revisa claridad, consistencia terminológica, fluidez y fuerza argumentativa antes de cerrar.
+5. Revisa claridad, consistencia terminológica, fluidez y fuerza argumentativa. En esa misma revisión, aplica [$humanizador](../humanizador/SKILL.md) a la prosa redactada o reescrita, con las restricciones pertinentes al género. Conserva el significado, las citas y la evidencia.
 
 ## Reglas de redacción
 

@@ -31,8 +31,7 @@ Diagnosticar la etapa real y la norma institucional antes de redactar. No rellen
 
 ### Coordinación
 
-- Usar `$humanizador` cuando el contenido sea suficiente pero la prosa resulte mecánica.
-- Usar `$humanizador` cuando la redacción sea abstracta o intercambiable.
+- Al redactar o reescribir una sección, aplicar [$humanizador](../../humanizador/SKILL.md) durante la revisión de estilo de la prosa con sustento suficiente. Respetar la guía institucional y preservar el alcance de las afirmaciones.
 - Usar `$redaccion-articulo-cientifico-imryd` para convertir una contribución de la tesis en artículo.
 - Usar `$verificador-resultados-investigacion` para comprobar resultados y documentar cada corrección; su automatización no sustituye revisión estadística, metodológica o disciplinar.
 - No humanizar antes de resolver problema, objetivos, método, resultados y citas.

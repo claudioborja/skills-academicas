@@ -27,7 +27,7 @@ Este skill organiza literatura y pensamiento previo en una estructura analítica
 3. Si se van a incorporar nuevas fuentes, coordina con `$gestor-referencias-academicas` y exige el filtro `$filtro-editoriales-depredadoras` antes de aceptar revistas o editoriales.
 4. Distingue conceptos base, discusiones y vacíos.
 5. Organiza la sección en bloques con lógica analítica.
-6. Redacta transiciones y síntesis que conecten literatura y problema.
+6. Redacta transiciones y síntesis que conecten literatura y problema. Aplica [$humanizador](../humanizador/SKILL.md) en la revisión de esos pasajes y conserva la atribución, las citas y los matices de cada fuente.
 
 ## Validación final
 

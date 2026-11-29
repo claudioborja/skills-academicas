@@ -24,7 +24,7 @@ Reutilizar el registro de capítulos y decisiones según [producción editorial 
 2. Compara capítulos en voz, tono, terminología y nivel de desarrollo.
 3. Compara extensión total y por sección, mediana de palabras por párrafo, densidad conceptual y rachas de párrafos breves.
 4. Distingue repetición verbal de recapitulación funcional; detecta vacíos, compresión excesiva y rupturas de continuidad.
-5. Ajusta aperturas, cierres y enlaces entre capítulos mediante recurrencia conceptual, no conectores rituales.
+5. Ajusta aperturas, cierres y enlaces entre capítulos mediante recurrencia conceptual. Si el encargo incluye reescritura, revisa solo los pasajes modificados con [$humanizador](../humanizador/SKILL.md) y conserva su función en la obra.
 6. Uniforma profundidad y función de cada bloque sin forzar tamaños idénticos.
 7. Si la obra fue humanizada, contrasta con la versión anterior y recupera explicaciones, evidencia, matices o implicaciones eliminados por una edición demasiado reductora.
 8. Audita la continuidad alrededor de tablas y figuras. Cada recurso debe tener una llamada previa y, después de su nota, un párrafo sustantivo que interprete relaciones, consecuencias o límites y enlace con el argumento siguiente.

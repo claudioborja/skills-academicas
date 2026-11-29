@@ -60,7 +60,7 @@ Usar `$gestor-tablas-figuras-pies` cuando:
 
 ## Humanización Y Estilo
 
-Usar `$humanizador` cuando el manuscrito esté científicamente armado pero suene mecánico, repetitivo o demasiado genérico. Proteger siempre citas, DOI, datos, tablas, nombres de instrumentos y resultados numéricos.
+Aplicar [$humanizador](../../humanizador/SKILL.md) a la prosa redactada o reescrita durante la revisión de estilo. Si el manuscrito existente presenta prosa mecánica, repetitiva o genérica, centrar la intervención en esos pasajes. Proteger siempre citas, DOI, datos, tablas, nombres de instrumentos y resultados numéricos.
 
 ## Respuesta A Revisores
 

@@ -26,7 +26,8 @@ Este skill condensa obras extensas en piezas breves y de alta densidad informati
 1. Identifica tema, propósito, método y aporte principal.
 2. Reduce el contenido a lo esencial sin trivializarlo.
 3. Redacta resumen o abstract con economía expresiva.
-4. Selecciona palabras clave representativas y no redundantes.
+4. Revisa la prosa del resumen o abstract con [$humanizador](../../humanizador/SKILL.md). Conserva el límite de palabras, la estructura exigida y la correspondencia con el manuscrito.
+5. Selecciona palabras clave representativas y no redundantes.
 
 ### Validación final
 

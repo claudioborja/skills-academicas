@@ -49,7 +49,7 @@ Si el usuario pide citas, bibliografía o normas de revista:
    - Resultados: hallazgos ordenados por pregunta/objetivo, tablas/figuras y datos sin interpretación excesiva.
    - Discusión: interpretación, comparación con literatura, contribución, implicaciones, limitaciones y futuras líneas.
 6. Revisar resumen, título y palabras clave al final, no al inicio, salvo que el usuario pida un esquema preliminar.
-7. Coordinar citas, tablas, figuras, estilo y respuesta a revisores con las skills correspondientes.
+7. Coordinar citas, tablas, figuras, estilo y respuesta a revisores con las skills correspondientes. Al redactar o reescribir prosa, aplicar [$humanizador](../../humanizador/SKILL.md) en la revisión de los pasajes ya respaldados por la evidencia. Conservar las convenciones IMRyD, los resultados y el alcance de las afirmaciones.
 8. Cerrar con checklist de envío y riesgos pendientes.
 
 ### Criterios De Calidad

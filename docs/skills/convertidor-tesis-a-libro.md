@@ -54,7 +54,7 @@ Para DOCX, PDF, HTML o manuscritos extensos, usar primero `$preprocesador-docume
 10. Reubicar metodología, resultados y anexos según su utilidad, sin aislar los datos en un único capítulo cuando sostienen argumentos posteriores.
 11. Resolver antes de publicar los permisos, confidencialidad, datos personales y atribuciones pendientes.
 12. Reescribir introducciones y transiciones para lector de libro.
-13. Aplicar continuidad, humanización académica y corrección final.
+13. Revisar la continuidad del libro y aplicar [$humanizador](../../humanizador/SKILL.md) a la prosa adaptada. Conservar el argumento y el respaldo de las afirmaciones antes de la corrección final.
 14. Preparar preliminares y cierre editorial.
 15. Entregar el libro a `$gestor-control-editorial-libros` cuando deba seleccionarse el front matter, documentarse la admisibilidad o prepublicación, o aplicarse un perfil BKCI declarado. No asumir que una tesis convertida usa obra completa: confirmar si los capítulos tienen autoría y citabilidad independientes.
 
