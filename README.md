@@ -74,7 +74,7 @@ El [catálogo completo](docs/skills/README.md) agrupa las especialidades por flu
 | Skill | Función principal |
 | --- | --- |
 | [`gestor-redaccion-latinoamerica`](docs/skills/gestor-redaccion-latinoamerica.md) | Redacta y reescribe en español académico latinoamericano. |
-| [`humanizador`](docs/skills/humanizador.md) | Recupera una voz definida sin alterar evidencia protegida. |
+| [`humanizador`](docs/skills/humanizador.md) | Revisa la naturalidad, la continuidad y la voz de la prosa durante la revisión de estilo. |
 | [`writing-prohibitions`](docs/skills/writing-prohibitions.md) | Reúne restricciones editoriales generales y de ficción. |
 | [`nonfiction-writing-prohibitions`](docs/skills/nonfiction-writing-prohibitions.md) | Reúne restricciones editoriales para no ficción. |
 | [`correccion-estilo-ortotipografica`](docs/skills/correccion-estilo-ortotipografica.md) | Corrige lengua, ortotipografía y uniformidad editorial. |
@@ -82,6 +82,8 @@ El [catálogo completo](docs/skills/README.md) agrupa las especialidades por flu
 | [`normalizador-terminologia-glosario`](docs/skills/normalizador-terminologia-glosario.md) | Uniforma términos, siglas, categorías y glosarios. |
 | [`revisor-resumen-abstract-palabras-clave`](docs/skills/revisor-resumen-abstract-palabras-clave.md) | Prepara resúmenes, abstracts, sinopsis y palabras clave. |
 | [`respondedor-observaciones-academicas`](docs/skills/respondedor-observaciones-academicas.md) | Convierte observaciones en respuestas y cambios trazables. |
+
+Las skills de redacción integran `$humanizador` al revisar la prosa que redactan o reescriben. Para pulir un borrador existente, invoca `$humanizador` directamente. Si tienes una invocación guardada con `$humanizar-redaccion-academica`, actualízala a `$humanizador`. [Flujo de redacción y revisión](docs/orquestador.md#flujo-de-decisión).
 
 ### Recursos técnicos y visuales
 

@@ -35,7 +35,7 @@ El [mapa de responsabilidades](../editor-en-jefe/references/mapa-responsabilidad
 1. **Situar el producto.** Distinguir tesis, libro, artículo y revisión sistemática. En revisiones, separar Kitchenham de PRISMA y, para PRISMA, declarar además el método de conducción.
 2. **Preparar los insumos.** Preprocesar documentos largos o crear inventarios mecánicos cuando reduzca lectura innecesaria.
 3. **Planificar.** Definir arquitectura y entregables sin imponer la estructura de un libro a otros productos.
-4. **Investigar y redactar.** Reutilizar evidencia trazable vigente y desarrollar capítulos completos con revisión integrada de respaldo, argumento y estilo.
+4. **Investigar y redactar.** Reutilizar evidencia trazable vigente y desarrollar capítulos completos con revisión integrada de respaldo, argumento y estilo. Aplicar `$humanizador` a la prosa redactada o reescrita que ya cuente con sustento. [Guía del humanizador](skills/humanizador.md).
 5. **Revisar el conjunto.** Verificar los resultados comprobables con [`verificador-resultados-investigacion`](../verificador-resultados-investigacion/SKILL.md), resolver o declarar hallazgos y reabrir discusión/conclusiones cuando cambien los datos. Comprobar continuidad, terminología, referencias, ecuaciones y recursos visuales; la revisión local no sustituye la global. Resolver contribuciones y autoría con la política aplicable antes del cierre.
 6. **Cerrar.** En libros, aplicar [`gestor-control-editorial-libros`](skills/gestor-control-editorial-libros.md) cuando deban documentarse admisibilidad, front matter, preparación BKCI o autorización prepublicación. Si el libro requiere dirección visual profesional, diseñarlo con `disenador-maquetador-word`; después comprobar requisitos y entrega con `maquetacion-academica-preentrega`. Validar el OOXML y realizar la inspección visual final en Microsoft Word u otro motor autorizado; no usar LibreOffice. Mantener controles y pendientes fuera de la obra. Si hay bloqueos, identificarla como borrador.
 7. **Responder observaciones.** Abrir una ronda trazable sin rehacer fases que no fueron afectadas.
@@ -43,6 +43,7 @@ El [mapa de responsabilidades](../editor-en-jefe/references/mapa-responsabilidad
 ## Reglas operativas
 
 - La instrucción del usuario delimita la intervención: diagnosticar no autoriza reescribir.
+- Aplicar los criterios de estilo según el género y las convenciones de la disciplina o publicación. Reservar las restricciones narrativas para pasajes de ficción y volver sobre la prosa solo si quedan problemas concretos de voz o naturalidad. [Restricciones generales y narrativas](skills/writing-prohibitions.md) y [restricciones de no ficción](skills/nonfiction-writing-prohibitions.md).
 - Citas, datos, DOI, fórmulas, tablas, código y transcripciones son contenido protegido.
 - Los scripts producen señales e inventarios; no certifican coherencia científica ni suficiencia de evidencia.
 - [`verificador-resultados-investigacion`](../verificador-resultados-investigacion/SKILL.md) separa control mecánico, revisión metodológica e interpretación; conserva fuentes y deja un informe individual por hallazgo antes de cualquier corrección autorizada.

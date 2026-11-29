@@ -18,7 +18,11 @@ Esta documentación tiene tres niveles:
 | Revisión Kitchenham | [`revision-sistematica-kitchenham`](skills/revision-sistematica-kitchenham.md) |
 | Reporte PRISMA | [`revision-sistematica-prisma`](skills/revision-sistematica-prisma.md) |
 | Verificar resultados antes de publicarlos | [`verificador-resultados-investigacion`](skills/verificador-resultados-investigacion.md) |
+| Redactar o reescribir prosa académica | [`gestor-redaccion-latinoamerica`](skills/gestor-redaccion-latinoamerica.md) |
+| Pulir la voz o la fluidez de un borrador | [`humanizador`](skills/humanizador.md) |
 | Diseñar y entregar un libro Word editable | [`disenador-maquetador-word`](skills/disenador-maquetador-word.md) → [`maquetacion-academica-preentrega`](skills/maquetacion-academica-preentrega.md) |
+
+Durante la revisión de estilo, `$humanizador` selecciona las restricciones pertinentes al género y preserva las citas, los datos y el significado del manuscrito. [Restricciones generales y narrativas](skills/writing-prohibitions.md) y [restricciones de no ficción](skills/nonfiction-writing-prohibitions.md).
 
 ## Guías transversales
 
