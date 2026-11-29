@@ -64,7 +64,7 @@ class PipelineSafetyTests(unittest.TestCase):
             self.assertEqual(result.returncode,0,result.stderr)
 
     def test_profile_pipeline_refuses_collision_without_partial_reports(self):
-        sys.path.insert(0,str(ROOT/'humanizar-redaccion-academica/scripts'))
+        sys.path.insert(0,str(ROOT/'humanizador/scripts'))
         import perfilar_y_comparar_estilo as pipeline
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

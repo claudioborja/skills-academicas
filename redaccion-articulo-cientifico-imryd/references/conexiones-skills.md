@@ -60,7 +60,7 @@ Usar `$gestor-tablas-figuras-pies` cuando:
 
 ## Humanización Y Estilo
 
-Usar `$humanizar-redaccion-academica` cuando el manuscrito esté científicamente armado pero suene mecánico, repetitivo o demasiado genérico. Proteger siempre citas, DOI, datos, tablas, nombres de instrumentos y resultados numéricos.
+Usar `$humanizador` cuando el manuscrito esté científicamente armado pero suene mecánico, repetitivo o demasiado genérico. Proteger siempre citas, DOI, datos, tablas, nombres de instrumentos y resultados numéricos.
 
 ## Respuesta A Revisores
 

@@ -1,11 +1,18 @@
 ---
-name: humanizar-redaccion-academica
+name: humanizador
 description: Revisa prosa académica genérica, mecánica o fragmentada y la alinea con una voz definida, preservando evidencia, citas y desarrollo. Usar para desgenericar, recuperar continuidad o extraer y comparar perfiles de estilo; no sustituye la redacción de resultados ni la corrección ortográfica final.
 ---
 
-# Humanizar Redacción Académica
+# Humanizador
 
 Los generadores de informes y perfiles exigen `--overwrite` para reemplazar salidas existentes, nunca entradas. Requieren `editor-en-jefe/scripts/archivos_seguros.py`, también en ejecución directa. Consultar [protección y límites de escritura](../editor-en-jefe/references/portabilidad.md#protección-de-informes).
+
+## Restricciones editoriales
+
+- En cada revisión o reescritura de prosa, consultar [Writing Prohibitions](../writing-prohibitions/SKILL.md) para los criterios conceptuales y editoriales que correspondan al género. Aplicar las restricciones narrativas únicamente a pasajes de ficción.
+- Para prosa de no ficción, consultar también [Nonfiction Writing Prohibitions](../nonfiction-writing-prohibitions/SKILL.md). Aplicar las restricciones compatibles con las convenciones del género, la disciplina y la publicación.
+
+Si el texto combina géneros, aplicar los criterios a cada pasaje según su función. Preservar los hechos, las citas, el significado, la precisión conceptual y las explicaciones necesarias para el rigor académico.
 
 ## Modos
 
@@ -47,7 +54,7 @@ Consultar [la guía de ejecución](../editor-en-jefe/references/portabilidad.md)
 Ejemplo:
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py humanizar-redaccion-academica/scripts/analizar_marcas_ia.py "ruta/editado.md" --baseline "ruta/original.md" --json
+python skills/editor-en-jefe/scripts/ejecutar.py humanizador/scripts/analizar_marcas_ia.py "ruta/editado.md" --baseline "ruta/original.md" --json
 ```
 
 ## Evidencia y reportes

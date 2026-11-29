@@ -17,7 +17,7 @@ Reducir consumo de tokens delegando tareas mecanicas a scripts locales: conversi
 | `auditor-documental-academico` | `inventariar_documento.py`, `inventariar_tablas_figuras.py`, `auditar_terminologia.py`, `check_preentrega.py`, `analizar_repeticiones.py` | Inventaria estructura, tablas, figuras, terminos, preentrega y repeticiones. |
 | `auditor-articulo-imryd` | `auditar_imryd.py`, `matriz_objetivo_metodo_resultados.py`, `check_envio_revista.py` | Audita estructura IMRyD, alineacion y checklist de envio a revista. |
 | `maquetacion-academica-preentrega` | `markdown_a_txt_final.py` | Convierte entregas finales Markdown a TXT limpio sin marcas de estilo; para libros produce `libro_completo.txt`. |
-| `humanizar-redaccion-academica` | `analizar_marcas_ia.py`, `analizar_reporte_compilatio.py`, `documento_a_perfil_estilo.py`, `comparar_con_perfil_estilo.py`, `perfilar_y_comparar_estilo.py` | Detecta marcas mecanicas, interpreta reportes de similitud/IA, extrae perfil de estilo desde PDF/DOCX/MD/TXT/HTML, guarda cada estilo en `styles/<nombre>` dentro del skill y compara borradores contra la voz objetivo sin alterar citas o fuentes. |
+| `humanizador` | `analizar_marcas_ia.py`, `analizar_reporte_compilatio.py`, `documento_a_perfil_estilo.py`, `comparar_con_perfil_estilo.py`, `perfilar_y_comparar_estilo.py` | Detecta marcas mecanicas, interpreta reportes de similitud/IA, extrae perfil de estilo desde PDF/DOCX/MD/TXT/HTML, guarda cada estilo en `styles/<nombre>` dentro del skill y compara borradores contra la voz objetivo sin alterar citas o fuentes. |
 | `explorador-temas-articulos` | `generar_protocolo_revision.py`, `cribar_fuentes_revision.py`, `clasificar_literatura.py`, `matriz_estado_arte.py`, `proponer_temas.py`, `seleccionar_metodologia.py`, `tabular_visualizar.py` | Prepara borradores de protocolo, cadenas, deduplicación y conteos preliminares; clasifica literatura, detecta vacíos, orienta guías y genera tablas/gráficos. No certifica PRISMA. |
 | `revision-sistematica-prisma` | `auditar_prisma.py` | Audita la aritmética de rutas del flujo PRISMA 2020 y la cobertura documentada de sus 42 subítems; no certifica rigor científico. |
 | `verificador-resultados-investigacion` | `verificar_resultados.py` | Reproduce porcentajes, sumas, medias, totales y controles de consistencia declarados; genera informe consolidado e informes individuales sin modificar fuentes. No certifica diseño ni interpretación. |
@@ -35,7 +35,7 @@ Reducir consumo de tokens delegando tareas mecanicas a scripts locales: conversi
 5. Si hay resultados comprobables o contradictorios: usar `$verificador-resultados-investigacion` antes de fijar discusión y conclusiones.
 6. Si el producto sera articulo cientifico: usar `$auditor-articulo-imryd` y luego `$redaccion-articulo-cientifico-imryd`.
 7. Si deben declararse contribuciones, evaluar autoría o exportar roles: usar `$gestor-contribuciones-autoria`.
-8. Si hay que reducir prosa mecanica o alinear una voz con documentos modelo: usar `$humanizar-redaccion-academica`.
+8. Si hay que reducir prosa mecanica o alinear una voz con documentos modelo: usar `$humanizador`.
 9. Si hay libro o manuscrito final en Markdown: usar `$maquetacion-academica-preentrega` para generar `.txt` limpio.
 10. Si hay observaciones: usar `$respondedor-observaciones-academicas`.
 

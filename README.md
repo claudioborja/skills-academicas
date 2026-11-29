@@ -2,7 +2,7 @@
 
 Colección de trabajo editorial, coordinada por **Editor en jefe** (`$editor-en-jefe`).
 
-Colección de 34 skills coordinadas para planificar, investigar, redactar, revisar, diseñar y entregar tesis, libros, artículos científicos y revisiones sistemáticas. Incluye automatización reproducible para documentos, referencias, imágenes, ecuaciones, tablas, verificación de resultados, contribuciones y autoría, control editorial de libros, diseño profesional en Word, formato APA 7, IEEE y control de preentrega.
+Colección de 36 skills coordinadas para planificar, investigar, redactar, revisar, diseñar y entregar tesis, libros, artículos científicos y revisiones sistemáticas. Incluye automatización reproducible para documentos, referencias, imágenes, ecuaciones, tablas, verificación de resultados, contribuciones y autoría, control editorial de libros, diseño profesional en Word, formato APA 7, IEEE y control de preentrega.
 
 La colección está diseñada para trabajar de dos maneras:
 
@@ -74,7 +74,9 @@ El [catálogo completo](docs/skills/README.md) agrupa las especialidades por flu
 | Skill | Función principal |
 | --- | --- |
 | [`gestor-redaccion-latinoamerica`](docs/skills/gestor-redaccion-latinoamerica.md) | Redacta y reescribe en español académico latinoamericano. |
-| [`humanizar-redaccion-academica`](docs/skills/humanizar-redaccion-academica.md) | Recupera una voz definida sin alterar evidencia protegida. |
+| [`humanizador`](docs/skills/humanizador.md) | Recupera una voz definida sin alterar evidencia protegida. |
+| [`writing-prohibitions`](docs/skills/writing-prohibitions.md) | Reúne restricciones editoriales generales y de ficción. |
+| [`nonfiction-writing-prohibitions`](docs/skills/nonfiction-writing-prohibitions.md) | Reúne restricciones editoriales para no ficción. |
 | [`correccion-estilo-ortotipografica`](docs/skills/correccion-estilo-ortotipografica.md) | Corrige lengua, ortotipografía y uniformidad editorial. |
 | [`auditor-coherencia-argumentativa`](docs/skills/auditor-coherencia-argumentativa.md) | Revisa tesis, lógica, transiciones y conclusiones. |
 | [`normalizador-terminologia-glosario`](docs/skills/normalizador-terminologia-glosario.md) | Uniforma términos, siglas, categorías y glosarios. |

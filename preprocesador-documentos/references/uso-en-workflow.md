@@ -12,7 +12,7 @@ Después activar la skill especializada según el resultado:
 - tesis o marcas universitarias: `$convertidor-tesis-a-libro`;
 - artículo IMRyD/IMRAD: `$redaccion-articulo-cientifico-imryd`;
 - citas y referencias: `$gestor-referencias-academicas`;
-- prosa mecánica o genérica: `$humanizar-redaccion-academica`;
+- prosa mecánica o genérica: `$humanizador`;
 - tablas/figuras: `$gestor-tablas-figuras-pies`;
 - cierre formal: `$maquetacion-academica-preentrega`.
 

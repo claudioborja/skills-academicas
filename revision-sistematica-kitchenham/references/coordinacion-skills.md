@@ -19,7 +19,7 @@ Kitchenham gobierna el método. Activar otras skills solo por necesidad técnica
 | Resumen | `$revisor-resumen-abstract-palabras-clave` | Redactar al finalizar | No anticipar resultados |
 | Lógica | `$auditor-coherencia-argumentativa` | Auditar pregunta-evidencia-conclusión | No reescribir datos |
 | Estilo | `$correccion-estilo-ortotipografica` | Corrección final | Ejecutar al cierre |
-| Naturalidad | `$humanizar-redaccion-academica` | Mejorar prosa propia | Proteger citas y resultados |
+| Naturalidad | `$humanizador` | Mejorar prosa propia | Proteger citas y resultados |
 | Entrega | `$maquetacion-academica-preentrega` | Limpieza formal | No adelantar |
 | Revisores | `$respondedor-observaciones-academicas` | Matriz de respuestas | Conservar trazabilidad |
 

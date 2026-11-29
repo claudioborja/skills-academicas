@@ -8,7 +8,7 @@ import contextlib
 import io
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT/'humanizar-redaccion-academica/scripts'))
+sys.path.insert(0, str(ROOT/'humanizador/scripts'))
 import documento_a_perfil_estilo as profiler
 
 
@@ -52,10 +52,10 @@ class RemainingReportsTests(unittest.TestCase):
             ('automatizador-referencias/scripts/inventario_fuentes.py', [str(source)], [source]),
             ('filtro-editoriales-depredadoras/scripts/check_editorial_risk.py', ['--file',str(source)], [source]),
             ('explorador-temas-articulos/scripts/generar_protocolo_revision.py', ['--topic','Educación'], []),
-            ('humanizar-redaccion-academica/scripts/comparar_con_perfil_estilo.py', [str(source),'--profile',str(profile)], [source,profile]),
-            ('humanizar-redaccion-academica/scripts/analizar_reporte_compilatio.py', [str(pdf)], [pdf]),
-            ('humanizar-redaccion-academica/scripts/resumir_alertas_respaldo_citas.py', [str(source)], [source]),
-            ('humanizar-redaccion-academica/scripts/auditar_respaldo_citas_pdf.py', [str(folder),'--book',str(source),'--manifest',str(manifest)], [source,manifest]),
+            ('humanizador/scripts/comparar_con_perfil_estilo.py', [str(source),'--profile',str(profile)], [source,profile]),
+            ('humanizador/scripts/analizar_reporte_compilatio.py', [str(pdf)], [pdf]),
+            ('humanizador/scripts/resumir_alertas_respaldo_citas.py', [str(source)], [source]),
+            ('humanizador/scripts/auditar_respaldo_citas_pdf.py', [str(folder),'--book',str(source),'--manifest',str(manifest)], [source,manifest]),
             ('gestor-tablas-figuras-pies/scripts/exportar_tablas_html.py', [str(source)], [source]),
         ]
 

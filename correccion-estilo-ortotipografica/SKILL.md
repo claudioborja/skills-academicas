@@ -7,7 +7,7 @@ description: Úsalo cuando el usuario necesite revisar, corregir o pulir un text
 
 ## Objetivo
 
-Esta es la capa de corrección final. Conservar el alcance pedido; derivar desarrollo de contenido a `$gestor-redaccion-latinoamerica` y ajustes sustanciales de voz o genericidad a `$humanizar-redaccion-academica`, sin reescribir el fondo por rutina.
+Esta es la capa de corrección final. Conservar el alcance pedido; derivar desarrollo de contenido a `$gestor-redaccion-latinoamerica` y ajustes sustanciales de voz o genericidad a `$humanizador`, sin reescribir el fondo por rutina.
 
 Este skill mejora un texto ya redactado mediante una intervención editorial cuidadosa. Corrige errores ortográficos y ortotipográficos, mejora el estilo cuando hace falta y preserva, en la medida de lo posible, la intención, el tono y la voz del autor.
 

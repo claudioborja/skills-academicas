@@ -12,7 +12,7 @@ Usa $gestor-redaccion-latinoamerica para redactar o reescribir este texto en esp
 
 ### Objetivo
 
-Responsabilidad principal: redactar y desarrollar contenido con la evidencia disponible. Si el contenido ya está resuelto y solo se busca desgenericar o ajustar voz, usar `$humanizar-redaccion-academica`; para limpieza ortográfica y ortotipográfica final, usar `$correccion-estilo-ortotipografica`. No encadenar las tres intervenciones sin una necesidad concreta.
+Responsabilidad principal: redactar y desarrollar contenido con la evidencia disponible. Si el contenido ya está resuelto y solo se busca desgenericar o ajustar voz, usar `$humanizador`; para limpieza ortográfica y ortotipográfica final, usar `$correccion-estilo-ortotipografica`. No encadenar las tres intervenciones sin una necesidad concreta.
 
 Este skill produce y mejora textos en español neutro latinoamericano con un estándar alto de claridad, rigor y naturalidad. Su prioridad es que el resultado suene humano, sobrio, intelectualmente sólido y libre de muletillas, conectores prefabricados y cadencias reconocibles de escritura automática.
 

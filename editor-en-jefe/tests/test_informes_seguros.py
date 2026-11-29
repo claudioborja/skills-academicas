@@ -16,7 +16,7 @@ SCRIPTS = [
     'explorador-temas-articulos/scripts/proponer_temas.py',
     'explorador-temas-articulos/scripts/seleccionar_metodologia.py',
     'explorador-temas-articulos/scripts/cribar_fuentes_revision.py',
-    'humanizar-redaccion-academica/scripts/documento_a_perfil_estilo.py',
+    'humanizador/scripts/documento_a_perfil_estilo.py',
     'auditor-articulo-imryd/scripts/auditar_imryd.py',
     'auditor-articulo-imryd/scripts/check_envio_revista.py',
     'auditor-articulo-imryd/scripts/matriz_objetivo_metodo_resultados.py',

@@ -113,7 +113,7 @@ def main() -> int:
     )
     parser.add_argument("--model", nargs="+", required=True, help="Documento(s) modelo PDF, DOCX, HTML, TXT o Markdown.")
     parser.add_argument("--draft", required=True, help="Borrador a comparar PDF, DOCX, HTML, TXT o Markdown.")
-    parser.add_argument("--style-name", help="Nombre del estilo. Se guarda en skills/humanizar-redaccion-academica/styles/<nombre>.")
+    parser.add_argument("--style-name", help="Nombre del estilo. Se guarda en skills/humanizador/styles/<nombre>.")
     parser.add_argument("--out-dir", help="Carpeta espejo opcional. La salida canonica siempre queda dentro del skill.")
     parser.add_argument("--prefix", default="estilo", help="Prefijo de archivos de salida.")
     parser.add_argument('--overwrite', action='store_true')

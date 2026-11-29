@@ -127,7 +127,7 @@ Usar otros skills del workflow después de esta conversión:
 - `$gestor-continuidad-libro` para coherencia entre capítulos;
 - `$revisor-citas-consistencia-bibliografica` para citas y bibliografía;
 - `$gestor-tablas-figuras-pies` para aparato visual;
-- `$humanizar-redaccion-academica` para naturalidad;
+- `$humanizador` para naturalidad;
 - `$correccion-estilo-ortotipografica` para cierre editorial;
 - `$gestor-control-editorial-libros` para seleccionar el front matter y documentar admisibilidad, BKCI opcional y control prepublicación;
 - `$maquetacion-academica-preentrega` antes de exportar.

@@ -14,7 +14,7 @@ Elegir por el resultado solicitado. Las siguientes especialidades complementan a
 | Artículo científico | `redaccion-articulo-cientifico-imryd` | Organizar el informe sin cambiar el diseño del estudio. |
 | Verificar resultados y documentar correcciones | `verificador-resultados-investigacion` | Reproduce controles y coordina revisión; no certifica validez científica ni modifica fuentes sin autorización. |
 | Redactar contenido | `gestor-redaccion-latinoamerica` | Construir prosa con evidencia disponible. |
-| Naturalidad, desgenericación y voz | `humanizar-redaccion-academica` | No inventar contenido para parecer más humano. |
+| Naturalidad, desgenericación y voz | `humanizador` | No inventar contenido para parecer más humano. |
 | Corrección final de lengua | `correccion-estilo-ortotipografica` | Evitar reescritura de fondo cuando solo se pide corregir. |
 | Lógica del argumento | `auditor-coherencia-argumentativa` | Evaluación sustantiva, distinta del inventario mecánico. |
 | Continuidad entre capítulos | `gestor-continuidad-libro` | Relación entre partes, voz y progresión de la obra. |

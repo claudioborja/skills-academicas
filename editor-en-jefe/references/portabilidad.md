@@ -58,7 +58,7 @@ Pruebas reproducibles en los tres sistemas:
 ```text
 python -m unittest discover -s editor-en-jefe/tests -v
 python -m unittest discover -s preprocesador-documentos/tests -v
-python -m unittest discover -s humanizar-redaccion-academica/tests -v
+python -m unittest discover -s humanizador/tests -v
 python -m unittest discover -s gestor-referencias-academicas/tests -v
 ```
 

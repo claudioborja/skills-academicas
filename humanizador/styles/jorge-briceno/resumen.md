@@ -39,7 +39,7 @@ La voz es académica, técnica y demostrativa. Tiende a explicar procedimientos,
 Para comparar un borrador contra este perfil:
 
 ```powershell
-python skills/humanizar-redaccion-academica/scripts/comparar_con_perfil_estilo.py "ruta/borrador.md" --profile "skills/humanizar-redaccion-academica/styles/jorge-briceno/perfil.json" --out "ruta/diagnostico_estilo.md" --json-out "ruta/diagnostico_estilo.json"
+python skills/humanizador/scripts/comparar_con_perfil_estilo.py "ruta/borrador.md" --profile "skills/humanizador/styles/jorge-briceno/perfil.json" --out "ruta/diagnostico_estilo.md" --json-out "ruta/diagnostico_estilo.json"
 ```
 
 Después de comparar, reescribir por bloques. El perfil debe guiar ritmo, conectores, matizadores y arquitectura de párrafo, no funcionar como banco de frases copiables.

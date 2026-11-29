@@ -8,7 +8,7 @@
 - No corrijas estilo a fondo antes de resolver logica, estructura y respaldo.
 - No cierres bibliografia sin revisar antes la norma y la consistencia de citas.
 - No humanices ni desgenericques antes de proteger citas textuales, transcripciones, DOI, URLs, bibliografia, tablas y bloques tecnicos.
-- Si el usuario entrega documento modelo para replicar voz o estilo, perfila primero ese modelo y guarda el resultado en `skills/humanizar-redaccion-academica/styles/<nombre-del-estilo>/`.
+- Si el usuario entrega documento modelo para replicar voz o estilo, perfila primero ese modelo y guarda el resultado en `skills/humanizador/styles/<nombre-del-estilo>/`.
 - Si hay perfil de estilo, usa el diagnostico como brief: ritmo, conectores, matizadores y arquitectura de parrafo; no copies frases literales del modelo.
 - La humanizacion academica va despues de coherencia y respaldo, y antes de ortotipografia/preentrega.
 - Antes y despues de humanizar, compara extension, densidad por seccion y fragmentacion. Naturalizar no equivale a resumir.
