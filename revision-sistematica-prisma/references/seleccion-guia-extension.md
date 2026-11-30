@@ -10,7 +10,7 @@
 | Revisión sistemática viva | PRISMA 2020 + PRISMA-LSR | Ciclo de vigilancia, actualización y versionado |
 | Resumen de revisión | PRISMA 2020 for Abstracts | Límite de palabras de revista/congreso |
 | Reporte detallado de búsqueda | PRISMA-S | Estrategia y evaluación de búsqueda |
-| Revisión de alcance | PRISMA-ScR | Método de conducción de scoping review |
+| Revisión de alcance | PRISMA-ScR | Método de conducción de alcance declarado. Para JBI, usar [`revision-alcance-jbi`](../../revision-alcance-jbi/SKILL.md). |
 | Exactitud diagnóstica | PRISMA 2020 + PRISMA-DTA | Método y riesgo de sesgo para DTA |
 | Metaanálisis en red | PRISMA 2020 + PRISMA-NMA | Supuestos de transitividad y consistencia |
 | Datos individuales | PRISMA 2020 + PRISMA-IPD | Gobierno y análisis de IPD |
@@ -20,7 +20,7 @@
 ## Reglas
 
 - Aplicar la guía base y solo las extensiones pertinentes.
-- Si una extensión fue publicada antes de PRISMA 2020, usarla junto con PRISMA 2020 y revisar la orientación oficial sobre compatibilidad.
+- Para extensiones anteriores a PRISMA 2020, revisar la orientación oficial sobre compatibilidad. Para revisiones de alcance, usar la lista oficial PRISMA-ScR.
 - Una revisión puede requerir más de una extensión, pero cada una debe responder a una característica real del producto.
 - No etiquetar una revisión narrativa como sistemática solo por completar una checklist.
 - No usar PRISMA-ScR para una revisión sistemática de efectos ni PRISMA 2020 estándar para ocultar que el producto es de alcance.

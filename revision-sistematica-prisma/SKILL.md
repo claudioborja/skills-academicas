@@ -24,7 +24,7 @@ Leer [fuentes oficiales](references/fuentes-oficiales.md) antes de citar PRISMA 
 
 1. Confirmar el tipo de producto: protocolo, revisión sistemática, revisión actualizada, revisión viva, metaanálisis o revisión de alcance.
 2. Consultar [selección de guía y extensiones](references/seleccion-guia-extension.md).
-3. Si es una revisión de alcance, usar PRISMA-ScR y un método de conducción para scoping reviews; no presentarla como revisión sistemática de efectos.
+3. Si es una revisión de alcance, usar PRISMA-ScR y respetar el método de conducción declarado. Si ese método es JBI, coordinar con [`$revision-alcance-jbi`](../revision-alcance-jbi/SKILL.md).
 4. Si es una revisión de ingeniería de software regida por Kitchenham, usar `$revision-sistematica-kitchenham`. No combinar autoridades salvo exigencia explícita y documentada del usuario, revista o institución.
 5. Si el usuario solo pide auditar un manuscrito existente, no rehacer la revisión ni cambiar criterios sin autorización.
 
@@ -41,7 +41,7 @@ Mantener trazabilidad entre pregunta, protocolo, búsqueda, registros, informes,
 - evaluación de riesgo de sesgo y, cuando proceda, certeza;
 - extracción y síntesis trazables;
 - conteos coherentes y diagrama PRISMA adecuado;
-- matriz PRISMA 2020 con ubicación y evidencia;
+- matriz de la lista de reporte aplicable con ubicación y evidencia;
 - limitaciones, financiación, conflictos y disponibilidad de materiales.
 
 ## Flujo de trabajo
@@ -58,8 +58,8 @@ Puerta: la pregunta es respondible, la necesidad está justificada y los datos r
 
 ### 2. Seleccionar documentos PRISMA aplicables
 
-- Base: PRISMA 2020 para el informe final.
-- Protocolo: PRISMA-P 2015.
+- Base: PRISMA 2020 para el informe final de una revisión sistemática. Para una revisión de alcance, usar PRISMA-ScR como lista de reporte.
+- Protocolo de revisión sistemática: PRISMA-P 2015. Para una revisión de alcance, seguir la orientación de protocolo del método de conducción declarado.
 - Búsqueda: PRISMA-S.
 - Resumen: PRISMA 2020 for Abstracts.
 - Extensión temática o de diseño: añadir solo la oficial que corresponda.
@@ -120,7 +120,7 @@ Un metaanálisis no es obligatorio. No combinar estudios incompatibles para prod
 
 ### 7. Construir el flujo PRISMA
 
-Leer [flujo y trazabilidad](references/flujo-trazabilidad.md). Elegir la plantilla oficial para revisión nueva o actualizada y según use solo bases/registros o también otras fuentes.
+Para revisiones de alcance, comprobar los conteos y razones de exclusión según PRISMA-ScR, ítem 14. Para revisiones con PRISMA 2020, leer [flujo y trazabilidad](references/flujo-trazabilidad.md) y elegir la plantilla oficial según el tipo de revisión y las fuentes consultadas.
 
 Partir de registros reales y decisiones persistidas. Comprobar la aritmética con:
 
@@ -133,7 +133,9 @@ El script detecta incoherencias mecánicas; no genera evidencia ni valida la cor
 
 ### 8. Redactar y auditar el informe
 
-Usar la lista de PRISMA 2020 durante la redacción, no solo al final. Para cada subítem registrar estado, sección/página y evidencia concreta en una copia de `assets/matriz-prisma-2020.csv`.
+Para una revisión de alcance, auditar la lista oficial PRISMA-ScR durante la redacción y registrar ubicación y evidencia por ítem. El comando `checklist-audit` y la matriz siguiente están diseñados para PRISMA 2020.
+
+Para el reporte con PRISMA 2020, usar su lista durante la redacción, no solo al final. Para cada subítem registrar estado, sección/página y evidencia concreta en una copia de `assets/matriz-prisma-2020.csv`.
 
 ```text
 python revision-sistematica-prisma/scripts/auditar_prisma.py checklist-audit \
