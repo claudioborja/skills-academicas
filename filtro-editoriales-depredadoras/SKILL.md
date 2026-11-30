@@ -73,4 +73,14 @@ Antes de cerrar:
 - Para criterios y fuentes de verificación: lee [references/criterios-verificacion.md](references/criterios-verificacion.md).
 - Para la lista local resumida del proyecto: lee [references/lista-alerta-local.md](references/lista-alerta-local.md).
 - Para coincidencias rápidas por nombre: usa [scripts/check_editorial_risk.py](scripts/check_editorial_risk.py).
-- Para revisar lotes de revistas/editoriales/congresos: usa `scripts/check_editorial_risk.py --file fuentes.txt --out riesgo.md --json-out riesgo.json`.
+
+## Consulta de la lista local
+
+Desde la raíz del repositorio:
+
+```text
+python3 filtro-editoriales-depredadoras/scripts/check_editorial_risk.py "Nombre de la revista"
+python3 filtro-editoriales-depredadoras/scripts/check_editorial_risk.py --file fuentes.csv --out riesgo.md --json-out riesgo.json
+```
+
+Para lotes, usa un TXT con una consulta por línea o un CSV sin encabezado con el nombre en la primera columna. En CSV, encierra entre comillas dobles los nombres que contengan comas. Los informes del script registran coincidencias de la lista local. Completa el dictamen editorial con la evidencia descrita en la guía.

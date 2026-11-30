@@ -1,10 +1,16 @@
 # Lista local de alerta editorial
 
-Fuente base: `lista_editoriales_depredadoras_latam_caribe.md`, consultada en este proyecto el 28 de mayo de 2026.
+La lista se originó en `lista_editoriales_depredadoras_latam_caribe.md`, consultada en este proyecto el 28 de mayo de 2026. Cada registro de [watchlist.json](watchlist.json) enlaza mediante su campo `source` al tipo de evidencia, la URL y la fecha de consulta. La fecha del documento histórico figura por separado cuando corresponde.
 
-Esta lista es de alerta, no de condena automática. Úsala para bloquear fuentes rojas evidentes y para abrir verificación documental en casos amarillos.
+Usa cada coincidencia para abrir una verificación documental. Los niveles de la lista ordenan la revisión. Antes de emitir un dictamen, confirma la identidad y evalúa la evidencia según los [criterios de verificación](criterios-verificacion.md).
 
-## Rojo: descartar salvo justificación explícita
+## Fuentes de las alertas
+
+- **OMICS International.** El expediente oficial documenta los hechos y las entidades comprendidas en el caso. Contrasta la entidad y el sitio consultados con el expediente. [Federal Trade Commission](https://www.ftc.gov/legal-library/browse/cases-proceedings/152-3113-omics-group-inc)
+- **Revista Espacios.** La copia de febrero de 2025 del listado de fuentes discontinuadas registra el ISSN 0798-1015 y 2019 como último año de cobertura. Confirma el estado vigente en Scopus antes de usarlo en un informe. [Listado de febrero de 2025](https://lib.nure.ua/storage/app/media/trial/gurnal/ne%20indek_gurnal_feb_25.pdf)
+- **Demás entradas.** Se comprobó la presencia del nombre o un alias en la lista histórica de Jeffrey Beall, con corte al 31 de diciembre de 2016. Su presencia documenta el antecedente de la alerta y requiere comprobación independiente de las prácticas actuales. [Copia histórica conservada por CIRAD](https://collaboratif.cirad.fr/alfresco/s/d/workspace/SpacesStore/09d25ed8-279a-4bd8-9af6-d0ec5dfd1716?attach=true)
+
+## Alertas de prioridad alta
 
 - OMICS International / OMICS Publishing Group
 - WASET / World Academy of Science, Engineering and Technology
@@ -39,7 +45,7 @@ Esta lista es de alerta, no de condena automática. Úsala para bloquear fuentes
 - Universe Scientific Publishing
 - Vernon Innovative Publishers / VIPOA
 
-## Amarillo: verificación estricta
+## Otras alertas que requieren verificación
 
 - Revista Espacios / entidad editora asociada: alerta por descontinuación Scopus y necesidad de revisar ISSN, política editorial, historial de indexación y motivo de discontinuación.
 - Revistas Académicas: aparece en Beall's List; verificar URL, país, ISSN y revistas asociadas antes de clasificar.
@@ -47,5 +53,5 @@ Esta lista es de alerta, no de condena automática. Úsala para bloquear fuentes
 
 ## Riesgo alto: sitios clonados
 
-Los sitios clonados de revistas latinoamericanas o iberoamericanas deben descartarse si la URL no coincide con el registro oficial de ISSN, DOAJ, SciELO, Redalyc, Latindex, Scopus o WoS. Verifica siempre dominio, ISSN, comité editorial, archivos anteriores y metadatos DOI.
+Para comprobar una posible suplantación, contrasta dominio, ISSN, comité editorial, archivos anteriores y metadatos DOI con los registros pertinentes. Distingue un sitio clonado de un portal secundario autorizado. Descarta el sitio cuando la evidencia confirme la suplantación.
 

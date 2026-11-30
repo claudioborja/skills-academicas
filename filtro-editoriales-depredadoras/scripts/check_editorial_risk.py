@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import re
 import unicodedata
@@ -80,6 +81,15 @@ def check_query(query: str, data: dict) -> dict:
 
 def read_queries(path: Path) -> list[str]:
     values: list[str] = []
+    if path.suffix.lower() == ".csv":
+        with path.open(encoding="utf-8-sig", errors="replace", newline="") as stream:
+            for row in csv.reader(stream):
+                if row:
+                    name = row[0].strip().strip(";")
+                    if name and not name.startswith("#"):
+                        values.append(name)
+        return values
+
     for raw in path.read_text(encoding="utf-8", errors="replace").splitlines():
         value = raw.strip().strip(",;")
         if not value or value.startswith("#"):
@@ -109,7 +119,7 @@ def render_text(results: list[dict]) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Check editorial risk by name or batch file.")
     parser.add_argument("query", nargs="*", help="Journal, publisher, conference, or platform name")
-    parser.add_argument("--file", help="TXT/CSV file with one query per line")
+    parser.add_argument("--file", help="TXT (one query per line) or CSV (first column, no header)")
     parser.add_argument("--json", action="store_true", help="Emit JSON instead of text")
     parser.add_argument("--out", help="Write text report to file")
     parser.add_argument("--json-out", help="Write JSON report to file")
