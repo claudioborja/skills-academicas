@@ -16,7 +16,7 @@ Si el manuscrito es extenso, ejecutar primero `$auditor-documental-academico`, e
 
 ### Objetivo
 
-Este skill detecta variaciones terminológicas que erosionan claridad y consistencia. Su función es unificar vocabulario técnico y, cuando convenga, construir un glosario operativo para la obra.
+Esta skill identifica variantes terminológicas que afectan la claridad o la coherencia del manuscrito. Unifica el vocabulario técnico y, cuando resulta útil, prepara un glosario de uso para la obra.
 
 ### Cuándo usarlo
 
@@ -31,7 +31,7 @@ Este skill detecta variaciones terminológicas que erosionan claridad y consiste
 2. Detecta duplicidades, variantes y conflictos.
 3. Elige una forma principal para cada concepto.
 4. Uniforma usos en todo el documento.
-5. Construye glosario o tabla de control si es útil.
+5. Prepara un glosario o una tabla de control cuando aporte valor.
 
 ### Validación final
 

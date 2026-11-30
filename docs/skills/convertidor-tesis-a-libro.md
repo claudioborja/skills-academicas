@@ -12,17 +12,17 @@ Usa $convertidor-tesis-a-libro para diagnosticar esta tesis y convertirla en una
 
 ### Objetivo
 
-Convertir una tesis escrita en un manuscrito de libro académico publicable. La transformación no es cosmética: cambia lector, propósito, arquitectura, voz, ritmo y aparato paratextual, conservando el rigor académico y la trazabilidad de fuentes. El libro debe desarrollar una sola propuesta central derivada de la tesis; no debe ser una compilación de temas cercanos ni reproducir la secuencia de capítulos universitarios.
+Convierte la tesis en un manuscrito de libro académico listo para su evaluación editorial. El cambio afecta al lector, el propósito, la estructura, la voz, el ritmo y los elementos paratextuales. Debe conservar el rigor académico y la trazabilidad de las fuentes. El libro desarrolla una propuesta central derivada de la tesis: no reúne temas apenas relacionados ni mantiene sin cambios el orden de los capítulos universitarios.
 
 ### Regla Central
 
-No borrar evidencia ni cambiar resultados para que el texto "parezca libro". Reubicar, resumir o explicar los componentes académicos según su función editorial.
+No elimines evidencia ni alteres resultados para que el texto "parezca libro". Reubica, resume o explica los componentes académicos de acuerdo con su función editorial.
 
-No parafrasear citas textuales, transcripciones, datos, tablas de resultados, instrumentos, referencias, DOI ni fragmentos normativos. Si un pasaje es evidencia o cita literal, se conserva o se marca para decisión del usuario.
+No parafrasees citas textuales, transcripciones, datos, tablas de resultados, instrumentos, referencias, DOI ni fragmentos normativos. Conserva los pasajes que constituyan evidencia o citas literales. Si requieren intervención, déjalos señalados para que el usuario decida.
 
 No convertir, resumir ni suprimir una tabla, figura, anexo, cita extensa o dato identificable sin registrar su procedencia, su destino editorial y la aprobación necesaria. Una síntesis narrativa nunca reemplaza el original: conserva la tabla o figura fuente, o una referencia verificable a ella.
 
-No crear capítulos solo porque sean afines al tema. Todo capítulo debe declarar qué parte de la pregunta, tesis argumental, hallazgo, caso o evidencia de la investigación desarrolla. Si la tesis no lo respalda y el usuario no autoriza una ampliación con fuentes nuevas, no incorporarlo.
+No añadas capítulos por su mera afinidad temática. En cada capítulo, indica qué parte de la pregunta, la tesis argumental, los hallazgos, los casos o la evidencia desarrolla. Si la tesis no respalda ese contenido y el usuario no autorizó ampliar el trabajo con fuentes nuevas, exclúyelo.
 
 ### Diagnóstico Inicial
 
@@ -38,7 +38,7 @@ Antes de reescribir, identificar:
 - mapa de evidencia: qué datos, resultados, casos y fuentes de la tesis sostienen cada capítulo;
 - alcance material: extensión solicitada, formato de publicación y contenido disponible para sostenerla.
 
-Para DOCX, PDF, HTML o manuscritos extensos, usar primero `$preprocesador-documentos` para obtener Markdown, inventario y bloques protegidos; conservar el original. Ejecutar `scripts/diagnosticar_tesis.py` sobre el Markdown o TXT resultante. El script no interpreta el diseño ni el contenido interno de DOCX/PDF: sus conteos son señales, no decisiones editoriales.
+Si recibes un DOCX, PDF, HTML o manuscrito extenso, usa primero `$preprocesador-documentos` para obtener el Markdown, el inventario y los bloques protegidos. Conserva el archivo original y ejecuta `scripts/diagnosticar_tesis.py` sobre el Markdown o TXT resultante. El script no interpreta el diseño ni el contenido de un DOCX o PDF. Sus conteos orientan la revisión, pero no toman decisiones editoriales.
 
 ### Flujo De Transformación
 
@@ -58,7 +58,7 @@ Para DOCX, PDF, HTML o manuscritos extensos, usar primero `$preprocesador-docume
 14. Preparar preliminares y cierre editorial.
 15. Entregar el libro a `$gestor-control-editorial-libros` cuando deba seleccionarse el front matter, documentarse la admisibilidad o prepublicación, o aplicarse un perfil BKCI declarado. No asumir que una tesis convertida usa obra completa: confirmar si los capítulos tienen autoría y citabilidad independientes.
 
-Si el usuario pide solo diagnóstico, no reescribir todavía: entregar mapa de conversión y prioridades.
+Si el usuario solicita únicamente un diagnóstico, no reescribas. Entrega el mapa de conversión y las prioridades de trabajo.
 
 ### Qué Cambiar
 

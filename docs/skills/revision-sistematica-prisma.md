@@ -12,7 +12,7 @@ Usa $revision-sistematica-prisma para planificar, documentar y auditar una revis
 
 ### Autoridad y límite metodológico
 
-Tratar PRISMA como guía de **reporte transparente y completo**, no como certificado de calidad ni método autosuficiente para conducir una revisión. Antes de actuar, distinguir:
+Usar PRISMA como guía para un **reporte transparente y completo**. No tomarlo como certificación de calidad ni como método suficiente para conducir una revisión. Antes de actuar, distinguir:
 
 - guía de reporte: PRISMA 2020 y extensiones aplicables;
 - protocolo: PRISMA-P para documentarlo, más el método de conducción elegido;
@@ -35,7 +35,7 @@ Leer [fuentes oficiales](../../revision-sistematica-prisma/references/fuentes-of
 
 ### Resultado esperado
 
-Mantener trazabilidad entre pregunta, protocolo, búsqueda, registros, informes, estudios, decisiones, extracción, análisis y reporte. Entregar, según alcance:
+Mantener la trazabilidad desde la pregunta y el protocolo hasta la búsqueda, los registros, informes, estudios, decisiones, extracción, análisis y reporte. Según el alcance, entregar:
 
 - justificación y pregunta estructurada;
 - protocolo versionado y registro o razón de no registro;
@@ -96,7 +96,7 @@ Versionar el protocolo. Registrar toda desviación con fecha, motivo, impacto y 
 - Exportar resultados brutos sin sobrescribirlos y conservar fecha, formato y procedencia.
 - Actualizar la búsqueda cerca del cierre si el protocolo, la revista o la velocidad del campo lo requieren.
 
-No afirmar exhaustividad absoluta. Describir fuentes no accesibles y su impacto.
+Evitar afirmar que la búsqueda fue absolutamente exhaustiva. Indicar qué fuentes no estuvieron disponibles y cómo afecta esto a la revisión.
 
 #### 5. Deduplicar y seleccionar
 

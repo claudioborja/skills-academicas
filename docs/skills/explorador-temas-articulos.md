@@ -22,22 +22,22 @@ Si ya existe un protocolo Kitchenham, usar esta skill únicamente para clasifica
 
 Si el proyecto se reportará con PRISMA, usar esta skill solo para exploración preliminar y transferir protocolo, búsqueda, cribado, conteos y checklist a `$revision-sistematica-prisma`. Sus scripts no certifican cumplimiento PRISMA.
 
-Apoyar la fase previa a la redaccion de articulos: convertir una coleccion de fuentes o notas en un mapa de temas, tipos de estudio, similitudes, vacios, propuestas investigables y metodologias estandarizadas aplicables.
+Apoya la etapa previa a la redacción de artículos. Convierte fuentes o notas en un mapa de temas, tipos de estudio, similitudes, vacíos, preguntas investigables y metodologías estandarizadas que podrían ser pertinentes.
 
 ### Regla Central
 
-No presentar las propuestas como conclusiones definitivas. Los scripts producen hipotesis de organizacion, priorizacion y seleccion metodologica; el agente debe verificar fuentes, DOI, pertinencia, lectura completa e instrucciones de la revista antes de recomendar un tema final.
+No presentes las propuestas como conclusiones definitivas. Los scripts ofrecen hipótesis para organizar y priorizar la literatura y orientar la selección metodológica. Antes de recomendar un tema, verifica las fuentes, los DOI, su pertinencia, el texto completo y las instrucciones de la revista.
 
 ### Flujo
 
-1. Preparar insumos con `$preprocesador-documentos`, `$automatizador-referencias` o busquedas bibliograficas.
+1. Prepara los insumos con `$preprocesador-documentos`, `$automatizador-referencias` o búsquedas bibliográficas.
 2. Orientar la metodología o guía de reporte candidata: PRISMA 2020, PRISMA-ScR, STROBE, CONSORT 2025, COREQ/SRQR, STARD, TRIPOD, CARE, SPIRIT o PRISMA-P.
 3. Si será una revisión PRISMA, transferir la decisión y los insumos a `$revision-sistematica-prisma`; para Kitchenham, transferir a su skill exclusiva.
 4. Generar borradores de protocolo, cadenas, deduplicación o cribado solo como insumos preliminares, con criterios explícitos y sin declarar cumplimiento metodológico.
-5. Clasificar literatura en original, revision, metodologico, caso, teorico u otro.
-6. Construir matriz de estado del arte: tema, enfoque, metodo, poblacion/contexto, resultados, vacio.
-7. Proponer temas y preguntas investigables segun frecuencia, novedad, vacios, factibilidad y compatibilidad metodologica.
-8. Generar tablas y visualizaciones para comparar lineas, anos, tipos de estudio y grupos tematicos.
+5. Clasifica la literatura como investigación original, revisión, estudio metodológico, caso, trabajo teórico u otra categoría pertinente.
+6. Construye una matriz del estado del arte con tema, enfoque, método, población o contexto, resultados y vacíos.
+7. Propón temas y preguntas investigables según su frecuencia, novedad, vacíos, factibilidad y compatibilidad metodológica.
+8. Genera tablas y visualizaciones para comparar líneas, años, tipos de estudio y grupos temáticos.
 9. Pasar el corpus incluido a `$redaccion-articulo-cientifico-imryd` o `$gestor-marco-teorico-estado-del-arte`.
 
 ### Herramientas automatizadas

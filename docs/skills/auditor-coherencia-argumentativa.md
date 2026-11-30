@@ -12,7 +12,7 @@ Usa $auditor-coherencia-argumentativa para revisar la solidez lógica y estructu
 
 ### Objetivo
 
-Este skill examina la solidez interna de un texto. Detecta problemas de lógica, desorden conceptual, repeticiones innecesarias, tesis débiles y conclusiones que no se desprenden del cuerpo del documento.
+Esta skill revisa cómo se sostiene el argumento a lo largo del texto. Busca quiebres lógicos, conceptos desordenados, repeticiones, una tesis poco definida y conclusiones que el desarrollo no respalda.
 
 ### Cuándo usarlo
 
@@ -23,11 +23,11 @@ Este skill examina la solidez interna de un texto. Detecta problemas de lógica,
 
 ### Flujo de trabajo
 
-1. Identifica tesis, propósito y recorrido del texto.
-2. Revisa relaciones entre párrafos, apartados y conclusiones.
-3. Detecta saltos lógicos, contradicciones y circularidades.
-4. Señala repeticiones y bloques débiles.
-5. Propone ajustes de estructura o argumentación.
+1. Delimita la tesis, el propósito y el recorrido argumental.
+2. Comprueba cómo se enlazan párrafos, apartados y conclusiones.
+3. Localiza saltos lógicos, contradicciones y razonamientos circulares.
+4. Señala repeticiones y pasajes que no desarrollan su función.
+5. Propón ajustes de estructura o argumento que atiendan esos problemas.
 
 ### Salida esperada
 

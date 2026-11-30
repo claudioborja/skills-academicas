@@ -1,10 +1,6 @@
 # Documentación
 
-Esta documentación tiene tres niveles:
-
-1. El [README principal](../README.md) explica instalación, mapa completo, automatización y distribución.
-2. El [orquestador](orquestador.md) ayuda a elegir la ruta cuando intervienen varias especialidades.
-3. El [catálogo agrupado](skills/README.md) conduce a fichas operativas generadas desde cada `SKILL.md`.
+El README principal explica cómo instalar, ejecutar y distribuir la colección. La guía del orquestador describe el orden de intervención cuando participan varias especialidades. El catálogo reúne las fichas generadas desde cada `SKILL.md`. [README principal](../README.md), [guía del orquestador](orquestador.md) y [catálogo agrupado](skills/README.md).
 
 ## Rutas rápidas
 
@@ -22,7 +18,7 @@ Esta documentación tiene tres niveles:
 | Pulir la voz o la fluidez de un borrador | [`humanizador`](skills/humanizador.md) |
 | Diseñar y entregar un libro Word editable | [`disenador-maquetador-word`](skills/disenador-maquetador-word.md) → [`maquetacion-academica-preentrega`](skills/maquetacion-academica-preentrega.md) |
 
-Durante la revisión de estilo, `$humanizador` selecciona las restricciones pertinentes al género y preserva las citas, los datos y el significado del manuscrito. [Restricciones generales y narrativas](skills/writing-prohibitions.md) y [restricciones de no ficción](skills/nonfiction-writing-prohibitions.md).
+Si ya tienes un borrador, `$humanizador` puede revisar su ritmo y su voz sin modificar las citas, los datos ni el sentido. En un flujo de redacción, esa revisión se hace sobre la prosa redactada o reescrita. Las restricciones se eligen según el género del pasaje. [Restricciones generales y narrativas](skills/writing-prohibitions.md) y [restricciones de no ficción](skills/nonfiction-writing-prohibitions.md).
 
 ## Guías transversales
 
@@ -40,10 +36,12 @@ Durante la revisión de estilo, `$humanizador` selecciona las restricciones pert
 - [Organización proporcional del proyecto de libro](../planificador-obra-academica/references/estructura-directorios-libro.md)
 - [Instalación y distribución de la colección](../README.md)
 
-El catálogo contiene 36 skills. Cada ficha conserva la guía operativa, el ejemplo real de invocación, los límites, la coordinación, los comandos presentes en el `SKILL.md` y una tabla descriptiva de recursos. Las fichas se regeneran; los `SKILL.md` siguen siendo las instrucciones normativas. El README principal y esta guía se mantienen manualmente.
+El catálogo reúne 36 skills. Cada ficha muestra la invocación, los límites, la relación con otras especialidades y los recursos disponibles. También reproduce los comandos documentados en el `SKILL.md`, que contiene las instrucciones normativas. El generador actualiza las fichas. El README principal y esta guía se editan a mano.
 
-Para revisiones, Kitchenham y PRISMA son rutas separadas: Kitchenham gobierna su metodología en ingeniería de software; PRISMA gobierna el reporte y exige declarar aparte el método de conducción. Para contribuciones, CRediT describe tareas, mientras la política del destino gobierna la autoría y los esquemas técnicos gobiernan la exportación. Para resultados, los controles automáticos reproducen operaciones y consistencia; la revisión humana conserva la decisión metodológica, disciplinar e interpretativa.
+Kitchenham orienta el método de las revisiones sistemáticas en ingeniería de software. PRISMA orienta el reporte y exige declarar por separado el método utilizado.
 
-Los flujos Word usan generación nativa con Python y controles OOXML. La inspección visual final corresponde a Microsoft Word u otro motor autorizado expresamente; LibreOffice no se utiliza.
+CRediT describe las contribuciones. La política del destino establece los criterios de autoría y los esquemas técnicos determinan la exportación. En la verificación de resultados, las herramientas reproducen operaciones y comprueban la consistencia. El juicio metodológico, disciplinar e interpretativo corresponde a la revisión humana.
 
-La reutilización de evidencia y la revisión integrada son reglas de trabajo. No implican que exista una implementación RAG/SQLite ni que se hayan demostrado ahorros de tokens o aceptación editorial.
+Los flujos de Word generan documentos nativos con Python y comprueban su OOXML. Para la inspección visual final, usa Microsoft Word u otro motor autorizado expresamente. El flujo prescinde de LibreOffice.
+
+La reutilización de evidencia y la revisión integrada forman parte del proceso editorial. En esta colección se aplican sin una implementación RAG o SQLite. Cualquier ahorro de tokens requiere medición y la aceptación corresponde a la editorial.

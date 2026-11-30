@@ -12,7 +12,7 @@ Usa $gestor-continuidad-libro para revisar la continuidad entre estos capítulos
 
 ### Objetivo
 
-Este skill vela por la unidad de obras extensas. Revisa si los capítulos mantienen la misma voz, el mismo nivel de profundidad, el mismo sistema conceptual y una progresión coherente de principio a fin.
+Esta skill cuida la unidad de las obras extensas. Comprueba que los capítulos sostengan una voz y un nivel de profundidad compatibles, compartan el sistema conceptual y avancen con coherencia de principio a fin.
 
 ### Cuándo usarlo
 
@@ -23,15 +23,15 @@ Este skill vela por la unidad de obras extensas. Revisa si los capítulos mantie
 
 ### Flujo de trabajo
 
-Reutilizar el registro de capítulos y decisiones según [producción editorial integrada](../../editor-en-jefe/references/produccion-editorial-eficiente.md). Durante la escritura, revisar bloques modificados y sus relaciones; conservar una revisión global al integrar el libro. Una conclusión o término cambiado puede afectar capítulos no contiguos. No repetir auditorías vigentes ni reescribir toda la obra por rutina.
+Reutilizar el registro de capítulos y decisiones descrito en [producción editorial integrada](../../editor-en-jefe/references/produccion-editorial-eficiente.md). Mientras se escribe, revisar los bloques modificados y cómo se relacionan. Al integrar el libro, hacer también una revisión global. Un cambio en una conclusión o un término puede repercutir en capítulos distantes. Evitar auditorías duplicadas y no reescribir la obra completa por rutina.
 
-1. Identifica propósito global e hilo conductor.
+1. Identifica el propósito global y el hilo conductor.
 2. Compara capítulos en voz, tono, terminología y nivel de desarrollo.
 3. Compara extensión total y por sección, mediana de palabras por párrafo, densidad conceptual y rachas de párrafos breves.
-4. Distingue repetición verbal de recapitulación funcional; detecta vacíos, compresión excesiva y rupturas de continuidad.
+4. Distingue la repetición verbal de la recapitulación que cumple una función. Localiza vacíos, compresión excesiva y quiebres de continuidad.
 5. Ajusta aperturas, cierres y enlaces entre capítulos mediante recurrencia conceptual. Si el encargo incluye reescritura, revisa solo los pasajes modificados con [$humanizador](../../humanizador/SKILL.md) y conserva su función en la obra.
 6. Uniforma profundidad y función de cada bloque sin forzar tamaños idénticos.
-7. Si la obra fue humanizada, contrasta con la versión anterior y recupera explicaciones, evidencia, matices o implicaciones eliminados por una edición demasiado reductora.
+7. Si la obra pasó por una humanización, compárala con la versión anterior y recupera las explicaciones, evidencias, matices o implicaciones que una edición demasiado reductora haya eliminado.
 8. Audita la continuidad alrededor de tablas y figuras. Cada recurso debe tener una llamada previa y, después de su nota, un párrafo sustantivo que interprete relaciones, consecuencias o límites y enlace con el argumento siguiente.
 9. Impide las secuencias `recurso -> preguntas`, `recurso -> recurso` y `recurso -> nuevo apartado` cuando entre ambos no exista análisis y transición. Las preguntas de reflexión deben aparecer después del cierre analítico de la sección, no como sustituto de ese cierre.
 

@@ -16,7 +16,7 @@ Si el usuario todavía no tiene un tema cerrado, necesita comparar artículos si
 
 ### Objetivo
 
-Este skill organiza literatura y pensamiento previo en una estructura analítica. Su meta es que el marco teórico explique relaciones entre conceptos y autores, y que el estado del arte revele acuerdos, tensiones, vacíos y aportes.
+Esta skill organiza la literatura y los antecedentes conceptuales en una estructura analítica. El marco teórico explica cómo se relacionan conceptos y autores. El estado del arte identifica acuerdos, tensiones, vacíos y aportes en la investigación previa.
 
 ### Cuándo usarlo
 
@@ -27,12 +27,12 @@ Este skill organiza literatura y pensamiento previo en una estructura analítica
 
 ### Flujo de trabajo
 
-1. Identifica tema, pregunta o problema central.
-2. Agrupa autores y fuentes por enfoques, variables o corrientes.
+1. Delimita el tema y establece la pregunta o el problema central.
+2. Agrupa autores y fuentes según sus enfoques, variables o corrientes.
 3. Si se van a incorporar nuevas fuentes, coordina con `$gestor-referencias-academicas` y exige el filtro `$filtro-editoriales-depredadoras` antes de aceptar revistas o editoriales.
-4. Distingue conceptos base, discusiones y vacíos.
-5. Organiza la sección en bloques con lógica analítica.
-6. Redacta transiciones y síntesis que conecten literatura y problema. Aplica [$humanizador](../../humanizador/SKILL.md) en la revisión de esos pasajes y conserva la atribución, las citas y los matices de cada fuente.
+4. Separa los conceptos centrales de las discusiones y los vacíos de conocimiento.
+5. Ordena la sección en bloques que respondan a una lógica analítica.
+6. Redacta transiciones y síntesis que vinculen la literatura con el problema. Al revisar esos pasajes, aplica [$humanizador](../../humanizador/SKILL.md) y conserva la atribución, las citas y los matices de cada fuente.
 
 ### Validación final
 

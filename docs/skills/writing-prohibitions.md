@@ -12,19 +12,19 @@ Usa $writing-prohibitions para aplicar esta especialidad al material indicado.
 
 ### 1. Prohibiciones conceptuales
 
-- **PROHIBIDO** explicar aquello que el lector puede deducir por sí mismo.
-- **PROHIBIDO** repetir una idea utilizando diferentes palabras sin aportar información nueva.
+- **PROHIBIDO** explicar lo que el lector puede inferir por su cuenta.
+- **PROHIBIDO** reiterar una idea con otras palabras si no se añade información.
 - **PROHIBIDO** introducir moralejas innecesarias.
 - **PROHIBIDO** convertir acontecimientos ordinarios en reflexiones filosóficas forzadas.
 - **PROHIBIDO** explicar explícitamente el significado de cada acontecimiento.
 - **PROHIBIDO** imponer una interpretación al lector cuando el género permita múltiples interpretaciones.
 - **PROHIBIDO** subordinar artificialmente todos los elementos del texto a un único tema.
-- **PROHIBIDO** introducir profundidad filosófica aparente mediante afirmaciones abstractas carentes de contenido.
+- **PROHIBIDO** simular profundidad filosófica con afirmaciones abstractas sin contenido.
 
 ### 2. Prohibiciones descriptivas y emocionales
 
 - **PROHIBIDO** abusar de metáforas corporales para representar emociones.
-- **PROHIBIDO** describir simultáneamente múltiples reacciones fisiológicas para comunicar una emoción sencilla.
+- **PROHIBIDO** acumular en una misma descripción reacciones fisiológicas para expresar una emoción sencilla.
 - **PROHIBIDO** saturar el texto con descripciones sensoriales.
 - **PROHIBIDO** incorporar referencias olfativas sin relevancia narrativa.
 - **PROHIBIDO** utilizar sistemáticamente el entorno como reflejo del estado emocional de los personajes.
@@ -32,7 +32,7 @@ Usa $writing-prohibitions para aplicar esta especialidad al material indicado.
 - **PROHIBIDO** sobreexplicar los estados psicológicos de los personajes.
 - **PROHIBIDO** convertir cada experiencia emocional en una descripción poética.
 - **PROHIBIDO** evitar sistemáticamente la denominación directa de las emociones.
-- **PROHIBIDO** acumular detalles descriptivos para incrementar artificialmente la extensión del texto.
+- **PROHIBIDO** añadir detalles descriptivos solo para alargar el texto.
 
 ### 3. Prohibiciones estructurales y narrativas
 
@@ -76,7 +76,7 @@ Usa $writing-prohibitions para aplicar esta especialidad al material indicado.
 - **PROHIBIDO** concluir sistemáticamente con una enseñanza.
 - **PROHIBIDO** utilizar la aceptación personal como mecanismo predeterminado de resolución.
 - **PROHIBIDO** imponer reconciliaciones o perdones narrativamente injustificados.
-- **PROHIBIDO** convertir todos los fracasos en oportunidades de crecimiento.
+- **PROHIBIDO** presentar cada fracaso como una oportunidad de crecimiento.
 - **PROHIBIDO** cerrar artificialmente todas las tramas secundarias.
 - **PROHIBIDO** eliminar ambigüedades finales únicamente para satisfacer al lector.
 - **PROHIBIDO** imponer desenlaces optimistas.
@@ -94,7 +94,7 @@ Usa $writing-prohibitions para aplicar esta especialidad al material indicado.
 - **PROHIBIDO** introducir afirmaciones generales carentes de información sustantiva.
 - **PROHIBIDO** utilizar adjetivos ornamentales que no aporten significado.
 - **PROHIBIDO** incrementar artificialmente la extensión del contenido.
-- **PROHIBIDO** utilizar terminología compleja para aparentar profundidad intelectual.
+- **PROHIBIDO** recurrir a términos complejos para aparentar profundidad intelectual.
 - **PROHIBIDO** sustituir palabras precisas por sinónimos menos adecuados únicamente para generar variedad.
 - **PROHIBIDO** repetir sistemáticamente construcciones antitéticas como «no solo..., sino también...».
 - **PROHIBIDO** abusar de las enumeraciones de tres elementos como recurso retórico.
@@ -102,7 +102,7 @@ Usa $writing-prohibitions para aplicar esta especialidad al material indicado.
 - **PROHIBIDO** anunciar constantemente aquello que se desarrollará a continuación.
 - **PROHIBIDO** recurrir a metáforas decorativas en textos que requieran precisión conceptual.
 - **PROHIBIDO** inventar referencias bibliográficas, datos, experiencias personales o evidencias.
-- **PROHIBIDO** introducir errores ortográficos, gramaticales o conceptuales deliberadamente.
+- **PROHIBIDO** cometer errores ortográficos, gramaticales o conceptuales de manera deliberada.
 
 ### 8. Prohibiciones sobre la aplicación de la skill
 
@@ -113,7 +113,7 @@ Usa $writing-prohibitions para aplicar esta especialidad al material indicado.
 - **PROHIBIDO** introducir complejidad, ambigüedad o desorden de manera artificial.
 - **PROHIBIDO** reemplazar un patrón repetitivo de escritura por otro patrón igualmente repetitivo.
 - **PROHIBIDO** establecer estructuras de redacción obligatorias.
-- **PROHIBIDO** convertir tendencias estadísticas en afirmaciones absolutas sobre la autoría de un texto.
+- **PROHIBIDO** convertir tendencias estadísticas en certezas sobre quién escribió un texto.
 - **PROHIBIDO** garantizar que el cumplimiento de estas restricciones permita superar detectores de inteligencia artificial.
 - **PROHIBIDO** añadir plantillas de escritura.
 - **PROHIBIDO** añadir fórmulas narrativas obligatorias.

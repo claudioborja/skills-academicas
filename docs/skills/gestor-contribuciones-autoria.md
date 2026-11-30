@@ -12,13 +12,13 @@ Usa $gestor-contribuciones-autoria para elegir y aplicar el perfil de contribuci
 
 ### Responsabilidad
 
-Determinar quién hizo qué, qué personas cumplen los criterios de autoría aplicables y cómo representar esa información en el producto y sus metadatos. Mantener separadas tres capas:
+Determinar qué aportó cada participante, quién cumple los criterios de autoría aplicables y cómo registrar esa información en la obra y sus metadatos. Mantener diferenciadas tres capas:
 
 1. **Contribución:** tareas realmente realizadas, normalmente descritas con CRediT u otro vocabulario especializado.
 2. **Autoría y responsabilidad:** criterios que determinan firma, aprobación y rendición de cuentas.
 3. **Representación técnica:** formato usado para intercambiar nombres, identificadores, roles y procedencia.
 
-CRediT no decide autoría, orden de firma ni importancia. ORCID identifica personas. JATS, Crossref, DataCite, CodeMeta, CFF, MARC y PROV-O transportan o estructuran información; no sustituyen la política de autoría.
+CRediT no determina la autoría, el orden de firma ni la importancia de cada aporte. ORCID sirve para identificar personas. JATS, Crossref, DataCite, CodeMeta, CFF, MARC y PROV-O transportan u organizan información, pero no reemplazan la política de autoría.
 
 ### Información mínima
 
@@ -33,7 +33,7 @@ Antes de seleccionar un perfil, identificar:
 - destinos de metadatos y formatos exigidos;
 - identificadores autenticados disponibles, especialmente ORCID.
 
-No exigir todos los datos para una orientación preliminar. Marcar lo desconocido y no convertir supuestos en asignaciones definitivas.
+Para una orientación preliminar, no hace falta exigir todos los datos. Señalar lo que se desconoce y evitar presentar supuestos como asignaciones definitivas.
 
 ### Selección del perfil
 
@@ -47,7 +47,7 @@ Usar [selección de perfiles](../../gestor-contribuciones-autoria/references/sel
 - **JATS o depósito Crossref:** conservar los roles canónicos y mapearlos según la versión del esquema del destino.
 - **Grafo de conocimiento o procedencia:** CRO para granularidad ontológica y PROV-O para agentes, actividades y entidades.
 
-La política explícita del destino prevalece sobre el perfil general. No combinar vocabularios por acumulación: cada uno debe responder a una necesidad concreta.
+Si el destino tiene una política explícita, esta prevalece sobre el perfil general. No acumular vocabularios: cada uno debe cubrir una necesidad concreta.
 
 Puede obtenerse una recomendación mecánica inicial con:
 
@@ -70,11 +70,11 @@ Registrar la política de la revista, editorial, universidad, repositorio o fina
 4. taxonomía general;
 5. convención local documentada.
 
-No aplicar retrospectivamente una norma distinta solo para justificar una lista de autores ya acordada.
+No adoptar de forma retroactiva otra norma con el único fin de justificar una lista de autores ya acordada.
 
 #### 2. Inventariar contribuciones reales
 
-Entrevistar o solicitar confirmación a los participantes. Registrar tareas observables, artefactos y periodo; después mapearlas al término canónico. Una persona puede tener varios roles y un rol puede corresponder a varias personas.
+Entrevistar a los participantes o pedirles confirmación. Registrar las tareas observables, los artefactos y el periodo. Luego asignar a cada aporte el término canónico correspondiente. Una persona puede asumir varios roles y varias personas pueden compartir uno.
 
 Usar [roles CRediT](../../gestor-contribuciones-autoria/references/roles-credit.md) para evitar asignaciones basadas únicamente en el cargo, antigüedad, financiación, supervisión nominal o posición jerárquica. No asignar contribuciones a herramientas de IA ni tratarlas como autoras responsables.
 

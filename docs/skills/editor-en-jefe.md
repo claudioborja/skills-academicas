@@ -12,13 +12,13 @@ Usa $editor-en-jefe para diagnosticar este proyecto y decidir qué skills activa
 
 ### Responsabilidad
 
-Ser la entrada de coordinación de esta colección. Identificar producto, etapa, encargo, método, norma y materiales disponibles; activar únicamente las especialidades necesarias. Una corrección breve no requiere ejecutar el flujo completo ni crear un proyecto de libro.
+Coordina el uso de esta colección. Identifica el producto, la etapa, el encargo, el método, la norma y los materiales disponibles. Activa solo las especialidades que hagan falta. Una corrección breve no requiere completar todo el flujo ni crear un proyecto de libro.
 
 Consultar [references/mapa-responsabilidades.md](../../editor-en-jefe/references/mapa-responsabilidades.md) para elegir la skill y sus límites. Cada script especializado pertenece a su skill; el lanzador general está en `scripts/ejecutar.py`.
 
 ### Reglas compartidas
 
-El lanzador comprueba colisiones de entrada/salida y salidas existentes para `--out`, `--json-out`, `--report`, `--csv-out` y `--backup`. Para reemplazar una salida, usar `--permitir-sobrescritura` antes del script; nunca autoriza reemplazar entradas. Esta comprobación es preventiva, no un aislamiento del programa: opciones no reconocidas, directorios y escrituras internas necesitan validación propia. `scripts/archivos_seguros.py` centraliza validación y escritura atómica para herramientas que lo integran.
+El lanzador revisa posibles colisiones entre entradas y salidas, así como la existencia previa de archivos indicados con `--out`, `--json-out`, `--report`, `--csv-out` y `--backup`. Para reemplazar una salida, coloca `--permitir-sobrescritura` antes del script. Esa opción nunca permite sobrescribir una entrada. La comprobación es preventiva, no aísla el programa: las opciones desconocidas, los directorios y las escrituras internas requieren sus propias validaciones. Las herramientas que la integran pueden usar `scripts/archivos_seguros.py` para validar y escribir de forma atómica.
 
 - Aplicar [references/perfiles-editoriales.md](../../editor-en-jefe/references/perfiles-editoriales.md) para la precedencia entre encargo, protocolo, norma y perfil. Registrar preferencias en la ficha existente del proyecto; no replicar reglas numéricas en cada skill.
 - Con Kitchenham activo, su protocolo gobierna búsqueda, selección, calidad, extracción y síntesis. No activar protocolos o conteos PRISMA desde un apoyo editorial. Una enmienda debe quedar documentada.
@@ -32,9 +32,9 @@ El lanzador comprueba colisiones de entrada/salida y salidas existentes para `--
 
 ### Ruta de trabajo
 
-Para producir un libro completo, aplicar [producción editorial integrada](../../editor-en-jefe/references/produccion-editorial-eficiente.md): controles durante la redacción, reutilización de evidencia y revisión global final. El objetivo de ahorro exige calidad conservada y tokens totales no superiores, medidos; no prometerlo por simplificar carpetas o reducir llamadas.
+Para preparar un libro completo, sigue [producción editorial integrada](../../editor-en-jefe/references/produccion-editorial-eficiente.md): aplica controles durante la redacción, reutiliza la evidencia y realiza una revisión global al cierre. Solo afirma que hubo ahorro si se midieron los tokens totales y la calidad se mantuvo. Simplificar carpetas o reducir llamadas no basta para demostrarlo.
 
-El archivo de contexto es opcional. Sin él, trabajar con el encargo del usuario, el manuscrito, el índice y las decisiones existentes; completar únicamente los supuestos necesarios y registrarlos en la planificación cuando corresponda. No exigir un archivo de contexto ni crear uno como requisito para avanzar. Preguntar solo por decisiones que afecten materialmente al resultado y no puedan inferirse. Los controles de coherencia, separación entre instrucciones y contenido, y presentación se aplican con o sin contexto.
+El archivo de contexto es opcional. Si no está disponible, usa el encargo, el manuscrito, el índice y las decisiones ya tomadas. Completa solo los supuestos indispensables y regístralos en la planificación cuando corresponda. No exijas ni crees un archivo de contexto como condición para avanzar. Pregunta únicamente por decisiones que puedan cambiar sustancialmente el resultado y no sea posible inferir. Los controles de coherencia, separación entre instrucciones y contenido, y presentación se aplican con o sin ese archivo.
 
 Cuando se reciba un contexto maestro, ficha editorial o documento de tipo de obra, aplicar primero [interpretación del contexto editorial](../../editor-en-jefe/references/interpretacion-contexto-editorial.md). Separar estructura publicable, instrucciones de desarrollo y controles de calidad. Entregar esa separación al planificador y a las skills de redacción y revisión; ninguna debe convertir una lista de instrucciones en el índice por defecto.
 

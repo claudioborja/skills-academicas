@@ -17,7 +17,7 @@ Los generadores de informes y perfiles exigen `--overwrite` para reemplazar sali
 - En cada revisión o reescritura de prosa, consultar [Writing Prohibitions](../../writing-prohibitions/SKILL.md) para los criterios conceptuales y editoriales que correspondan al género. Aplicar las restricciones narrativas únicamente a pasajes de ficción.
 - Para prosa de no ficción, consultar también [Nonfiction Writing Prohibitions](../../nonfiction-writing-prohibitions/SKILL.md). Aplicar las restricciones compatibles con las convenciones del género, la disciplina y la publicación.
 
-Si el texto combina géneros, aplicar los criterios a cada pasaje según su función. Preservar los hechos, las citas, el significado, la precisión conceptual y las explicaciones necesarias para el rigor académico.
+Cuando el texto combine géneros, aplicar a cada pasaje los criterios que correspondan a su función. Conservar los hechos, las citas, el significado, la precisión conceptual y las explicaciones necesarias para el rigor académico.
 
 ### Modos
 
@@ -26,17 +26,17 @@ Si el texto combina géneros, aplicar los criterios a cada pasaje según su func
 - **Voz desde documentos modelo:** extraer y comparar perfiles según [references/perfil-de-estilo.md](../../humanizador/references/perfil-de-estilo.md). No copiar frases, experiencias ni datos del modelo.
 - **Reporte externo:** interpretar señales de similitud o IA para priorizar revisión. No diagnosticar autoría, acusar plagio ni garantizar resultados frente a detectores.
 
-Redactar contenido nuevo corresponde a `$gestor-redaccion-latinoamerica`; corregir ortografía y ortotipografía corresponde a `$correccion-estilo-ortotipografica`. Resolver primero problemas de evidencia o método con la skill especializada.
+Para redactar contenido nuevo, usar `$gestor-redaccion-latinoamerica`. Para corregir ortografía y ortotipografía, usar `$correccion-estilo-ortotipografica`. Resolver primero los problemas de evidencia o método con la skill especializada.
 
 ### Flujo y protección
 
 1. Identificar el problema y el alcance. Si el insumo es largo, usar `$preprocesador-documentos` para localizar secciones.
 2. Proteger citas textuales, transcripciones, referencias, DOI, URLs, tablas, datos, fórmulas, código y nombres técnicos.
-3. Registrar extensión y función de los bloques: planteamiento, evidencia, explicación, contraste, ejemplo, implicación o transición.
-4. Reescribir prosa propia; precisar generalidades con material disponible y variar entradas/cierres según su función. No inventar hechos, experiencias o ejemplos probatorios.
+3. Anotar la extensión y la función de cada bloque: planteamiento, evidencia, explicación, contraste, ejemplo, implicación o transición.
+4. Reescribir la prosa propia. Precisar las generalidades con el material disponible y variar comienzos y cierres según la función de cada pasaje. No inventar hechos, experiencias ni ejemplos que pretendan servir como prueba.
 5. Conectar párrafos por continuidad conceptual; no sustituir el argumento por conectores. Fusionar fragmentos solo cuando pertenezcan al mismo movimiento argumental.
 6. Verificar sentido, respaldo de citas, desarrollo y voz. No comprimir por sistema ni ampliar con relleno.
-7. Entregar el texto solicitado y, cuando aporte valor, un balance breve de cambios y pendientes.
+7. Entregar el texto solicitado y, si resulta útil, un breve balance de los cambios y los pendientes.
 
 Los rangos de extensión y párrafos proceden del [perfil del proyecto](../../editor-en-jefe/references/perfiles-editoriales.md). Son orientativos; la función y el encargo prevalecen. Si falta evidencia para desarrollar una idea, señalar el vacío.
 
@@ -68,7 +68,7 @@ En los dos transformadores TXT, seleccionar líneas/cambios tras revisión y con
 
 Antes de ejecutar la auditoría léxica, leer [references/auditoria-lexica-citas.md](../../humanizador/references/auditoria-lexica-citas.md) para el manifiesto obligatorio y los límites de cobertura.
 
-Una cita requiere una afirmación concreta y un pasaje que la respalde. Ante una alerta automática, abrir la fuente y comprobar contexto, negaciones, población y alcance antes de retirar, sustituir o reformular una cita. Una puntuación baja puede ser una traducción o limitación del detector; una alta puede ser coincidencia temática.
+Toda cita debe respaldar una afirmación concreta. Si aparece una alerta automática, abrir la fuente y comprobar el contexto, las negaciones, la población y el alcance antes de retirar, sustituir o reformular la cita. Una puntuación baja puede ser una traducción o limitación del detector. Una alta puede ser coincidencia temática.
 
 Ante un reporte externo, separar bibliografía, glosarios, diagramas, lenguaje técnico y citas de la prosa propia editable. No alterar identificadores, datos o terminología correcta porque el reporte marque un idioma distinto.
 

@@ -14,7 +14,7 @@ El registrador exige capítulo, número de figura, ubicación, fecha real de cre
 
 ### Principio rector
 
-Seleccionar cada imagen por su función intelectual, no como decoración. Distinguir siempre entre:
+Elegir cada imagen por lo que aporta a la comprensión, no para decorar. Distinguir entre:
 
 - **Evidencia**: figura o dato procedente de una fuente verificable. No generarla con IA.
 - **Reproducción o adaptación**: material ajeno con licencia compatible y atribución completa.
@@ -24,15 +24,15 @@ No inventar procedencia, autoría, licencia, resultados, escalas, mapas, anatom�
 
 ### Regla de necesidad y orden de preferencia
 
-No establecer cuotas como una imagen por tema, capítulo o página. Incluir una imagen solo cuando explique una relación, proceso, objeto, comparación, evidencia o concepto que el texto comunique peor. Si no puede formularse qué comprende mejor el lector gracias a ella, omitirla.
+No fijar cuotas de imágenes por tema, capítulo o página. Incluir una solo si aclara una relación, proceso, objeto, comparación, evidencia o concepto que el texto no comunica con igual claridad. Si no se puede explicar qué entenderá mejor el lector gracias a ella, omitirla.
 
-Aplicar este orden cuando la modalidad no venga decidida por el usuario: confirmar una necesidad concreta; buscar primero en artículos, libros, repositorios y organismos confiables; integrar únicamente recursos de acceso abierto con licencia compatible verificable; generar cuando no exista una alternativa adecuada o cuando la obra necesite una explicación original específica. No generar para decorar, llenar espacio ni uniformar capítulos.
+Si el usuario no ha elegido el tipo de recurso, confirmar primero la necesidad y buscar en artículos, libros, repositorios y organismos confiables. Integrar únicamente recursos de acceso abierto con licencia compatible y verificable. Generar una imagen si no hay una alternativa adecuada o la obra requiere una explicación original. No generar imágenes para decorar, ocupar espacio o dar uniformidad a los capítulos.
 
 ### Puerta de procedencia antes de generar
 
-No cambiar la modalidad solicitada sin una razón académica concreta. Si el usuario pide localizar una imagen existente, no entregar una generación como sustituto. Si pide editar un recurso, conservarlo como objetivo de edición y no reemplazarlo por una composición nueva. Si pide expresamente una ilustración original conceptual que no representa evidencia, respetar esa elección.
+Respetar la modalidad solicitada, salvo que exista una razón académica concreta para cambiarla. Si el usuario pide localizar una imagen existente, no entregar una generación como sustituto. Si pide editar un recurso, conservarlo como objetivo de edición y no reemplazarlo por una composición nueva. Si pide expresamente una ilustración original conceptual que no representa evidencia, respetar esa elección.
 
-Antes de generar, documentar una decisión de procedencia. Cuando pueda existir un recurso documental o ajeno adecuado, registrar fecha, consultas, repositorios revisados, candidatos, autoría, licencia, adecuación funcional y razón de descarte; abrir la ficha original, porque una miniatura o consulta genérica no basta. Cuando el usuario pida expresamente una creación original y la función no sea probatoria, registrar `No aplica búsqueda de imagen externa`, junto con la solicitud y la justificación editorial. No inventar una búsqueda para satisfacer el formulario. Una política institucional que exija búsqueda previa prevalece sobre esta excepción.
+Antes de generar, documentar una decisión de procedencia. Cuando pueda existir un recurso documental o ajeno adecuado, registrar fecha, consultas, repositorios revisados, candidatos, autoría, licencia, adecuación funcional y razón de descarte. Abrir la ficha original, porque una miniatura o consulta genérica no basta. Cuando el usuario pida expresamente una creación original y la función no sea probatoria, registrar `No aplica búsqueda de imagen externa`, junto con la solicitud y la justificación editorial. No simular una búsqueda para completar el formulario. Si la institución exige buscar primero, esa política prevalece sobre la excepción.
 
 Usar o adaptar con atribución un recurso ajeno cuando comunique la relación necesaria, tenga calidad suficiente y pueda reutilizarse legalmente. Generar solo cuando ningún candidato abierto cumpla la función intelectual, cuando adaptarlo resulte engañoso o cuando la obra requiera una síntesis inédita. Guardar el registro en `06_recursos_visuales/metadata/registro_busqueda_imagenes.md`.
 

@@ -12,7 +12,7 @@ Usa $revisor-resumen-abstract-palabras-clave para redactar o corregir el resumen
 
 ### Objetivo
 
-Este skill condensa obras extensas en piezas breves y de alta densidad informativa. Ayuda a redactar resúmenes y abstracts precisos, sin vaguedad ni frases promocionales.
+Esta skill sintetiza obras extensas en textos breves con alta densidad informativa. Permite redactar resúmenes y abstracts precisos, sin generalidades ni lenguaje promocional.
 
 ### Cuándo usarlo
 
@@ -24,8 +24,8 @@ Este skill condensa obras extensas en piezas breves y de alta densidad informati
 ### Flujo de trabajo
 
 1. Identifica tema, propósito, método y aporte principal.
-2. Reduce el contenido a lo esencial sin trivializarlo.
-3. Redacta resumen o abstract con economía expresiva.
+2. Conserva lo esencial y evita simplificar el contenido en exceso.
+3. Redacta el resumen o abstract con concisión y precisión.
 4. Revisa la prosa del resumen o abstract con [$humanizador](../../humanizador/SKILL.md). Conserva el límite de palabras, la estructura exigida y la correspondencia con el manuscrito.
 5. Selecciona palabras clave representativas y no redundantes.
 

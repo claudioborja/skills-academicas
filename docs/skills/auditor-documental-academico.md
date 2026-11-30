@@ -16,7 +16,7 @@ Consultar [la guía común de ejecución](../../editor-en-jefe/references/portab
 
 ### Objetivo
 
-Generar inventarios compactos para que el agente no tenga que leer un manuscrito completo antes de decidir qué corregir, reordenar o revisar.
+Genera inventarios breves que permitan decidir qué corregir, reorganizar o revisar sin tener que recorrer primero todo el manuscrito.
 
 ### Herramientas automatizadas
 
@@ -31,11 +31,11 @@ python skills/editor-en-jefe/scripts/ejecutar.py auditor-documental-academico/sc
 
 ### Uso
 
-Interpretar los reportes como inventarios y alertas heurísticas. No certifican exhaustividad, respaldo bibliográfico ni calidad editorial. Revisar manualmente los hallazgos y las secciones relevantes; la ausencia de una coincidencia no demuestra una omisión.
+Los reportes ofrecen inventarios y alertas heurísticas. La exhaustividad, el respaldo de las afirmaciones y la calidad editorial requieren revisión. Comprueba los hallazgos en las secciones pertinentes. Que una búsqueda no encuentre coincidencias no demuestra que algo falte.
 
-Ejecutar después de `$preprocesador-documentos` cuando el documento ya esté en Markdown o texto plano. Usar los reportes para decidir si conviene activar tablas/figuras, terminología, preentrega, coherencia o redacción.
+Ejecuta estas herramientas después de `$preprocesador-documentos`, cuando el archivo esté en Markdown o texto plano. Usa los informes para decidir si hace falta revisar tablas y figuras, terminología, preentrega, coherencia o redacción.
 
-En libros, usar `--estructura` con el índice Markdown autorizado cuando exista. El control detecta encabezados no previstos, rótulos operativos filtrados al manuscrito, casillas, cercas de código, marcadores de trabajo, niveles saltados y títulos duplicados. Sus alertas no deciden por sí solas si un subtítulo legítimo debe eliminarse: revisarlas antes de corregir.
+En libros, si hay un índice autorizado en Markdown, pásalo con `--estructura`. El control señala encabezados imprevistos, rótulos operativos que llegaron al manuscrito, casillas, cercas de código, marcas de trabajo, saltos de nivel y títulos duplicados. Revisa cada alerta antes de corregir: por sí sola no determina que un subtítulo legítimo deba eliminarse.
 
 ## Recursos incluidos
 

@@ -22,7 +22,7 @@ Cuando exista un índice autorizado, pasar su ruta con `--estructura`. Resolver 
 
 ### Objetivo
 
-Realizar la auditoria final de forma y presentacion. No se centra en la escritura de fondo, sino en que el manuscrito llegue limpio, consistente y listo para entrega academica o editorial.
+Realizar la auditoría final de forma y presentación para que el manuscrito llegue limpio, coherente y listo para la entrega académica o editorial. Esta revisión no sustituye la evaluación del contenido.
 
 Cuando un libro requiera identidad visual, composición tipográfica y una arquitectura de Word capaz de resistir futuras adiciones o eliminaciones, activar primero `$disenador-maquetador-word`. Esta skill conserva esa dirección aprobada y comprueba requisitos, limpieza y entrega; no la sustituye por el formato genérico del conversor.
 
@@ -51,14 +51,14 @@ El conversor conserva valores operativos para una maqueta de libro cuando no rec
 
 ### Flujo De Trabajo
 
-El contexto maestro no es un requisito de preentrega. Si falta, determinar la estructura y el formato desde el encargo, el manuscrito, la plantilla y el perfil editorial disponible. Comprobar igualmente títulos, numeración, marcas visibles, tablas, figuras y paginación; no exigir una matriz previa ni asumir cuotas o convenciones de otra obra.
+El contexto maestro no es indispensable para la preentrega. Si no está disponible, determinar la estructura y el formato a partir del encargo, el manuscrito, la plantilla y el perfil editorial. Aun así, comprobar títulos, numeración, marcas visibles, tablas, figuras y paginación. No exigir una matriz previa ni trasladar cuotas o convenciones de otra obra.
 
 Para libros con contexto maestro, leer [interpretación integral del contexto](../../editor-en-jefe/references/interpretacion-contexto-editorial.md) y recibir su matriz de requisitos y jerarquía acordada. Comparar los encabezados reales antes de exportar; no maquetar como contenido instrucciones, roles, checklist ni pendientes de producción. Aplicar las convenciones de todo el contexto y documentar conflictos, no únicamente su checklist final.
 
-Tras exportar, renderizar el DOCX a páginas o PDF y revisar jerarquía, numeración, separación de capítulos, tablas, figuras y pies. Buscar marcas Markdown literales, cercas, casillas, separadores heredados, títulos duplicados y rótulos de trabajo, distinguiéndolos de notación legítima. Corregir en la fuente o estilos y volver a inspeccionar las páginas afectadas. Sin renderizado, informar revisión visual pendiente y no afirmar que la maquetación está validada.
+Tras exportar, renderizar el DOCX a páginas o PDF y revisar jerarquía, numeración, separación de capítulos, tablas, figuras y pies. Buscar marcas Markdown literales, cercas, casillas, separadores heredados, títulos duplicados y rótulos de trabajo, distinguiéndolos de notación legítima. Corregir el documento fuente o sus estilos y volver a revisar las páginas afectadas. Sin renderizado, informar revisión visual pendiente y no afirmar que la maquetación está validada.
 
-1. Revisar estructura general y preliminares.
-2. Verificar titulos, numeracion y jerarquia.
+1. Revisar la estructura general y las secciones preliminares.
+2. Verificar títulos, numeración y jerarquía.
 3. Comprobar uniformidad de tablas, figuras, citas, bibliografia y anexos.
    - Confirmar numeración consecutiva del cuerpo y series independientes de figuras; en APA, tratar aparte tablas/figuras de apéndices (A1, A2, etc.).
    - Verificar que cada tabla o imagen tenga una función declarada y una llamada pertinente desde el texto.
@@ -66,7 +66,7 @@ Tras exportar, renderizar el DOCX a páginas o PDF y revisar jerarquía, numerac
    - Rechazar recursos decorativos, insertados por cuota o sin valor explicativo.
    - Confirmar derechos/licencia de recursos externos y declaración de generación según el proyecto. Acceso abierto y anexo de prompts son políticas editoriales, no requisitos universales APA.
    - Confirmar que pies, notas, citas y referencias cumplen la skill normativa seleccionada.
-4. Detectar residuos de edicion, marcas y formatos inconsistentes.
+4. Detectar residuos de edición, marcas y formatos inconsistentes.
 5. Si hay un Markdown de trabajo, convertirlo primero a DOCX y comprobar que cada tabla sea una tabla real de Word.
 6. Generar después el TXT final limpio como respaldo complementario.
 7. Entregar el `.docx` para edición y el `.txt` para preservación.

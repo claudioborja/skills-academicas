@@ -12,11 +12,11 @@ Usa $redaccion-articulo-cientifico-imryd para planificar, redactar o revisar un 
 
 ### Objetivo
 
-Guiar la construcción de artículos científicos publicables con estructura IMRyD/IMRAD y criterios editoriales de revista. Coordinarse con las otras skills académicas cuando el trabajo necesite planificación general, citas, tablas, resumen, revisión de estilo, respuesta a pares o control bibliográfico.
+Orientar la preparación de artículos científicos con estructura IMRyD/IMRAD y según los criterios de la revista. Coordinar las skills académicas pertinentes cuando se requiera planificación, gestión de citas y tablas, revisión del resumen o del estilo, respuesta a pares o control bibliográfico.
 
 ### Regla Central
 
-No inventar datos, resultados, fuentes, tamaño muestral, instrumentos, análisis estadísticos, aprobación ética ni hallazgos. Si falta información empírica, señalar el vacío y proponer una forma precisa de obtenerla o redactar con alcance limitado.
+No inventar datos, resultados, fuentes, tamaños muestrales, instrumentos, análisis estadísticos, aprobaciones éticas ni hallazgos. Cuando falte evidencia empírica, señalar qué falta y proponer cómo obtenerla o limitar el alcance de la redacción.
 
 ### Activación Operativa
 
@@ -41,7 +41,7 @@ Si el usuario pide citas, bibliografía o normas de revista:
 
 1. Diagnosticar el tipo de artículo: original empírico, revisión, estudio de caso, comunicación breve, ensayo científico, artículo metodológico o artículo derivado de tesis.
 2. Identificar revista, audiencia, idioma, norma bibliográfica, límite de palabras y estructura requerida. Si falta revista, trabajar con IMRyD estándar y dejar advertencia.
-3. Construir la pregunta, brecha, objetivo y contribución. No redactar resultados sin datos verificables.
+3. Precisar la pregunta, la brecha, el objetivo y la contribución. No redactar resultados sin datos verificables.
 4. Verificar los resultados disponibles con el alcance que permitan sus fuentes. Documentar por separado errores confirmados, inconsistencias, resultados no verificables y asuntos que requieren revisión metodológica; no corregir el manuscrito sin trazabilidad.
 5. Diseñar el mapa IMRyD:
    - Introducción: problema, literatura crítica, brecha, objetivo e hipótesis/pregunta.
@@ -50,11 +50,11 @@ Si el usuario pide citas, bibliografía o normas de revista:
    - Discusión: interpretación, comparación con literatura, contribución, implicaciones, limitaciones y futuras líneas.
 6. Revisar resumen, título y palabras clave al final, no al inicio, salvo que el usuario pida un esquema preliminar.
 7. Coordinar citas, tablas, figuras, estilo y respuesta a revisores con las skills correspondientes. Al redactar o reescribir prosa, aplicar [$humanizador](../../humanizador/SKILL.md) en la revisión de los pasajes ya respaldados por la evidencia. Conservar las convenciones IMRyD, los resultados y el alcance de las afirmaciones.
-8. Cerrar con checklist de envío y riesgos pendientes.
+8. Concluir con la lista de control de envío y los riesgos pendientes.
 
 ### Criterios De Calidad
 
-Exigir alineación entre pregunta, objetivo, método, resultados y discusión. Si una sección promete algo que otra no cumple, marcarlo como inconsistencia.
+Comprobar que pregunta, objetivo, método, resultados y discusión estén alineados. Señalar como inconsistencia cualquier promesa de una sección que otra no satisfaga.
 
 Separar con claridad:
 - resultado observado;

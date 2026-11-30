@@ -14,23 +14,22 @@ Los generadores de informes y perfiles exigen `--overwrite` para reemplazar sali
 
 ### Objetivo
 
-Este skill actúa como una barrera de calidad antes de descargar, citar o aceptar una fuente. Su función es detectar señales de revista, editorial, congreso, plataforma o sitio clonado potencialmente depredador, sin convertir una lista de alerta en una acusación automática.
+Esta skill ayuda a evaluar una fuente antes de descargarla, citarla o aceptarla. Detecta señales de prácticas potencialmente depredadoras en revistas, editoriales, congresos, plataformas y sitios clonados. Una alerta por sí sola es insuficiente para acusar a una publicación.
 
 ### Regla central
 
-Antes de usar una fuente bibliográfica, verifica tres capas:
+Antes de usar una fuente, comprueba tres aspectos:
 
 1. DOI verificable y texto completo accesible.
 2. Reputación editorial de la revista, editorial o plataforma.
 3. Coherencia entre sitio oficial, ISSN, indexación, política editorial, revisión por pares, APC, preservación y comité editorial.
 
-Si una fuente falla en DOI/acceso o cae en nivel rojo por reputación editorial, no la descargues ni la cites salvo instrucción explícita del usuario.
+Si la fuente no tiene DOI verificable o texto completo accesible, o recibe una clasificación roja por su reputación editorial, no la descargues ni la cites a menos que el usuario lo indique expresamente.
 
 ### Cuándo activarlo
 
-Actívalo dentro de:
+Actívala como parte de:
 
-- `$gestor-referencias-academicas`
 - `$gestor-referencias-academicas`
 - `$revisor-citas-consistencia-bibliografica`
 - `$ajustes-editoriales-bibliograficos`

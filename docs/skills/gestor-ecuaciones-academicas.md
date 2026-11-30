@@ -12,9 +12,9 @@ Usa $gestor-ecuaciones-academicas para revisar las ecuaciones, símbolos, unidad
 
 ### Responsabilidad
 
-Preservar significado matemático, trazabilidad y editabilidad desde el manuscrito hasta la entrega. Tratar una ecuación como contenido científico, no como decoración ni como una imagen. No cambiar operadores, signos, índices, exponentes, límites, agrupaciones, unidades o condiciones para mejorar solamente la apariencia.
+Conservar el significado matemático, la trazabilidad y la posibilidad de editar las ecuaciones desde el manuscrito hasta la entrega. Tratarlas como contenido científico, no como decoración ni como imágenes. No alterar operadores, signos, índices, exponentes, límites, agrupaciones, unidades o condiciones por motivos puramente visuales.
 
-Separar tres revisiones y declarar cuál se realizó:
+Distinguir estas tres revisiones e indicar cuáles se realizaron:
 
 - **Mecánica**: delimitadores, etiquetas, numeración, referencias y sintaxis visible.
 - **Editorial**: notación uniforme, definición de símbolos, legibilidad, ubicación y cumplimiento de la plantilla.
@@ -22,14 +22,14 @@ Separar tres revisiones y declarar cuál se realizó:
 
 ### Flujo
 
-1. Identificar disciplina, audiencia, formato fuente, formato final, plantilla y convención ya usada en la obra.
+1. Identificar la disciplina, la audiencia, los formatos de origen y de entrega, la plantilla y las convenciones que ya usa la obra.
 2. Inventariar ecuaciones en bloque y en línea; conservar una copia del origen y localizar llamadas, definiciones de variables y unidades.
 3. Establecer una notación canónica antes de convertir: símbolos, índices, vectores, matrices, operadores, conjuntos, unidades y condiciones.
-4. Revisar cada ecuación contra el texto y, cuando corresponda, contra la fuente, derivación, datos o implementación que la sustenta. No completar términos ausentes por intuición.
+4. Contrastar cada ecuación con el texto y, cuando corresponda, con la fuente, la derivación, los datos o la implementación que la respalda. No completar por intuición los términos que falten.
 5. Comprobar consistencia dimensional y algebraica solo cuando los supuestos y unidades estén disponibles; marcar lo no verificable.
 6. Numerar únicamente las ecuaciones que deban citarse o que la plantilla exija. Si el destino no prescribe otro sistema, usar números arábigos entre paréntesis al margen derecho —por ejemplo, `(1)`— y una secuencia estable adecuada al producto. Mantener etiquetas y referencias cruzadas automáticas, nunca números escritos manualmente como fuente de verdad.
 7. Convertir al formato de entrega sin rasterizar. En Word, normalizar los espacios OMML accidentales y componer las ecuaciones numeradas en dos columnas —ecuación amplia y número estrecho— antes de validar el OOXML y realizar la inspección autorizada en Microsoft Word. Conservar el formato maestro editable.
-8. Entregar inventario de cambios, incidencias resueltas, incidencias pendientes y límites de la revisión.
+8. Entregar un inventario de los cambios, las incidencias resueltas y pendientes, y los límites de la revisión.
 
 ### Formatos
 
@@ -37,7 +37,7 @@ Separar tres revisiones y declarar cuál se realizó:
 - En Word, usar ecuaciones OMML editables; no pegarlas como capturas. Coordinar con `$maquetacion-academica-preentrega` y la skill de documentos para crear y revisar el DOCX. En este flujo no usar LibreOffice: realizar controles OOXML reproducibles y reservar la comprobación visual final para Microsoft Word u otro motor autorizado expresamente por el usuario.
 - No insertar ejecuciones OMML vacías ni espacios literales entre símbolos para simular separación. El motor matemático debe resolver el espaciado de operadores; conservar los espacios internos del texto descriptivo incluido en una ecuación.
 - Para ecuaciones numeradas en Word, usar una tabla sin bordes de dos columnas: la primera ocupa el ancho restante y centra la ecuación; la segunda tiene ancho fijo suficiente para el número, alineación derecha, centrado vertical y sin ajuste de línea. No reservar una tercera columna vacía para compensar el centrado.
-- Una ecuación extensa puede dividirse dentro del objeto OMML en puntos matemáticamente válidos. No estrecharla, reducirla de forma ilegible ni hacerla saltar de línea solo para conservar una tabla simétrica.
+- Cuando una ecuación extensa deba dividirse dentro del objeto OMML, elegir puntos matemáticamente válidos. No reducir su ancho ni su tamaño hasta volverla ilegible, ni forzar saltos de línea solo para conservar una tabla simétrica.
 - En HTML o EPUB, preferir MathML accesible o la tecnología matemática admitida por el destino. Conservar LaTeX equivalente cuando facilite mantenimiento.
 - Usar SVG o raster solo si el canal final no admite matemáticas editables y el usuario acepta esa limitación; conservar siempre el original editable y documentar la conversión.
 - No sustituir una ecuación por texto Unicode cuando se pierdan estructura, agrupación o accesibilidad.

@@ -12,13 +12,13 @@ Usa $disenador-maquetador-word para diseñar y maquetar este libro como un DOCX 
 
 ### Resultado
 
-Entregar un libro diseñado como `.docx` editable y estable. La composición debe conservar su jerarquía y reorganizarse correctamente cuando se agreguen, eliminen o desplacen párrafos, tablas, figuras o capítulos.
+Entrega el libro en un archivo `.docx` editable y estable. Su jerarquía visual debe mantenerse y adaptarse cuando se agreguen, quiten o reubiquen párrafos, tablas, figuras o capítulos.
 
-El archivo de publicación sigue siendo Word. Se puede generar una representación temporal en PDF o imágenes únicamente para inspeccionar las páginas; no incluirla como entregable salvo petición expresa.
+Word es el formato de publicación. Puedes crear temporalmente un PDF o imágenes para inspeccionar las páginas, pero no los incluyas entre los entregables a menos que el usuario lo solicite.
 
 ### Frontera
 
-Esta skill gobierna la dirección visual y la composición del libro en Word:
+Esta skill define la dirección visual y la composición del libro en Word:
 
 - formato de página, caja de texto, márgenes y secciones;
 - sistema tipográfico y estilos jerárquicos;
@@ -27,7 +27,7 @@ Esta skill gobierna la dirección visual y la composición del libro en Word:
 - navegación, campos, referencias cruzadas y editabilidad;
 - inspección visual y corrección de la maqueta.
 
-No reescribir contenido, cambiar datos, alterar citas ni inventar recursos para equilibrar páginas. Derivar la preparación especializada a `$gestor-imagenes-academicas-libros`, `$gestor-tablas-figuras-pies`, `$gestor-ecuaciones-academicas` o `$gestor-codigo-tecnico-editorial` cuando corresponda. Tras el diseño, `$maquetacion-academica-preentrega` comprueba requisitos académicos, institucionales y de entrega; no debe reemplazar la dirección visual ya aprobada.
+No reescribas el contenido, alteres datos o citas ni inventes recursos para equilibrar páginas. Cuando haga falta trabajo especializado, deriva las imágenes a `$gestor-imagenes-academicas-libros`, las tablas y figuras a `$gestor-tablas-figuras-pies`, las ecuaciones a `$gestor-ecuaciones-academicas` y el código a `$gestor-codigo-tecnico-editorial`. Al terminar el diseño, `$maquetacion-academica-preentrega` comprueba los requisitos académicos, institucionales y de entrega sin sustituir la dirección visual aprobada.
 
 ### Principios no negociables
 
@@ -42,7 +42,7 @@ No reescribir contenido, cambiar datos, alterar citas ni inventar recursos para 
 
 ### Entradas y decisiones
 
-Localizar antes de diseñar:
+Antes de diseñar, identifica:
 
 - manuscrito y formato de origen;
 - plantilla editorial o identidad visual existente;
@@ -53,7 +53,7 @@ Localizar antes de diseñar:
 - reglas institucionales o de la editorial;
 - tablas, figuras, ecuaciones y código que deban permanecer editables.
 
-Si falta una decisión que impida avanzar, solicitar solo esa información. Si no existe una identidad visual prescrita, proponer un sistema sobrio basado en el género y registrar tipografías, tamaños, color, espaciados y supuestos. Leer [dirección visual y perfiles](../../disenador-maquetador-word/references/direccion-visual-y-perfiles.md) cuando deba crearse o reconstruirse ese sistema.
+Si una decisión pendiente impide avanzar, pregunta únicamente por esa información. Cuando no haya una identidad visual definida, propone un sistema sobrio acorde con el género y registra las tipografías, tamaños, colores, espaciados y supuestos. Consulta [dirección visual y perfiles](../../disenador-maquetador-word/references/direccion-visual-y-perfiles.md) para crear o reconstruir el sistema.
 
 ### Flujo de trabajo
 

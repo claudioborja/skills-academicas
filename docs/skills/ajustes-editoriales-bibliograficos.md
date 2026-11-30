@@ -12,7 +12,7 @@ Usa $ajustes-editoriales-bibliograficos para adaptar estas citas y referencias a
 
 ### Objetivo
 
-Este skill aplica una capa editorial sobre la norma bibliográfica base. No sustituye APA, IEEE u otra norma: las filtra y ajusta según exigencias concretas del proyecto, del editor o de la institución.
+Esta skill aplica los requisitos editoriales del proyecto, la revista o la institución sobre la norma bibliográfica elegida. No reemplaza APA, IEEE ni otra norma: ajusta su aplicación a esas exigencias particulares.
 
 ### Cuándo usarlo
 
@@ -25,9 +25,9 @@ Actívalo cuando:
 
 ### Regla central
 
-Registrar las restricciones en el perfil existente del proyecto según `../editor-en-jefe/references/perfiles-editoriales.md`. No duplicar ni endurecer por defecto los criterios de un protocolo metodológico activo.
+Registra las restricciones en el perfil vigente del proyecto, siguiendo `../editor-en-jefe/references/perfiles-editoriales.md`. No dupliques criterios de un protocolo metodológico activo ni los vuelvas más estrictos por iniciativa propia.
 
-Primero identifica la norma bibliográfica base. Después aplica la política editorial adicional sin confundir ambos niveles.
+Identifica primero la norma bibliográfica de base y luego aplica la política editorial adicional. Mantén separados ambos niveles al revisar y justificar los cambios.
 
 ### Tipos de ajustes editoriales frecuentes
 
@@ -41,11 +41,11 @@ Primero identifica la norma bibliográfica base. Después aplica la política ed
 
 ### Flujo de trabajo
 
-1. Identifica la norma bibliográfica base.
-2. Lista las reglas editoriales adicionales.
-3. Revisa el manuscrito y la bibliografía bajo esas reglas.
-4. Marca incumplimientos como editoriales, no como fallos de la norma base.
-5. Corrige, sustituye o elimina entradas según corresponda.
+1. Identifica la norma bibliográfica de base.
+2. Registra los requisitos editoriales adicionales.
+3. Revisa el manuscrito y la bibliografía con ambos criterios.
+4. Señala los incumplimientos como editoriales, no como errores de la norma base.
+5. Corrige, sustituye o elimina las entradas que corresponda.
 
 ### Salida esperada
 

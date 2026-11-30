@@ -22,11 +22,11 @@ Si el documento está en Markdown/TXT o fue convertido por `$preprocesador-docum
 
 ### Objetivo
 
-Este skill organiza el aparato visual y paratextual del documento. Su función es asegurar que tablas, figuras y notas estén justificadas, bien nombradas, bien llamadas desde el texto y uniformemente presentadas.
+Esta skill organiza los recursos visuales y paratextuales del documento. Comprueba que tablas, figuras y notas tengan una función clara, estén bien identificadas, se mencionen en el texto y mantengan una presentación coherente.
 
 ### Regla de necesidad y procedencia
 
-No incluir tablas ni figuras por decoración, simetría, cuota por capítulo o automatismo. Cada recurso debe responder a una pregunta, condensar una comparación, organizar evidencia, mostrar una relación o facilitar una decisión. Si el contenido se entiende igual o mejor en una frase breve, omitir la tabla.
+No incluir tablas ni figuras para decorar, mantener simetría, cumplir una cuota por capítulo o seguir una rutina. Cada recurso debe responder una pregunta, condensar una comparación, organizar evidencia, mostrar una relación o facilitar una decisión. Si una frase breve comunica el contenido igual de bien o mejor, omitir la tabla.
 
 Copiar únicamente tablas de fuentes verificadas de acceso abierto con licencia compatible. Conservar fuente, DOI o URL, licencia y ubicación original. Se permite traducirlas, pero la nota debe indicar `Traducida de...`; si cambia estructura o contenido, indicar `Traducida y adaptada de...` y describir los cambios.
 
@@ -41,8 +41,8 @@ Generar una tabla solo cuando sea una elaboración analítica necesaria para la 
 
 ### Flujo de trabajo
 
-1. Revisa inventario de tablas, figuras y notas.
-2. Verifica si cada elemento tiene función real.
+1. Revisa el inventario de tablas, figuras y notas.
+2. Comprueba que cada elemento cumpla una función.
 3. Uniforma títulos, fuentes, notas y numeración.
    - Numerar tablas en una única secuencia continua para toda la obra: `Tabla 1`, `Tabla 2`, `Tabla 3`. No reiniciar la numeración por capítulo ni usar formas como `Tabla 5.1`, salvo exigencia editorial expresa.
    - Mantener una secuencia independiente y también continua para las figuras: `Figura 1`, `Figura 2`, `Figura 3`.
@@ -50,8 +50,8 @@ Generar una tabla solo cuando sea una elaboración analítica necesaria para la 
    - Introducir cada recurso mediante una llamada previa que explique su función en el argumento.
    - Después de la nota, incorporar un párrafo de análisis sustantivo y una transición antes de preguntas, otro recurso o un nuevo apartado.
    - No considerar la tabla o figura como evidencia autoexplicativa ni usar las preguntas de reflexión como cierre analítico.
-5. Sugiere simplificaciones o reubicaciones.
-6. Mantén las tablas estructuradas en Markdown durante la redacción; no las conviertas manualmente en texto alineado.
+5. Propón simplificaciones o cambios de ubicación cuando ayuden a la lectura.
+6. Mientras redactas, conserva las tablas como tablas Markdown. No las conviertas a mano en texto alineado.
 7. Antes de entrega, coordina con `$maquetacion-academica-preentrega` para generar un DOCX con tablas nativas.
 8. Aplicar a título, numeración, nota, fuente, cita y referencia las reglas de `$gestor-referencias-academicas` u otra skill normativa seleccionada.
 9. Registrar procedencia, traducción, generación y justificación con `scripts/registrar_tabla.py`.
@@ -91,7 +91,7 @@ El script detecta tablas Markdown, reutiliza como título la línea inmediatamen
 
 ### Validación final
 
-- cada tabla o figura cumple una función
+- cada tabla o figura tiene una función clara
 - la numeración es consistente
 - las tablas siguen una secuencia global continua y no una numeración por sección, salvo excepción editorial documentada
 - las llamadas en el texto existen y son correctas

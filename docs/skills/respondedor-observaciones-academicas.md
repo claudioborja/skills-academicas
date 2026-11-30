@@ -16,7 +16,7 @@ Si las observaciones llegan como lista, texto pegado, dictamen o comentarios dis
 
 ### Objetivo
 
-Este skill transforma comentarios externos en un plan de acción claro. Organiza observaciones, las clasifica por tipo, propone respuesta y ayuda a traducirlas en cambios concretos dentro del manuscrito.
+Esta skill convierte los comentarios recibidos en un plan de trabajo trazable. Ordena y clasifica las observaciones, prepara respuestas y las vincula con cambios concretos en el manuscrito.
 
 ### Cuándo usarlo
 
@@ -27,11 +27,11 @@ Este skill transforma comentarios externos en un plan de acción claro. Organiza
 
 ### Flujo de trabajo
 
-1. Reúne todas las observaciones.
-2. Clasifícalas por prioridad y tipo.
-3. Distingue cambios obligatorios, debatibles y aclaraciones.
-4. Propone respuesta respetuosa y técnica.
-5. Vincula cada respuesta con una acción en el manuscrito.
+1. Recopila el conjunto completo de observaciones.
+2. Ordénalas según su prioridad y clasifícalas por tipo.
+3. Separa los cambios requeridos, los que admiten discusión y las solicitudes de aclaración.
+4. Redacta una respuesta técnica y respetuosa para cada observación.
+5. Asocia cada respuesta con la acción correspondiente en el manuscrito.
 
 ### Salida esperada
 

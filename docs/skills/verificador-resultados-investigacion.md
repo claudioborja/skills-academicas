@@ -12,7 +12,7 @@ Usa $verificador-resultados-investigacion para verificar estos resultados, expli
 
 ### Responsabilidad
 
-Comprobar si los resultados presentados pueden sostenerse con los datos, cálculos, métodos y artefactos disponibles; explicar cada problema y preparar una corrección trazable. Separar siempre:
+Determinar qué respaldo ofrecen los datos, cálculos, métodos y artefactos disponibles para los resultados presentados. Explicar los problemas y preparar propuestas de corrección trazables. Distinguir siempre:
 
 1. **verificación mecánica:** operaciones reproducibles, totales, porcentajes, medias y valores repetidos;
 2. **reproducibilidad computacional:** ejecución de código o consultas sobre una copia controlada de los datos;
@@ -20,7 +20,7 @@ Comprobar si los resultados presentados pueden sostenerse con los datos, cálcul
 4. **revisión interpretativa:** relación entre resultado, discusión, conclusión y afirmaciones causales;
 5. **decisión editorial:** aprobar, posponer o rechazar la corrección propuesta.
 
-Una salida sin alertas mecánicas no demuestra que el método, los datos o las conclusiones sean válidos.
+Que una comprobación mecánica no genere alertas no valida por sí mismo el método, los datos ni las conclusiones.
 
 ### Límites y protección de evidencia
 
@@ -48,13 +48,13 @@ Si el usuario solicita solo diagnóstico, no intervenir el manuscrito. Entregar 
 
 #### 1. Congelar fuentes y unidades de análisis
 
-Inventariar manuscrito, datos, tablas, figuras, anexos, instrumentos, diccionario de variables, código, salidas de software y versiones. Calcular huellas cuando la trazabilidad del proyecto lo requiera. Identificar qué artefacto es autoridad para cada resultado y conservar una copia sin alterar.
+Inventariar el manuscrito, los datos, tablas, figuras, anexos, instrumentos, diccionario de variables, código, salidas de software y versiones disponibles. Calcular huellas si el proyecto necesita esa trazabilidad. Para cada resultado, identificar el artefacto de referencia y conservar una copia intacta.
 
 Si solo existe el manuscrito, limitar la revisión a consistencia interna y calidad del reporte. Marcar como `NO_VERIFICABLE` todo cálculo que requiera datos ausentes.
 
 #### 2. Construir el registro de resultados
 
-Asignar un identificador estable (`RES-001`, `RES-002`, etc.) a cada resultado material. Registrar ubicación, afirmación exacta, valor, unidad, población o corpus, fuente, transformación aplicada y destinos donde se repite.
+Asignar a cada resultado relevante un identificador estable (`RES-001`, `RES-002`, etc.). Anotar su ubicación, afirmación textual, valor, unidad, población o corpus, fuente, transformación y demás lugares donde aparece.
 
 Usar `assets/registro-resultados-ejemplo.json` como esquema inicial. Para auditoría mecánica ejecutar:
 
@@ -110,7 +110,7 @@ Asignar uno de estos estados:
 - `CORRECCION_APROBADA`: una persona autorizada aceptó la intervención y su impacto.
 - `CONFLICTO_DE_INTEGRIDAD`: el hallazgo excede una corrección ordinaria y debe seguir la vía institucional o editorial.
 
-No pasar de propuesta a corrección aplicada sin autorización explícita cuando cambien resultados empíricos.
+Si una intervención modifica resultados empíricos, no aplicar la propuesta sin autorización explícita.
 
 #### 7. Documentar cada hallazgo
 
@@ -139,7 +139,7 @@ Aplicar únicamente cambios aprobados sobre una copia versionada. Después:
 4. comprobar tablas, figuras, notas y anexos;
 5. registrar archivos antes/después y evidencia de cierre.
 
-Una corrección numérica que no actualiza sus consecuencias narrativas sigue incompleta.
+La corrección de una cifra queda incompleta mientras no se actualicen sus efectos en la narrativa del manuscrito.
 
 ### Salidas
 

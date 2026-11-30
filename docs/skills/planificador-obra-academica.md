@@ -16,7 +16,7 @@ Consultar [la guía común de ejecución](../../editor-en-jefe/references/portab
 
 ### Objetivo
 
-Este skill diseña la estructura de una obra antes de redactarla. Organiza el proyecto intelectual, delimita su alcance y convierte intuiciones dispersas en un plan de escritura claro, viable y coherente.
+Esta skill define la arquitectura de una obra antes de iniciar la redacción. Delimita el proyecto y convierte las ideas iniciales en un plan de escritura viable y coherente.
 
 ### Cuándo usarlo
 
@@ -27,20 +27,20 @@ Este skill diseña la estructura de una obra antes de redactarla. Organiza el pr
 
 ### Flujo de trabajo
 
-El contexto maestro es opcional. En su ausencia, planificar desde el encargo, los materiales y las preferencias conocidas; proponer el índice cuando falte y registrar los supuestos relevantes. No exigir al usuario una ficha o archivo adicional ni heredar requisitos particulares de otra obra. Ajustar el detalle de planificación al tamaño del trabajo.
+El contexto maestro es opcional. Si no existe, planificar a partir del encargo, los materiales y las preferencias disponibles. Cuando falte un índice, proponerlo y dejar constancia de los supuestos relevantes. No exigir al usuario una ficha o archivo adicional ni heredar requisitos particulares de otra obra. Ajustar el detalle de planificación al tamaño del trabajo.
 
-Si existe un contexto maestro, leer [interpretación del contexto editorial](../../editor-en-jefe/references/interpretacion-contexto-editorial.md) antes de diseñar el índice. La sección que el usuario identifique como estructura general gobierna los capítulos y temas. Las plantillas de desarrollo y checklists orientan la escritura y revisión; no generan apartados automáticamente. Conservar el índice suministrado y proponer aparte cualquier ampliación que cambie su alcance.
+Si existe un contexto maestro, leer [interpretación del contexto editorial](../../editor-en-jefe/references/interpretacion-contexto-editorial.md) antes de diseñar el índice. La sección que el usuario identifique como estructura general gobierna los capítulos y temas. Las plantillas de desarrollo y checklists orientan la escritura y revisión. No generan apartados automáticamente. Mantener el índice recibido. Presentar por separado toda ampliación que altere el alcance.
 
 1. Identifica tema, propósito, lector y nivel académico.
 2. Delimita alcance, exclusiones y profundidad esperada.
 3. Formula la lógica global de la obra.
 4. Conserva el índice suministrado o propone uno cuando falte; deriva los subapartados del contenido autorizado, sin copiar encabezados operativos del contexto.
-5. Asigna función a cada bloque y evita redundancias.
+5. Define la función de cada bloque y elimina solapamientos innecesarios.
 6. Sugiere extensión relativa y orden de escritura.
    - Registrar el objetivo de extensión del proyecto; usar un perfil de libro extenso solo cuando corresponda al encargo.
    - Sustituir ese rango cuando el usuario, convocatoria, editorial o contexto maestro indique expresamente otro.
 7. Para libros, elegir una estructura proporcional según `references/estructura-directorios-libro.md`. Crear solo carpetas necesarias; usar `scripts/inicializar_proyecto_libro.py` únicamente cuando corresponda la estructura completa.
-8. Guarda cada artefacto en la carpeta correspondiente; no acumules manuscrito, fuentes, imágenes y entregables en la raíz.
+8. Ubica cada artefacto en su carpeta. No concentres manuscrito, fuentes, imágenes y entregables en la raíz.
 
 Para libros inicializados, usar `01_planificacion_editorial/03_registro_editorial.md` como continuidad breve entre sesiones. Registrar decisiones vigentes, estado de capítulos, requisitos/controles y la siguiente acción solo cuando una intervención cambie el proyecto de forma sustantiva. No reemplaza la ficha editorial, matrices de evidencia, planes visuales ni los informes de revisión.
 

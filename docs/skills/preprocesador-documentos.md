@@ -14,13 +14,13 @@ Los generadores de informes y perfiles exigen `--overwrite` para reemplazar sali
 
 ### Objetivo
 
-Preparar documentos largos para que las demás skills trabajen con menos contexto y menos riesgo. Convertir a Markdown, segmentar e inventariar bloques protegidos antes de leer o reescribir un manuscrito extenso.
+Preparar documentos extensos para que las demás skills puedan trabajar con menos contexto y reducir el riesgo de alterar contenido. Antes de leer o reescribir, convertir el archivo a Markdown, segmentarlo e inventariar los bloques protegidos.
 
 ### Ejecución multiplataforma
 
 Requiere Python 3.10 o posterior. La entrada principal es `scripts/preprocesar_documento.py`, compartida por Linux, Windows y macOS.
 
-Los ejemplos parten del directorio que contiene `skills/`. Usar rutas absolutas si se trabaja desde otra carpeta. En Linux/macOS usar `python3`; en Windows, `py -3` o `python`.
+Los ejemplos suponen que el comando se ejecuta desde el directorio que contiene `skills/`. Si se parte de otra ubicación, usar rutas absolutas. En Linux y macOS usar `python3`. En Windows usar `py -3` o `python`.
 
 Linux/macOS:
 
@@ -34,7 +34,7 @@ Windows:
 py -3 skills/preprocesador-documentos/scripts/preprocesar_documento.py "ruta/archivo.pdf" "ruta/salida"
 ```
 
-El segundo argumento es opcional: por defecto crea `<nombre>-preprocesado` junto al documento. `--max-words 900` controla la segmentación, entre 100 y 10000 palabras.
+El segundo argumento es opcional. Si se omite, se crea `<nombre>-preprocesado` junto al documento. `--max-words 900` fija el umbral de segmentación. Se aceptan valores de 100 a 10000 palabras.
 
 También están disponibles los lanzadores del sistema:
 
@@ -62,7 +62,7 @@ Si falta el módulo `venv`, instalar el soporte de entornos virtuales de la dist
 
 ### Herramientas individuales
 
-El lanzador común `skills/editor-en-jefe/scripts/ejecutar.py` selecciona el entorno local cuando está disponible y configura UTF-8. En estos ejemplos, sustituir `python` por `python3` en Linux/macOS o por `py -3` en Windows:
+El lanzador común `skills/editor-en-jefe/scripts/ejecutar.py` usa el entorno local si está disponible y configura UTF-8. En estos ejemplos, sustituir `python` por `python3` en Linux/macOS o por `py -3` en Windows:
 
 ```text
 python skills/editor-en-jefe/scripts/ejecutar.py --preparar
@@ -75,7 +75,7 @@ En proyectos de libro, guardar la salida en `RUTA_LIBRO/00_contexto_y_diagnostic
 
 ### Enrutamiento y salida
 
-Usar primero para tesis-libro, artículos IMRyD, humanización, referencias APA7/IEEE y preentrega cuando la entrada sea un documento largo. Entregar Markdown y JSON de conversión, segmentación y bloques protegidos; usar estos mapas para decidir qué fragmentos leer y qué skill activar después.
+Usar esta skill al inicio del trabajo con documentos extensos para convertir tesis en libros, preparar artículos IMRyD, humanizar textos, revisar referencias APA7/IEEE o hacer controles previos a la entrega. Entregar Markdown y JSON de conversión, segmentación y bloques protegidos. Usar estos mapas para decidir qué fragmentos leer y qué skill activar después.
 
 Detectar citas, transcripciones, DOI, URLs, referencias, tablas, código, Mermaid y fórmulas que no deben alterarse. Leer `references/uso-en-workflow.md` para conectar el resultado con las skills especializadas.
 

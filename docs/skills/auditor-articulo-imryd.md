@@ -16,7 +16,7 @@ Consultar [la guía común de ejecución](../../editor-en-jefe/references/portab
 
 ### Objetivo
 
-Producir un diagnóstico rápido de estructura científica antes de redactar, reordenar o enviar un artículo.
+Usa esta auditoría para obtener un panorama estructural del artículo antes de redactarlo, reorganizarlo o enviarlo.
 
 ### Herramientas automatizadas
 
@@ -28,9 +28,9 @@ python skills/editor-en-jefe/scripts/ejecutar.py auditor-articulo-imryd/scripts/
 
 ### Uso
 
-Las expresiones regulares identifican encabezados y palabras, no relaciones científicas. "No detectado" significa ausencia de una coincidencia, no ausencia demostrada de contenido. Comprobar manualmente los pasajes antes de concluir desalineación, falta de evidencia o aptitud para envío. La matriz es una extracción de candidatos, no una evaluación semántica.
+Las expresiones regulares localizan encabezados y palabras. La evaluación de relaciones científicas requiere leer el texto. El aviso «No detectado» indica que la búsqueda no encontró coincidencias. Para confirmar una ausencia, comprueba el pasaje pertinente. Revisa los pasajes antes de concluir que hay desalineación, evidencia insuficiente o condiciones para enviar el artículo. La matriz reúne coincidencias posibles. Su sentido requiere revisión.
 
-Ejecutar después de `$preprocesador-documentos`. Usar el reporte para orientar `$redaccion-articulo-cientifico-imryd` y evitar que el agente lea todo el artículo si solo necesita saber qué sección falla.
+Ejecuta la auditoría después de `$preprocesador-documentos`. Usa el informe para orientar `$redaccion-articulo-cientifico-imryd` y localizar las secciones que requieren atención sin volver a leer el artículo completo cuando no sea necesario.
 
 ## Recursos incluidos
 

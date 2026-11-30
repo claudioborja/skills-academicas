@@ -12,19 +12,19 @@ Usa $nonfiction-writing-prohibitions para aplicar esta especialidad al material 
 
 ### 1. Léxico (tablas 11, 12 y 17)
 
-- L01. PROHIBIDO elegir un término por su apariencia de sofisticación cuando no aporta precisión semántica.
-- L02. PROHIBIDO acumular adjetivos elogiosos sin una propiedad concreta que los justifique.
-- L03. PROHIBIDO usar metáforas gastadas como sustituto de una explicación específica.
-- L04. PROHIBIDO forzar sinónimos que alteren el sentido o produzcan combinaciones léxicas impropias.
+- L01. PROHIBIDO elegir términos por su apariencia sofisticada si no precisan el significado.
+- L02. PROHIBIDO acumular adjetivos elogiosos sin una propiedad concreta que los sustente.
+- L03. PROHIBIDO reemplazar una explicación concreta por metáforas gastadas.
+- L04. PROHIBIDO forzar sinónimos que cambien el sentido o formen combinaciones léxicas impropias.
 - L05. PROHIBIDO repetir fórmulas de énfasis que no modifiquen el contenido de la afirmación.
 - L06. PROHIBIDO emplear intensificadores o valoraciones superlativas sin sustento.
 
 ### 2. Sintaxis (tablas 3 y 17)
 
 - S01. PROHIBIDO convertir todas las explicaciones en contrastes retóricos del tipo «no se trata de X, sino de Y».
-- S02. PROHIBIDO completar artificialmente una enumeración para obtener exactamente tres elementos.
+- S02. PROHIBIDO añadir elementos a una enumeración solo para que tenga tres.
 - S03. PROHIBIDO repetir una misma construcción subordinada en oraciones consecutivas cuando dificulte la lectura.
-- S04. PROHIBIDO prolongar una oración mediante cláusulas que no agreguen información.
+- S04. PROHIBIDO extender una oración con cláusulas que no aporten información.
 - S05. PROHIBIDO uniformar la extensión de las oraciones a costa de su función comunicativa.
 
 ### 3. Gramática y puntuación (tablas 11 y 17)
@@ -42,8 +42,8 @@ Usa $nonfiction-writing-prohibitions para aplicar esta especialidad al material 
 
 ### 5. Citas y testimonios (tablas 3 y 17, sección 3)
 
-- C01. PROHIBIDO fabricar citas, entrevistas o declaraciones.
-- C02. PROHIBIDO reformular las palabras de una fuente y presentarlas como una cita textual.
+- C01. PROHIBIDO inventar citas, entrevistas o declaraciones.
+- C02. PROHIBIDO presentar como cita textual una reformulación de las palabras de una fuente.
 - C03. PROHIBIDO homogeneizar las voces de las personas citadas.
 - C04. PROHIBIDO repetir el contenido de una declaración en la frase que la introduce o comenta cuando no aporte contexto.
 - C05. PROHIBIDO insertar citas decorativas que no respalden ni desarrollen el tema.
@@ -52,7 +52,7 @@ Usa $nonfiction-writing-prohibitions para aplicar esta especialidad al material 
 ### 6. Claridad y desarrollo (tablas 3 y 17)
 
 - D01. PROHIBIDO incorporar detalles que distraigan del asunto tratado.
-- D02. PROHIBIDO reiterar explicaciones sin información adicional.
+- D02. PROHIBIDO repetir explicaciones si no aportan información nueva.
 - D03. PROHIBIDO condensar una explicación hasta eliminar las relaciones necesarias para comprenderla.
 - D04. PROHIBIDO sacrificar información sustantiva por ornamentación verbal.
 
@@ -90,7 +90,7 @@ Usa $nonfiction-writing-prohibitions para aplicar esta especialidad al material 
 
 - E01. PROHIBIDO inventar nombres, instituciones, credenciales, marcas, cifras o acontecimientos y presentarlos como reales.
 - E02. PROHIBIDO atribuir títulos profesionales o especialidades no confirmados.
-- E03. PROHIBIDO presentar suposiciones o datos sin verificar como hechos establecidos.
+- E03. PROHIBIDO presentar como hechos confirmados las suposiciones o los datos no verificados.
 - E04. PROHIBIDO reemplazar información específica disponible y relevante por generalidades imprecisas.
 - E05. PROHIBIDO omitir controversias, limitaciones o consecuencias negativas pertinentes exclusivamente para mantener un tono agradable.
 - E06. PROHIBIDO introducir contenido controversial, oscuro u ofensivo únicamente para modificar la apariencia del texto.

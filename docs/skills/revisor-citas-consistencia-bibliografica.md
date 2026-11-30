@@ -16,7 +16,7 @@ Si el documento está en Markdown/TXT o fue convertido por `$preprocesador-docum
 
 ### Objetivo
 
-Este skill audita la relación entre citas y referencias finales. Revisa integridad, consistencia formal y correspondencia entre cuerpo del texto y bibliografía.
+Esta skill comprueba la correspondencia entre las citas del texto y las referencias finales, además de revisar su integridad y consistencia formal.
 
 ### Cuándo usarlo
 
@@ -31,8 +31,8 @@ Este skill audita la relación entre citas y referencias finales. Revisa integri
    - En IEEE, cargar la guía de `gestor-referencias-academicas` y ejecutar el auditor numérico con `--style ieee --strict` sobre la obra completa. Revisar localizadores, números repetidos, orden de primera aparición y rangos heredados; no renumerar ni borrar automáticamente. No confundir formato numérico con cumplimiento IEEE integral.
 2. Lista todas las citas del cuerpo.
 3. Lista todas las entradas de la bibliografía.
-4. Cruza ambos conjuntos y detecta faltantes o sobrantes.
-5. Revisa inconsistencias de autor, año, título, DOI, revista/editorial y estilo.
+4. Compara ambos conjuntos e identifica citas o referencias faltantes y sobrantes.
+5. Comprueba la consistencia de autores, años, títulos, DOI, datos de revista o editorial y formato bibliográfico.
 6. Activa `$filtro-editoriales-depredadoras` si aparecen revistas, editoriales, congresos, plataformas o URLs dudosas.
 7. Si existe una política editorial adicional, revisa también su cumplimiento y distingue entre error normativo y restricción editorial.
 

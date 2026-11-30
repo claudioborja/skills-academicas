@@ -25,9 +25,9 @@ Si el encargo incluye cumplimiento APA del documento completo, leer también [la
 
 ### Reglas comunes
 
-No inventar autores, fechas, DOI, páginas, resultados ni citas. Abrir y leer el texto completo y el pasaje pertinente antes de respaldar una afirmación; un título, abstract o coincidencia de palabras no demuestra respaldo.
+No inventar autores, fechas, DOI, páginas, resultados ni citas. Antes de respaldar una afirmación, abrir y leer el texto completo y el pasaje pertinente: el título, el resumen o una coincidencia de palabras no bastan para demostrar que la fuente la respalda.
 
-Aplicar la política del proyecto según [../editor-en-jefe/references/perfiles-editoriales.md](../../editor-en-jefe/references/perfiles-editoriales.md). El perfil histórico de fuentes con DOI es una política de selección, no parte de APA o IEEE. Si solo se pide corregir formato, no buscar, excluir ni sustituir fuentes por defecto.
+Seguir la política del proyecto descrita en [../editor-en-jefe/references/perfiles-editoriales.md](../../editor-en-jefe/references/perfiles-editoriales.md). El perfil histórico que prioriza fuentes con DOI es una política de selección. No forma parte de APA ni de IEEE. Si el encargo se limita a corregir el formato, no buscar, excluir o sustituir fuentes por iniciativa propia.
 
 Con Kitchenham activo, su protocolo gobierna admisión, descarga, revisión manual y trazabilidad. Esta skill solo verifica el respaldo y da formato a fuentes admitidas; no cambia criterios de inclusión ni introduce requisitos de DOI o PRISMA.
 
@@ -35,13 +35,13 @@ Con `$revision-sistematica-prisma` activo, respetar su protocolo y distinguir re
 
 ### Flujo
 
-Para libros, aplicar la sección de evidencia de [producción editorial integrada](../../editor-en-jefe/references/produccion-editorial-eficiente.md). Antes de buscar o extraer de nuevo, consultar los originales, extracciones y decisiones del proyecto. Recuperar pasajes con contexto y localizadores; una coincidencia de búsqueda o una fuente admitida no certifica respaldo. No exigir aprobación individual del usuario salvo instrucción o protocolo. Registrar cambios que invaliden evidencia ya usada.
+En libros, seguir la sección de evidencia de [producción editorial integrada](../../editor-en-jefe/references/produccion-editorial-eficiente.md). Antes de repetir una búsqueda o extracción, consultar los originales, las extracciones y las decisiones del proyecto. Recuperar cada pasaje con su contexto y localizador: una coincidencia de búsqueda o la admisión de una fuente no demuestra que respalde la afirmación. No exigir aprobación individual del usuario, salvo que lo indiquen una instrucción o un protocolo. Registrar los cambios que invaliden evidencia ya utilizada.
 
-1. Identificar norma, política de fuentes, alcance de la intervención y carpeta del proyecto.
+1. Identificar la norma, la política de fuentes, el alcance de la intervención y la carpeta del proyecto.
 2. Usar `$automatizador-referencias` cuando haga falta inventariar metadatos, DOI, duplicados o correspondencia entre citas y bibliografía.
 3. En modo de respaldo, identificar la afirmación concreta y sus límites; buscar fuentes pertinentes según [references/busqueda-y-descarga.md](../../gestor-referencias-academicas/references/busqueda-y-descarga.md).
 4. Evaluar reputación y procedencia con `$filtro-editoriales-depredadoras`; distinguir una alerta de una exclusión justificada.
-5. Leer la evidencia, registrar archivo/localizador y explicar qué afirmación respalda. No transferir conclusiones entre contextos sin justificación.
+5. Leer la evidencia, registrar el archivo y el localizador, y precisar qué afirmación respalda. No trasladar conclusiones de un contexto a otro sin justificación.
 6. Formatear con la guía de la norma activa. En IEEE, numerar por primera aparición y reutilizar el número; en APA, mantener autor-año y datos verificables.
 7. Comprobar citas frente a bibliografía con `$revisor-citas-consistencia-bibliografica` cuando el alcance lo requiera.
 8. Marcar datos o respaldos pendientes. Apartar fuentes descartadas conservando trazabilidad; no borrar originales automáticamente.
@@ -66,7 +66,7 @@ Las descargas HTTP(S) reciben nombre único y no reemplazan PDFs existentes; lí
 
 Respaldar cada definición con una fuente pertinente y consultada; distinguir paráfrasis de cita literal y verificar localizadores. Presentar el glosario según el perfil editorial de la obra.
 
-Entregar el texto o bibliografía solicitado, junto con pendientes relevantes. Mantener correspondencia entre citas y referencias con las excepciones de la norma (p. ej., comunicaciones personales), datos trazables y una sola norma. No presentar extracción mecánica como lectura crítica ni cero alertas como certificación integral.
+Entregar el texto o la bibliografía solicitados e indicar los pendientes relevantes. Comprobar la correspondencia entre citas y referencias, incluidas las excepciones de la norma (p. ej., comunicaciones personales). Mantener los datos trazables y aplicar una sola norma. La extracción mecánica no equivale a una lectura crítica, y la ausencia de alertas no certifica el conjunto.
 
 ## Recursos incluidos
 

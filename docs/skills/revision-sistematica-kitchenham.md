@@ -18,7 +18,7 @@ Consultar [la guía común de ejecución](../../editor-en-jefe/references/portab
 
 ### Autoridad Metodológica
 
-Usar Kitchenham y Charters (2007) como autoridad central. Usar Kitchenham (2004) como antecedente, Brereton et al. (2007) para lecciones de aplicación y Wohlin (2014) solo para operacionalizar snowballing compatible con el protocolo.
+Tomar Kitchenham y Charters (2007) como referencia metodológica principal. Considerar Kitchenham (2004) como antecedente, Brereton et al. (2007) por sus lecciones de aplicación y Wohlin (2014) únicamente para operacionalizar un snowballing compatible con el protocolo.
 
 No presentar el trabajo como PRISMA, PRISMA-ScR ni metodología combinada. No activar `$revision-sistematica-prisma` por defecto dentro de un proyecto Kitchenham. Si una skill auxiliar contradice Kitchenham o el protocolo congelado, aplicar Kitchenham y registrar cualquier enmienda.
 
@@ -34,9 +34,9 @@ Leer:
 
 ### Regla De Ejecución
 
-Generar un plan persistente y ejecutarlo. Mantener sincronizados el plan operativo y `00_gestion/02_planificacion/00-02_plan.md`. Actualizar `00_gestion/03_seguimiento/00-03_estado.json` y `00_gestion/03_seguimiento/00-03_bitacora.csv` al iniciar o cerrar fases. Crear snapshots al cerrar protocolo, búsqueda, selección, calidad, extracción, síntesis e informe.
+Crear y ejecutar un plan persistente. Mantener sincronizados el plan operativo y `00_gestion/02_planificacion/00-02_plan.md`. Al abrir o cerrar cada fase, actualizar `00_gestion/03_seguimiento/00-03_estado.json` y `00_gestion/03_seguimiento/00-03_bitacora.csv`. Generar snapshots al concluir el protocolo, la búsqueda, la selección, la evaluación de calidad, la extracción, la síntesis y el informe.
 
-No usar el tamaño del corpus como sustituto de rigor. Hacer que la cantidad de estudios sea consecuencia de pertinencia, evidencia disponible y criterios protocolizados.
+No equiparar el tamaño del corpus con el rigor. La cantidad final de estudios debe resultar de su pertinencia, de la evidencia disponible y de los criterios definidos en el protocolo.
 
 ### Convención Obligatoria De Numeración
 
@@ -87,11 +87,11 @@ Evaluar suficiencia por:
 11. aplicación consistente de criterios;
 12. limitaciones de acceso y cobertura documentadas.
 
-Recomendar cuatro a cinco fuentes principales bien seleccionadas. No considerar suficiente o insuficiente una estrategia únicamente por el número ejecutado.
+Como referencia, recomendar entre cuatro y cinco fuentes principales, seleccionadas por su pertinencia. No juzgar la suficiencia de la estrategia solo por cuántas fuentes se consultaron.
 
 Mantener 300 registros únicos, 100 textos completos, 50 estudios incluidos, 60 % reciente y 90 días desde la búsqueda como referencias operativas configurables con aplicación `advisory`. No bloquear una revisión solo por no alcanzarlas. Usar `external_requirement` únicamente cuando el usuario identifique una obligación institucional, editorial o contractual y registrar su autoridad.
 
-Nunca incluir estudios irrelevantes, duplicar publicaciones, mezclar fenómenos, relajar criterios ni ampliar artificialmente periodo o alcance para alcanzar cifras.
+Nunca incorporar estudios irrelevantes ni publicaciones duplicadas. Tampoco mezclar fenómenos, flexibilizar criterios o ampliar artificialmente el periodo o el alcance para alcanzar una cifra.
 
 ### Inicio Obligatorio
 

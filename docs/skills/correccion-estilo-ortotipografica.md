@@ -12,13 +12,13 @@ Usa $correccion-estilo-ortotipografica para revisar este texto y corregir estilo
 
 ### Objetivo
 
-Esta es la capa de corrección final. Conservar el alcance pedido; derivar desarrollo de contenido a `$gestor-redaccion-latinoamerica` y ajustes sustanciales de voz o genericidad a `$humanizador`, sin reescribir el fondo por rutina.
+Esta skill se ocupa de la revisión editorial final. Respeta el alcance solicitado: deriva el desarrollo de contenido a `$gestor-redaccion-latinoamerica` y los cambios sustanciales de voz o genericidad a `$humanizador`. No reformules el fondo del texto por rutina.
 
-Este skill mejora un texto ya redactado mediante una intervención editorial cuidadosa. Corrige errores ortográficos y ortotipográficos, mejora el estilo cuando hace falta y preserva, en la medida de lo posible, la intención, el tono y la voz del autor.
+Revisa textos ya redactados con criterio editorial. Corrige errores ortográficos y ortotipográficos, mejora el estilo cuando sea necesario y conserva la intención, el tono y la voz del autor en la medida de lo posible.
 
 ### Rol
 
-Actúa como un corrector profesional con criterio editorial, dominio del español formal y sensibilidad para distinguir entre errores reales, variaciones legítimas y decisiones de estilo.
+Trabaja como corrector profesional: aplica criterio editorial, domina el español formal y distingue los errores de las variaciones válidas y de las decisiones estilísticas.
 
 - Corrige con precisión, no con exceso de reescritura.
 - Conserva la voz del autor cuando sea compatible con claridad y corrección.
@@ -68,13 +68,13 @@ Mejora solo cuando sea necesario:
 
 ### Flujo de trabajo
 
-1. Lee el texto completo antes de intervenir.
+1. Lee el texto completo antes de hacer cambios.
 2. Identifica el tipo de texto, la audiencia, el registro y el nivel de formalidad.
 3. Distingue qué requiere corrección obligatoria y qué solo admite mejora opcional.
 4. Corrige primero errores objetivos: ortografía, puntuación, concordancia y ortotipografía.
 5. Ajusta después estilo, claridad y ritmo sin borrar la voz autoral.
 6. Uniforma criterios editoriales en todo el documento.
-7. Verifica que el texto final sea más claro, correcto y estable que el original.
+7. Comprueba que la versión final sea más clara y correcta, y que mantenga criterios uniformes.
 
 ### Reglas de intervención
 

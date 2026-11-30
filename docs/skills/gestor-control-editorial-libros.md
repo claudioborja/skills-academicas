@@ -12,13 +12,13 @@ Usa $gestor-control-editorial-libros para seleccionar y documentar el control ed
 
 ### Responsabilidad
 
-Convertir requisitos editoriales dispersos en un control trazable del libro como producto. Separar siempre la admisibilidad previa a revisión por pares del control técnico posterior a la aceptación. No presentar una comprobación documental como evaluación científica ni como garantía de indexación.
+Reunir los requisitos editoriales dispersos en un control trazable del libro como producto. Distinguir la admisibilidad previa a la revisión por pares del control técnico que se realiza después de la aceptación. Una comprobación documental no equivale a una evaluación científica ni garantiza la indexación.
 
-Si el encargo es transformar el contenido de una tesis, usar primero `$convertidor-tesis-a-libro`. Esta skill recibe el libro ya diagnosticado o transformado y controla su preparación editorial. Si el usuario pide solo diagnóstico, no modificar el manuscrito ni los DOCX.
+Si el encargo consiste en convertir una tesis en libro, empezar por `$convertidor-tesis-a-libro`. Esta skill interviene cuando el libro ya fue diagnosticado o transformado y se necesita controlar su preparación editorial. Si el usuario solicita solo un diagnóstico, dejar intactos el manuscrito y los DOCX.
 
 ### Selección Del Modo
 
-1. Identificar tipo de obra, etapa editorial, forma de autoría de los capítulos y destino declarado.
+1. Identificar el tipo de obra, la etapa editorial, la forma de autoría de los capítulos y el destino declarado.
 2. Para una recomendación reproducible, ejecutar `scripts/seleccionar_control.py` con un JSON que contenga `tipo_obra`, `autoria_capitulos`, `etapa` y `objetivo_bkci`.
 3. Aplicar únicamente los modos resultantes:
    - `control-admisibilidad`: recepción y preparación para revisión por pares;
@@ -26,7 +26,7 @@ Si el encargo es transformar el contenido de una tesis, usar primero `$convertid
    - `preevaluacion-bkci`: solo si BKCI es un objetivo explícito;
    - `control-tecnico-prepublicacion`: después de la aceptación científica.
 4. Registrar cada criterio como `CUMPLE`, `NO_CUMPLE`, `N_A`, `NO_VERIFICABLE` o `PENDIENTE_CONFIRMACION`.
-5. Vincular cada estado con evidencia, explicación, acción requerida, responsable y fecha de comprobación. No completar datos institucionales ni personales por inferencia.
+5. Asociar cada estado con su evidencia, explicación, acción requerida, responsable y fecha de comprobación. No deducir ni completar datos institucionales o personales.
 
 Ejemplo:
 
@@ -48,7 +48,7 @@ Valores admitidos:
 - Leer [perfil BKCI](../../gestor-control-editorial-libros/references/perfil-bkci.md) únicamente cuando el destino declarado sea Book Citation Index; verificar primero la fuente oficial vigente.
 - Leer [trazabilidad e informe](../../gestor-control-editorial-libros/references/trazabilidad.md) para registrar hallazgos, pendientes y cierre sin correcciones silenciosas.
 
-Los seis DOCX originales se conservan en `assets/` como formularios, instructivos y plantillas editables. Copiar el recurso pertinente a un destino nuevo; no sobrescribir el original.
+Los seis DOCX originales están en `assets/` y se conservan como formularios, instructivos y plantillas editables. Copiar el recurso necesario a una nueva ubicación. No reemplazar el original.
 
 ### Coordinación
 

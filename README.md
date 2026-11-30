@@ -1,13 +1,8 @@
 # Skills académicas y editoriales para Codex
 
-Colección de trabajo editorial, coordinada por **Editor en jefe** (`$editor-en-jefe`).
+La colección reúne 36 skills para preparar tesis, libros, artículos científicos y revisiones sistemáticas. Puedes empezar con una tarea acotada, como revisar referencias IEEE, o coordinar varias etapas de una obra hasta la entrega en Word.
 
-Colección de 36 skills coordinadas para planificar, investigar, redactar, revisar, diseñar y entregar tesis, libros, artículos científicos y revisiones sistemáticas. Incluye automatización reproducible para documentos, referencias, imágenes, ecuaciones, tablas, verificación de resultados, contribuciones y autoría, control editorial de libros, diseño profesional en Word, formato APA 7, IEEE y control de preentrega.
-
-La colección está diseñada para trabajar de dos maneras:
-
-- **Uso directo:** invocar una skill cuando la tarea está claramente delimitada.
-- **Uso orquestado:** empezar con `editor-en-jefe` para que seleccione las especialidades necesarias y determine su orden sin repetir intervenciones.
+Si ya sabes qué necesitas, invoca la skill correspondiente. Para un encargo que combina investigación, redacción o preentrega, empieza con **Editor en jefe** (`$editor-en-jefe`). El orquestador elige las especialidades, decide en qué orden intervienen y aprovecha el trabajo ya revisado.
 
 ## Qué resuelve
 
@@ -24,9 +19,9 @@ La colección está diseñada para trabajar de dos maneras:
 - Preprocesamiento de PDF, DOCX, HTML, TXT y Markdown.
 - Diseño y maquetación profesional de libros en Word editable.
 - Exportación y control final de documentos Word y representaciones de revisión.
-- Auditorías mecánicas reproducibles que apoyan, pero no reemplazan, el juicio académico.
+- Auditorías reproducibles para localizar problemas que requieren juicio académico.
 
-El [catálogo completo](docs/skills/README.md) agrupa las especialidades por flujo y contiene una ficha operativa por cada skill, con ejemplos, reglas, comandos, límites, coordinación y recursos.
+Busca la especialidad por etapa del trabajo. Cada ficha explica cuándo usarla, qué materiales necesita y cómo ejecutar sus herramientas. [Catálogo completo](docs/skills/README.md).
 
 ## Mapa completo de skills
 
@@ -83,7 +78,7 @@ El [catálogo completo](docs/skills/README.md) agrupa las especialidades por flu
 | [`revisor-resumen-abstract-palabras-clave`](docs/skills/revisor-resumen-abstract-palabras-clave.md) | Prepara resúmenes, abstracts, sinopsis y palabras clave. |
 | [`respondedor-observaciones-academicas`](docs/skills/respondedor-observaciones-academicas.md) | Convierte observaciones en respuestas y cambios trazables. |
 
-Las skills de redacción integran `$humanizador` al revisar la prosa que redactan o reescriben. Para pulir un borrador existente, invoca `$humanizador` directamente. Si tienes una invocación guardada con `$humanizar-redaccion-academica`, actualízala a `$humanizador`. [Flujo de redacción y revisión](docs/orquestador.md#flujo-de-decisión).
+Las skills de redacción consultan `$humanizador` durante la revisión de estilo. Invócalo directamente si ya tienes un borrador y solo quieres ajustar su voz o fluidez. En tus invocaciones guardadas, sustituye `$humanizar-redaccion-academica` por `$humanizador`. [Flujo de redacción y revisión](docs/orquestador.md#flujo-de-decisión).
 
 ### Recursos técnicos y visuales
 
@@ -105,15 +100,7 @@ Las skills de redacción integran `$humanizador` al revisar la prosa que redacta
 
 ## Editor en jefe
 
-`editor-en-jefe` es la entrada recomendada para encargos que afectan varias etapas o varios artefactos. Su función es identificar:
-
-1. producto final: tesis, libro, artículo o revisión;
-2. etapa real del trabajo;
-3. método y norma aplicables;
-4. materiales disponibles;
-5. skills mínimas necesarias y orden de ejecución.
-
-El orquestador no ejecuta todas las skills por rutina. Mantiene las fronteras entre metodología, evidencia, redacción, revisión, recursos visuales y maquetación. Consulta la [guía del orquestador](docs/orquestador.md) y su [mapa de responsabilidades](editor-en-jefe/references/mapa-responsabilidades.md).
+Al recibir un encargo, `editor-en-jefe` identifica el producto final y la etapa del trabajo. Examina los materiales disponibles, el método y la norma aplicable para decidir qué especialistas intervienen. Cada uno conserva su responsabilidad sobre el método, la evidencia, la prosa, los recursos visuales o la maquetación. [Guía del orquestador](docs/orquestador.md) y [mapa de responsabilidades](editor-en-jefe/references/mapa-responsabilidades.md).
 
 Ejemplo:
 
@@ -153,16 +140,15 @@ Usa $gestor-contribuciones-autoria para preparar la declaración de contribucion
 Usa $verificador-resultados-investigacion para comprobar estos resultados, explicar cada error y preparar informes individuales antes de corregir el manuscrito.
 ```
 
-Las instrucciones normativas están siempre en el `SKILL.md` de cada directorio. Las fichas de `docs/skills/` son guías de navegación y no sustituyen esas instrucciones.
+Consulta `docs/skills/` para localizar una especialidad. Las instrucciones que rigen su ejecución están en el `SKILL.md` de su directorio.
 
 ## Modo de uso sugerido
 
 1. Abre en Codex la carpeta del proyecto y proporciona el encargo y los materiales disponibles.
-2. Invoca `$editor-en-jefe`, indicando producto, lector, alcance y formato final. Puedes comenzar con una idea, un índice o un manuscrito.
-3. Si tienes un contexto de tipo de obra, indica su ruta. Es opcional: mejora la precisión, pero no es requisito para trabajar.
-4. Editor en jefe aplica todo el contexto: propósito, objetivos, alcance, público, enfoque, convenciones y recursos. Distingue el índice publicable de las instrucciones de desarrollo y los controles internos.
-5. Revisa el índice y los supuestos relevantes. Para trabajos extensos, desarrolla y revisa por capítulos manteniendo continuidad y trazabilidad de fuentes.
-6. Si el encargo es un libro completo, la integración y preentrega forman parte del trabajo. La revisión incluye el documento exportado, no solo el Markdown; los pendientes y controles se entregan separados del manuscrito. Un encargo parcial conserva su alcance.
+2. Invoca `$editor-en-jefe` e indica qué producto necesitas, para quién, con qué alcance y en qué formato. Una idea, un índice o un manuscrito sirven como punto de partida.
+3. Si cuentas con un archivo que describe el tipo de obra, indica su ruta. El orquestador toma de ese contexto el propósito, los objetivos, el enfoque, las convenciones y los recursos. Al preparar el índice, distingue los apartados publicables de las instrucciones de trabajo y de los controles internos.
+4. Revisa el índice y los supuestos que afectan el desarrollo. En trabajos extensos, redacta y revisa por capítulos para mantener el hilo de la obra y poder rastrear las afirmaciones hasta sus fuentes.
+5. En un libro completo, integra los capítulos y revisa también el documento exportado antes de la entrega. Presenta los pendientes y controles fuera del manuscrito. En encargos parciales, limita la intervención a lo solicitado.
 
 Con contexto:
 
@@ -189,18 +175,15 @@ Usa $editor-en-jefe para convertir esta tesis en un libro académico de más de
 de cada capítulo y planifica la extensión sin relleno.
 ```
 
-`contexto-tipo-de-obra.md` representa un archivo que aporta el usuario; no se distribuye con la colección. Sus temas y cuotas no son valores predeterminados para otros libros. Las skills también pueden invocarse individualmente.
+En el ejemplo, `contexto-tipo-de-obra.md` es un archivo que aporta el usuario. Sus temas y cuotas se aplican a esa obra.
 
 ## Producción editorial eficiente
 
-El objetivo es entregar una obra completa y revisada, con Word editable cuando se solicite, sin trasladar al lector los controles internos del proyecto. La [política de producción editorial](editor-en-jefe/references/produccion-editorial-eficiente.md) establece:
+Cada capítulo se redacta y se revisa con sus fuentes a la vista. Las extracciones pueden reutilizarse mientras sigan vigentes la fuente y la configuración. Si un fragmento queda corto para comprobar una afirmación, amplía el contexto. Los scripts ayudan con los controles mecánicos y, si algo cambia, se reabren las comprobaciones afectadas. Al integrar el manuscrito se revisan en conjunto la continuidad, la evidencia y la presentación. Los controles internos se entregan por separado y, cuando se solicita, la obra se entrega en Word editable. [Política de producción editorial](editor-en-jefe/references/produccion-editorial-eficiente.md).
 
-- Redacción y revisión integrada por capítulos, conservando una revisión global de continuidad, evidencia y presentación.
-- Reutilización de extracciones y evidencia trazable mientras la fuente y su configuración sigan vigentes; ampliar el contexto cuando el fragmento no sea suficiente.
-- Controles mecánicos mediante scripts y reapertura de las revisiones afectadas por cambios.
-- Organización proporcional: `proyecto.md` y carpetas `fuentes/`, `manuscrito/`, `recursos/` y `entregables/`, creadas según necesidad. El inicializador existente conserva la estructura completa numerada; no tiene una opción compacta.
+Crea `proyecto.md` y las carpetas `fuentes/`, `manuscrito/`, `recursos/` y `entregables/` a medida que el encargo las necesite. El inicializador disponible genera la estructura numerada completa.
 
-SQLite, búsqueda textual y embeddings son opciones de diseño, no un sistema RAG implementado por esta colección. Reducir tiempo sin aumentar tokens ni degradar calidad es un objetivo que requiere medición; no se afirma un ahorro demostrado. Las skills tampoco garantizan la aceptación de una editorial ni sustituyen la validación disciplinar.
+SQLite, la búsqueda textual y los embeddings se contemplan como opciones de diseño. La colección carece de una implementación RAG. Cualquier ahorro de tiempo o tokens se debe medir junto con la calidad del resultado. La validación disciplinar corresponde a los especialistas y la aceptación, a la editorial.
 
 ## Estructura
 
@@ -236,7 +219,7 @@ Requisitos generales:
 - Python con `pip`; `venv` y `ensurepip` solo para crear un entorno opcional.
 - Acceso a los paquetes de Python para preparar las dependencias por primera vez.
 
-Clona el repositorio en una ubicación de trabajo y copia los directorios de skills a `$CODEX_HOME/skills` o `~/.codex/skills`. No copies `docs/`, `.git/` ni los entornos `.runtime/`.
+Clona el repositorio en una carpeta de trabajo. Copia los directorios de skills a `$CODEX_HOME/skills` o `~/.codex/skills`. Deja en el repositorio `docs/`, `.git/` y los entornos `.runtime/`.
 
 En Linux o macOS:
 
@@ -250,13 +233,15 @@ En PowerShell:
 Copy-Item -Recurse <skill> "$env:USERPROFILE\.codex\skills\"
 ```
 
-Para usar el flujo completo deben instalarse juntos el orquestador y las skills que este pueda activar. La documentación detallada de portabilidad está en [`portabilidad.md`](editor-en-jefe/references/portabilidad.md).
+Para ejecutar un flujo completo, instala el orquestador junto con las skills que ese flujo pueda activar. [Portabilidad e instalación](editor-en-jefe/references/portabilidad.md).
 
 ## Automatización y portabilidad
 
 ### Instalación de requerimientos
 
-El archivo [requirements.txt](requirements.txt) enumera directamente las **17 dependencias Python del conjunto completo**, incluidos gráficos y dependencias indirectas: no remite a otros archivos. El instalador pertenece a [Editor en jefe](editor-en-jefe/SKILL.md) y usa por defecto el Python con el que lo ejecutas, aprovechando las librerías ya instaladas que cumplen las versiones requeridas. El entorno virtual es opcional mediante `--entorno`.
+El conjunto completo fija **17 dependencias de Python** en un solo archivo, incluidas las de gráficos y las indirectas. [requirements.txt](requirements.txt).
+
+El instalador de la colección usa el intérprete con el que lo ejecutas y aprovecha las librerías cuyas versiones ya cumplen los requisitos. Si quieres aislar la instalación, usa `--entorno`. [Editor en jefe](editor-en-jefe/SKILL.md).
 
 | Uso | Librerías |
 |---|---|
@@ -266,7 +251,7 @@ El archivo [requirements.txt](requirements.txt) enumera directamente las **17 de
 | Gráficos y sus dependencias | Matplotlib, NumPy, contourpy, cycler, fonttools, kiwisolver, packaging, pyparsing, python-dateutil, six |
 | Mantenimiento de skills | PyYAML |
 
-Las demás importaciones pertenecen a la biblioteca estándar de Python o a módulos internos de la colección. Se conserva una copia plana idéntica dentro de Editor en jefe para distribuir las skills sin la raíz del repositorio; el instalador lee un solo archivo. Los locks especializados permanecen para las herramientas que comprueban perfiles parciales, pero no forman una cadena en la instalación general.
+Las demás importaciones proceden de la biblioteca estándar o de módulos de la colección. Editor en jefe incluye una copia idéntica del archivo de dependencias para instalaciones que prescinden de la raíz del repositorio. El instalador general lee un solo archivo y los locks especializados se usan para comprobar perfiles parciales.
 
 Desde la raíz de esta colección, en Linux o macOS:
 
@@ -287,13 +272,17 @@ python editor-en-jefe/scripts/instalar_requisitos.py --comprobar
 python editor-en-jefe/scripts/instalar_requisitos.py --entorno "ruta/entorno-nuevo"
 ```
 
-`--comprobar` no instala ni crea archivos: devuelve 0 si las dependencias están listas y 1 si faltan o hay errores. Los gráficos se incluyen por defecto; `--graficos` se conserva por compatibilidad con comandos anteriores. Las ejecuciones posteriores comprueban versiones e importaciones, omiten la instalación si todo está correcto y ejecutan `pip check`. Si encuentran versiones incompatibles o importaciones dañadas, informan el problema y permiten elegir un entorno nuevo sin reemplazar paquetes existentes.
+`--comprobar` ejecuta la verificación sin instalar paquetes ni crear archivos. Devuelve 0 si las dependencias están listas y 1 si encuentra faltantes o errores. El perfil predeterminado incluye gráficos y sigue aceptando `--graficos` por compatibilidad.
 
-No es necesario activar el entorno para usar `ejecutar.py`. Si eliges `--entorno`, define `SKILLS_RUNTIME_DIR` con esa misma ruta en futuras ejecuciones (`export SKILLS_RUNTIME_DIR="ruta"` en Linux/macOS; `$env:SKILLS_RUNTIME_DIR="ruta"` en PowerShell).
+En ejecuciones posteriores, el instalador verifica versiones e importaciones. Si los paquetes cumplen los requisitos, omite la instalación y ejecuta `pip check`. Ante versiones incompatibles o importaciones dañadas, informa qué falló y permite elegir un entorno nuevo para conservar los paquetes existentes.
 
-Python y pip deben estar instalados previamente. Por defecto se añaden los paquetes faltantes al Python actual, que puede ser del sistema o un entorno ya activado. Si el sistema bloquea pip por permisos o por un entorno administrado externamente, el instalador informa el error; no fuerza privilegios ni `--break-system-packages`. Puedes elegir `--entorno` en ese caso. Para revisar visualmente un DOCX, usar Microsoft Word u otro motor autorizado expresamente; LibreOffice no forma parte de este flujo. Poppler puede emplearse para inspeccionar PDF ya generados. Fuentes tipográficas y otras herramientas externas dependen de la maqueta requerida.
+Si instalas con `--entorno`, el lanzador `ejecutar.py` puede usar ese entorno sin activarlo. Define `SKILLS_RUNTIME_DIR` con la ruta elegida. En Linux y macOS usa `export SKILLS_RUNTIME_DIR="ruta"`. En PowerShell usa `$env:SKILLS_RUNTIME_DIR="ruta"`.
 
-La implementación utiliza Python y rutas nativas para Windows, Linux y macOS; la validación ejecutada en Linux no sustituye las pruebas nativas en los otros sistemas. La disponibilidad de los paquetes fijados depende de que existan wheels compatibles con tu versión de Python y arquitectura.
+La instalación requiere Python y pip. Los paquetes faltantes se agregan al intérprete actual, sea el del sistema o el de un entorno activado. Si pip queda bloqueado por permisos o porque el entorno se administra externamente, el instalador informa el problema y puedes usar `--entorno`. Se respetan los permisos del sistema y se prescinde de `--break-system-packages`.
+
+Para revisar visualmente un DOCX, usa Microsoft Word u otro motor autorizado expresamente. El flujo prescinde de LibreOffice. Poppler sirve para inspeccionar PDF ya generados. Las fuentes y otras herramientas externas dependen de la maqueta.
+
+Los scripts usan Python y rutas nativas en Windows, Linux y macOS. Las pruebas en Linux cubren ese entorno. En Windows y macOS se requiere comprobación nativa, y la instalación depende de que existan wheels compatibles con la versión de Python y la arquitectura.
 
 ### Ejecución de herramientas
 
@@ -321,11 +310,11 @@ python editor-en-jefe/scripts/validar_coleccion.py \
   --out /ruta/fuera-del-repositorio/validacion.json
 ```
 
-La salida 0 representa controles ejecutados sin fallos ni pruebas omitidas; no convierte una auditoría mecánica en certificación académica o científica.
+El código de salida 0 indica que los controles se ejecutaron sin fallos ni pruebas omitidas. Su alcance es mecánico. La certificación académica o científica exige una evaluación distinta.
 
 ## Regenerar la documentación
 
-Las fichas de `docs/skills/` se generan desde los `SKILL.md` y recursos reales:
+El generador reconstruye las fichas de `docs/skills/` a partir de los `SKILL.md` y sus recursos. Al escribir en esa carpeta con `--overwrite`, la redacción de los `SKILL.md` reemplaza también los ajustes editoriales hechos directamente en las fichas.
 
 ```text
 python editor-en-jefe/scripts/generar_documentacion_skills.py \
@@ -334,14 +323,14 @@ python editor-en-jefe/scripts/generar_documentacion_skills.py \
   --overwrite
 ```
 
-El generador no incluye directorios ocultos, entornos, cachés ni bytecode. Al regenerar desde una copia de trabajo con respaldos históricos, puede incorporarlos al catálogo: antes de distribuirlo, sustituye esos enlaces locales por una nota de exclusión, o genera las fichas desde una copia limpia de las fuentes.
+El generador excluye directorios ocultos, entornos, cachés y bytecode. Para evitar que un respaldo histórico termine enlazado en el catálogo, genera las fichas desde una copia limpia. Si trabajas desde una copia con respaldos, sustituye esos enlaces por una nota de exclusión antes de distribuirla.
 
 Los entornos locales, credenciales y manuscritos privados quedan fuera del repositorio. Las dependencias instaladas en `.runtime/` no deben copiarse entre equipos.
 
 ## Distribución y carga del repositorio
 
-La distribución Git incluye instrucciones, scripts, pruebas, documentación y versiones fijadas de dependencias. Excluye entornos instalados, intérpretes portables, wheels, cachés y respaldos históricos ZIP. El manifiesto del runtime se conserva como referencia; los binarios no están incluidos en el paquete de fuentes.
+La distribución Git contiene las instrucciones, los scripts, las pruebas, la documentación y las versiones fijadas de las dependencias. El manifiesto del runtime documenta sus componentes. Los entornos instalados, intérpretes portables, wheels, cachés y respaldos históricos ZIP se mantienen fuera del paquete de fuentes.
 
-Para preparar los intérpretes y wheels opcionales consulta `python editor-en-jefe/scripts/preparar_runtime_portable.py --help`. Esta preparación descarga recursos externos; no es necesaria para instalar las dependencias con el procedimiento anterior. Se han preparado recursos para Linux x86_64, Windows x86_64 y macOS Intel/ARM, pero la ejecución nativa en Windows y macOS sigue pendiente.
+La preparación opcional de intérpretes y wheels descarga recursos externos. Consulta `python editor-en-jefe/scripts/preparar_runtime_portable.py --help` si necesitas distribuirlos. Hay recursos preparados para Linux x86_64, Windows x86_64 y macOS Intel/ARM. La ejecución nativa en Windows y macOS sigue pendiente.
 
-Antes de publicar, revisa el contenido que se añadirá a Git: `.gitignore` no retira archivos ya versionados y no detecta por sí solo documentos privados. No se incluyen manuscritos de ejemplo ni se configura automáticamente un destino remoto. Los paquetes locales de entrega se guardan en `dist/`, excluido de Git.
+Los paquetes locales de entrega se guardan en `dist/`. Revisa los archivos seleccionados antes de publicar y deja fuera los paquetes generados y cualquier material privado. Una regla de exclusión solo afecta a archivos sin seguimiento. La colección se distribuye sin manuscritos de ejemplo y deja la configuración del remoto a cargo de quien la instala.

@@ -18,11 +18,11 @@ Consultar [la guía común de ejecución](../../editor-en-jefe/references/portab
 
 ### Objetivo
 
-Delegar en scripts las tareas repetibles de referencias: detectar citas, separar bibliografía, extraer DOI, consultar metadatos, inventariar fuentes y producir reportes compactos.
+Usa los scripts para resolver tareas repetibles de gestión bibliográfica: localizar citas, separar la bibliografía, extraer DOI, consultar metadatos, inventariar fuentes y generar informes breves.
 
 ### Regla Central
 
-No inventar metadatos. Si DOI, año, autores, revista, volumen, número o páginas no son verificables, marcar `pendiente` y dejar que la skill bibliográfica especializada decida.
+No inventes metadatos. Si no puedes verificar el DOI, año, autoría, revista, volumen, número o páginas, marca el dato como `pendiente` y deriva la decisión a la skill bibliográfica especializada.
 
 ### Herramientas automatizadas
 
@@ -34,7 +34,7 @@ python skills/editor-en-jefe/scripts/ejecutar.py automatizador-referencias/scrip
 
 Acepta uno o varios DOI. Consulta Crossref si hay red; si falla, conserva el DOI y marca metadatos pendientes.
 
-La salida es preliminar en ambas normas. IEEE genera borradores de artículos de revista; otros tipos y datos esenciales incompletos quedan pendientes sin aplicarles una plantilla errónea. Revisar abreviatura oficial, versión/fecha, mes, autoría y localizadores. `borrador` no equivale a cumplimiento; `pendiente` exige completar o seleccionar el modelo adecuado. El año de depósito del DOI no se usa como año de publicación.
+Los resultados son preliminares tanto en APA como en IEEE. En IEEE se generan borradores para artículos de revista. Otros tipos de fuente y los registros sin datos esenciales quedan pendientes, sin forzarlos a una plantilla inadecuada. Comprueba la abreviatura oficial, la versión o fecha, el mes, la autoría y los localizadores. La etiqueta `borrador` indica que la referencia aún requiere revisión de la norma. La etiqueta `pendiente` indica que faltan datos o que debes elegir el modelo correspondiente. No uses el año en que se depositó el DOI como año de publicación.
 
 #### Auditoría De Citas Y Bibliografía
 
@@ -42,7 +42,7 @@ La salida es preliminar en ambas normas. IEEE genera borradores de artículos de
 python skills/editor-en-jefe/scripts/ejecutar.py automatizador-referencias/scripts/auditar_citas_bibliografia.py manuscrito.md --out auditoria.md --json-out auditoria.json
 ```
 
-Detecta citas numéricas, citas APA probables, referencias finales, DOI, citas sin referencia y referencias no citadas.
+Localiza citas numéricas y posibles citas APA, referencias finales, DOI, citas sin entrada bibliográfica y referencias que no aparecen citadas.
 
 Para una obra completa IEEE añadir `--style ieee --strict`: reconoce localizadores, alerta de rangos comprimidos, orden incorrecto y números duplicados; devuelve 1 si hay errores mecánicos. Sin `--strict` conserva salida 0 para generar informes. No renumera ni borra fuentes. Requiere sección explícita Referencias/References/Bibliografía; si falta, avisa y no infiere bibliografía de citas del cuerpo. Fragmentos, expresiones matemáticas y encabezados no estándar requieren revisión. Siempre informa alcance parcial.
 
@@ -52,7 +52,7 @@ Para una obra completa IEEE añadir `--style ieee --strict`: reconoce localizado
 python skills/editor-en-jefe/scripts/ejecutar.py automatizador-referencias/scripts/inventario_fuentes.py referencias-descargadas --recursive --out fuentes.md --json-out fuentes.json
 ```
 
-Lista archivos fuente, tamaño, extensión, DOI probable y decisión inicial.
+Enumera los archivos fuente e informa su tamaño, extensión, DOI probable y decisión preliminar.
 
 #### Normalizar Referencias
 
@@ -60,9 +60,9 @@ Lista archivos fuente, tamaño, extensión, DOI probable y decisión inicial.
 python skills/editor-en-jefe/scripts/ejecutar.py automatizador-referencias/scripts/normalizar_referencias.py bibliografia.md --out normalizadas.md --json-out normalizadas.json
 ```
 
-Limpia espacios, detecta estilo probable, DOI y duplicados exactos.
+Normaliza espacios y detecta el estilo probable, los DOI y los duplicados exactos.
 
-La detección de duplicados compara DOI normalizado o texto sin el número inicial. Es una señal para revisión, no deduplicación destructiva ni comprobación semántica de versiones.
+Para detectar duplicados, compara el DOI normalizado o el texto una vez retirado el número inicial. El resultado es una alerta para revisar. No elimina entradas ni determina si dos versiones son equivalentes.
 
 ### Salida Esperada
 

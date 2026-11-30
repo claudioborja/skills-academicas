@@ -12,15 +12,15 @@ Usa $gestor-codigo-tecnico-editorial para preparar y revisar los listados de có
 
 ### Objetivo
 
-Convertir código necesario para comprender una obra técnica en listados editoriales legibles, trazables y exportables, sin alterar su significado ni presentarlo como resultado ejecutado si no hay evidencia de ello.
+Presentar el código que el lector necesita para comprender una obra técnica mediante listados legibles, trazables y exportables. Conservar su significado y no describirlo como ejecutado si no hay evidencia de ejecución.
 
 ### Decisiones editoriales
 
-Antes de formatear, establecer con el autor o perfil editorial qué fragmentos merecen publicación, su lenguaje, lector previsto, versión o entorno cuando importe y si son código ejecutable, pseudocódigo, configuración, salida de consola o transcripción. Preferir fragmentos mínimos que expliquen una decisión; conservar archivos completos, repositorios y datos de prueba como material complementario cuando corresponda.
+Antes de dar formato, acordar con el autor o el perfil editorial qué fragmentos se publicarán, a quién se dirigen y qué lenguaje, versión o entorno requieren. Precisar también si cada bloque es código ejecutable, pseudocódigo, configuración, salida de consola o transcripción. Elegir fragmentos breves que expliquen una decisión. Cuando haga falta, conservar los archivos completos, el repositorio y los datos de prueba como material complementario.
 
 Cada listado publicable debe llevar numeración y título con función, por ejemplo `Listado 3.2. Validación de entrada del formulario.`. Introducirlo en el texto, explicarlo después y usar referencias cruzadas al número, no expresiones vagas como “el código anterior”. No convertir instrucciones para redactar o depurar en contenido publicable.
 
-Mantener literalmente sintaxis, indentación, símbolos, comandos, rutas, variables, mensajes y bloques de salida salvo corrección autorizada y trazable. Diferenciar visualmente código, terminal, configuración, pseudocódigo, errores y resultados. Nunca inventar salidas, rendimiento, compatibilidad, licencias ni resultados de ejecución.
+Conservar literalmente la sintaxis, la indentación, los símbolos, comandos, rutas, variables, mensajes y bloques de salida, salvo que se autorice una corrección documentada. Distinguir visualmente el código de la terminal, la configuración, el pseudocódigo, los errores y los resultados. No inventar salidas, rendimiento, compatibilidad, licencias ni resultados de ejecución.
 
 ### Presentación
 
@@ -32,7 +32,7 @@ Mantener literalmente sintaxis, indentación, símbolos, comandos, rutas, variab
 
 ### Ejecución Python obligatoria
 
-Usar Python para todos los controles, generación y exportación de esta skill. Cada script que necesita paquetes debe declarar un `requirements-lock.txt` local y el lanzador debe instalar ese lock automáticamente en `gestor-codigo-tecnico-editorial/.runtime/<sistema-arquitectura-python>/` en su primer uso. No reutiliza paquetes del Python del equipo ni sustituye esta ruta por LibreOffice.
+Realizar con Python todos los controles, la generación y la exportación de esta skill. Si un script requiere paquetes, debe incluir un `requirements-lock.txt` local. En el primer uso, el lanzador instala esas dependencias en `gestor-codigo-tecnico-editorial/.runtime/<sistema-arquitectura-python>/`. No reutiliza los paquetes del Python del equipo ni cambia este flujo por LibreOffice.
 
 La distribución incluye intérpretes completos para Linux x64, Windows x64, macOS Intel y macOS Apple Silicon en `runtime/python/`. Si está presente el de la plataforma actual, se usa para crear el entorno aislado. No copiar un único intérprete o `.runtime` entre sistemas: cada binario debe corresponder a su sistema y arquitectura. Para renovar los cuatro intérpretes y su manifiesto SHA-256, ejecutar `scripts/preparar_interpretes_portables.py` desde una máquina con red.
 
