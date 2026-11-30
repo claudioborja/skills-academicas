@@ -64,12 +64,19 @@ Mejora solo cuando sea necesario:
 ## Flujo de trabajo
 
 1. Lee el texto completo antes de intervenir.
-2. Identifica el tipo de texto, la audiencia, el registro y el nivel de formalidad.
-3. Distingue qué requiere corrección obligatoria y qué solo admite mejora opcional.
+2. Identifica el tipo de texto, la audiencia, el registro y las pautas editoriales aplicables.
+3. Distingue los errores normativos de las variantes admitidas, las recomendaciones académicas y las preferencias editoriales.
 4. Corrige primero errores objetivos: ortografía, puntuación, concordancia y ortotipografía.
 5. Ajusta después estilo, claridad y ritmo sin borrar la voz autoral.
 6. Uniforma criterios editoriales en todo el documento.
 7. Verifica que el texto final sea más claro, correcto y estable que el original.
+
+## Base normativa y criterio de decisión
+
+- Usa la [Ortografía de la lengua española](https://www.rae.es/obras-academicas/ortografia/ortografia-2010) de la RAE y la ASALE como base ortográfica. Consulta la segunda edición del [Diccionario panhispánico de dudas](https://www.rae.es/dpd/) para resolver casos concretos de ortografía, gramática y uso.
+- Aplica las reglas obligatorias y conserva las variantes admitidas, incluidas las del español de América, cuando sean adecuadas al registro. Cuando haya varias opciones válidas, aplica la pauta editorial del proyecto o la preferencia expresada por el usuario.
+- Si una exigencia editorial entra en conflicto con una regla obligatoria, señala la discrepancia. Si explicas una corrección normativa discutible, identifica el apartado o la entrada concreta que la respalda.
+- Conserva las citas textuales y los identificadores. Corrige la prosa que los rodea y señala por separado cualquier anomalía del original que requiera revisión.
 
 ## Reglas de intervención
 
@@ -94,9 +101,9 @@ Mejora solo cuando sea necesario:
 ## Preferencias editoriales para libros
 
 - Usar comillas dobles (`"texto"`) y no introducir comillas angulares (`«texto»`) cuando el proyecto siga este perfil.
-- Preferir comas, paréntesis o dos puntos frente a rayas largas en incisos. Conservar la raya o el guion de rango únicamente cuando cumpla una función inequívoca exigida por la norma o el dato.
-- No sustituir guiones necesarios en DOI, apellidos compuestos, códigos, intervalos ni títulos bibliográficos reproducidos fielmente.
-- Verificar al cierre que no queden los caracteres `«`, `»` o `—` en la prosa propia.
+- Aplicar la preferencia personal de evitar rayas como separadores de incisos en la prosa propia. Usar comas o paréntesis, o reformular con dos puntos o punto cuando la sintaxis lo permita.
+- Conservar los signos que cumplen otra función en DOI, apellidos compuestos, códigos, intervalos, diálogos y citas o títulos reproducidos fielmente.
+- Verificar al cierre el tipo de comillas del perfil y revisar cada raya en su contexto.
 
 ## Salidas posibles
 
