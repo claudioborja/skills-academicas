@@ -7,7 +7,7 @@ description: Úsalo cuando el usuario necesite comprobar que las citas del cuerp
 
 ## Automatización Previa
 
-Reutilizar el informe de `$automatizador-referencias` si corresponde a la misma versión del manuscrito, la misma norma y el mismo alcance. Para IEEE, comprobar que se ejecutó sobre la obra completa con `--style ieee --strict`. Si falta un informe aplicable, ejecutar el cotejo de citas y bibliografía. Normalizar las entradas solo si la revisión lo requiere.
+Reutilizar el informe de `$automatizador-referencias` si corresponde a la misma versión del manuscrito, la misma norma y el mismo alcance. Si falta un informe aplicable, ejecutar el cotejo de citas y bibliografía. Para IEEE, tanto el informe reutilizado como el nuevo cotejo deben corresponder a la obra completa y haberse ejecutado con `--style ieee --strict`. Normalizar las entradas solo si la revisión lo requiere.
 
 ## Objetivo
 

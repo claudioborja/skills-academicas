@@ -15,18 +15,18 @@ Preparar documentos largos para que las demás skills trabajen con menos context
 
 Requiere Python 3.10 o posterior. La entrada principal es `scripts/preprocesar_documento.py`, compartida por Linux, Windows y macOS.
 
-Los ejemplos parten del directorio que contiene `skills/`. Usar rutas absolutas si se trabaja desde otra carpeta. En Linux/macOS usar `python3`; en Windows, `py -3` o `python`.
+Ejecutar los ejemplos desde la raíz del clon o desde el directorio `skills/` de la instalación, donde están `preprocesador-documentos/` y `editor-en-jefe/`. Desde otra ubicación, usar rutas absolutas. En Linux y macOS usar `python3`. En Windows usar `py -3` o `python`.
 
 Linux/macOS:
 
 ```sh
-python3 skills/preprocesador-documentos/scripts/preprocesar_documento.py "ruta/archivo.pdf" "ruta/salida"
+python3 preprocesador-documentos/scripts/preprocesar_documento.py "ruta/archivo.pdf" "ruta/salida"
 ```
 
 Windows:
 
 ```powershell
-py -3 skills/preprocesador-documentos/scripts/preprocesar_documento.py "ruta/archivo.pdf" "ruta/salida"
+py -3 preprocesador-documentos/scripts/preprocesar_documento.py "ruta/archivo.pdf" "ruta/salida"
 ```
 
 El segundo argumento es opcional: por defecto crea `<nombre>-preprocesado` junto al documento. `--max-words 900` controla la segmentación, entre 100 y 10000 palabras.
@@ -34,11 +34,11 @@ El segundo argumento es opcional: por defecto crea `<nombre>-preprocesado` junto
 También están disponibles los lanzadores del sistema:
 
 ```sh
-sh skills/preprocesador-documentos/scripts/preprocesar_documento.sh "ruta/archivo.pdf" "ruta/salida"
+sh preprocesador-documentos/scripts/preprocesar_documento.sh "ruta/archivo.pdf" "ruta/salida"
 ```
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File skills/preprocesador-documentos/scripts/preprocesar_documento.ps1 "ruta/archivo.pdf" "ruta/salida" -MaxWords 900
+powershell -ExecutionPolicy Bypass -File preprocesador-documentos/scripts/preprocesar_documento.ps1 "ruta/archivo.pdf" "ruta/salida" -MaxWords 900
 ```
 
 La entrada Python y el lanzador POSIX requieren Python instalado. En Windows, el lanzador PowerShell busca Python 3.10 o posterior; si falta, instala Python 3.12 mediante `winget` para el usuario actual y vuelve a localizarlo. Si falta `winget` o falla la instalación, informa del problema y se detiene. Valida primero que el archivo de entrada exista.
