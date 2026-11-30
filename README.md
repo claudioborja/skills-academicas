@@ -1,5 +1,7 @@
 # Skills académicas y editoriales para Codex
 
+![Skills académicas: investigación y edición académica](docs/assets/social-preview.png)
+
 La colección reúne 36 skills para preparar tesis, libros, artículos científicos y revisiones sistemáticas. Puedes empezar con una tarea acotada, como revisar referencias IEEE, o coordinar varias etapas de una obra hasta la entrega en Word.
 
 Si ya sabes qué necesitas, invoca la skill correspondiente. Para un encargo que combina investigación, redacción o preentrega, empieza con **Editor en jefe** (`$editor-en-jefe`). El orquestador elige las especialidades, decide en qué orden intervienen y aprovecha el trabajo ya revisado.
