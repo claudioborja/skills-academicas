@@ -1,4 +1,4 @@
-# Writing Prohibitions
+# Prohibiciones de escritura
 
 Prohibiciones de escritura para redactar o revisar ficción y prosa académica, técnica o editorial. Capa transversal compatible con skills especializadas.
 

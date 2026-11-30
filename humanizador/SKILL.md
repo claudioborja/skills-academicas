@@ -9,8 +9,8 @@ Los generadores de informes y perfiles exigen `--overwrite` para reemplazar sali
 
 ## Restricciones editoriales
 
-- En cada revisión o reescritura de prosa, consultar [Writing Prohibitions](../writing-prohibitions/SKILL.md) para los criterios conceptuales y editoriales que correspondan al género. Aplicar las restricciones narrativas únicamente a pasajes de ficción.
-- Para prosa de no ficción, consultar también [Nonfiction Writing Prohibitions](../nonfiction-writing-prohibitions/SKILL.md). Aplicar las restricciones compatibles con las convenciones del género, la disciplina y la publicación.
+- En cada revisión o reescritura de prosa, consultar [Prohibiciones de escritura](../writing-prohibitions/SKILL.md) para los criterios conceptuales y editoriales que correspondan al género. Aplicar las restricciones narrativas únicamente a pasajes de ficción.
+- Para prosa de no ficción, consultar también [Prohibiciones de escritura de no ficción](../nonfiction-writing-prohibitions/SKILL.md). Aplicar las restricciones compatibles con las convenciones del género, la disciplina y la publicación.
 
 Si el texto combina géneros, aplicar los criterios a cada pasaje según su función. Preservar los hechos, las citas, el significado, la precisión conceptual y las explicaciones necesarias para el rigor académico.
 

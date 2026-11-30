@@ -7,7 +7,7 @@ metadata:
   evidence_scope: "Las categorías narrativas son adaptaciones editoriales inspiradas en StoryScope, un estudio de ficción. La sección 7 reúne criterios editoriales adicionales."
 ---
 
-# Writing Prohibitions
+# Prohibiciones de escritura
 
 ## 1. Prohibiciones conceptuales
 
