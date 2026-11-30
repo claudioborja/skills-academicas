@@ -27,9 +27,13 @@ Con `$revision-sistematica-prisma` activo, PRISMA gobierna el reporte y las exte
 
 ### Fuentes con DOI
 
-Perfil histórico predeterminado para buscar nuevas fuentes en una obra ordinaria: DOI verificable, texto completo consultado y reputación editorial evaluada; preferencia por PDF en español sin sacrificar pertinencia. Puede sustituirse por la política del proyecto. No es una exigencia de APA ni de IEEE. No aplicarlo retroactivamente a un corpus Kitchenham ni a una tarea limitada a formatear bibliografía.
+Perfil predeterminado para seleccionar nuevas fuentes de una obra ordinaria. Exigir DOI verificable que corresponda al recurso exacto y acceso al texto completo. Preferir PDF en español si la pertinencia y la calidad son equivalentes. Aplicar el [filtro editorial](../../filtro-editoriales-depredadoras/SKILL.md) para registrar por separado admisibilidad, dictamen editorial y evidencia. La lectura del texto pertinente sigue siendo necesaria antes de citarlo.
 
-La ausencia de fecha se trata según la norma seleccionada salvo prohibición editorial expresa. Los textos sin DOI solo se excluyen cuando el perfil activo lo exige. La lectura real y la prohibición de inventar fuentes se conservan en todos los perfiles.
+Registrar el DOI como requisito de la selección bibliográfica ordinaria, separado de APA o IEEE. Si el encargo se limita a formatear una bibliografía, conservar las fuentes existentes.
+
+En revisiones sistemáticas nuevas y en curso, aplicar la guía original y el método de conducción declarado. Mantener el perfil de fuentes con DOI fuera de la elegibilidad de la revisión. Si su protocolo establece un criterio propio sobre DOI, aplicar ese criterio en la fase prevista y atribuirlo al protocolo. Tramitar cambios únicamente con arreglo al método y al procedimiento de enmienda que correspondan.
+
+La ausencia de fecha se trata según la norma seleccionada salvo prohibición editorial expresa. La lectura real y la prohibición de inventar fuentes se conservan en todos los perfiles.
 
 ### Maqueta editorial de libro
 

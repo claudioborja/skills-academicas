@@ -23,14 +23,14 @@ Reducir consumo de tokens delegando tareas mecanicas a scripts locales: conversi
 | `verificador-resultados-investigacion` | `verificar_resultados.py` | Reproduce porcentajes, sumas, medias, totales y controles de consistencia declarados; genera informe consolidado e informes individuales sin modificar fuentes. No certifica diseño ni interpretación. |
 | `gestor-contribuciones-autoria` | `seleccionar_perfil.py` | Recomienda taxonomías, criterios y formatos por producto y destino; no asigna roles a personas ni decide autoría. |
 | `respondedor-observaciones-academicas` | `observaciones_a_matriz.py` | Convierte observaciones dispersas en matriz de respuesta. |
-| `filtro-editoriales-depredadoras` | `check_editorial_risk.py --file` | Revisa riesgo editorial por nombre individual o lote. |
+| `filtro-editoriales-depredadoras` | `check_editorial_risk.py --file` | Busca coincidencias por nombre o alias en la lista local para corroborarlas durante la evaluación. |
 | `gestor-referencias-academicas` | `pdf_a_contexto.py --profile fuente|imryd|tesis` | Extrae contexto compacto de PDFs con perfiles de lectura. |
 
 ## Flujo recomendado
 
 1. Si llega PDF/DOCX/HTML/TXT/MD largo: usar `$preprocesador-documentos`.
 2. Si se buscan temas, similares, vacíos o líneas posibles: usar `$explorador-temas-articulos`. Si la revisión se reportará con PRISMA: transferir los insumos a `$revision-sistematica-prisma`.
-3. Si ya hay literatura o fuentes: usar `$automatizador-referencias` y `$filtro-editoriales-depredadoras`.
+3. Si hay literatura o fuentes, usar `$automatizador-referencias` para inventariar metadatos y pasar sus candidatos al `$filtro-editoriales-depredadoras` cuando se seleccionen fuentes nuevas o se audite su admisibilidad o procedencia. Reutilizar los dictámenes con evidencia vigente.
 4. Si ya hay manuscrito convertido: usar `$auditor-documental-academico`.
 5. Si hay resultados comprobables o contradictorios: usar `$verificador-resultados-investigacion` antes de fijar discusión y conclusiones.
 6. Si el producto sera articulo cientifico: usar `$auditor-articulo-imryd` y luego `$redaccion-articulo-cientifico-imryd`.

@@ -28,7 +28,7 @@ Elegir por el resultado solicitado. Las siguientes especialidades complementan a
 | Admisibilidad, front matter, preparación BKCI y control prepublicación de libros | `gestor-control-editorial-libros` | Controla evidencia y expediente editorial; no transforma la obra, evalúa su ciencia ni garantiza indexación. |
 | Correspondencia final citas-bibliografía | `revisor-citas-consistencia-bibliografica` | Revisión editorial apoyada por automatización. |
 | Restricciones bibliográficas adicionales | `ajustes-editoriales-bibliograficos` | Distinguir política del proyecto y norma de cita. |
-| Riesgo de procedencia editorial | `filtro-editoriales-depredadoras` | Alertas justificadas; no usar ausencia de DOI como prueba de fraude. |
+| Admisibilidad de fuentes y riesgo de procedencia editorial | `filtro-editoriales-depredadoras` | Dictámenes separados y documentados. En revisiones sistemáticas, el protocolo gobierna la inclusión. |
 | Localizar o generar imágenes | `gestor-imagenes-academicas-libros` | Necesidad, origen, licencia y trazabilidad. |
 | Tablas, figuras y pies | `gestor-tablas-figuras-pies` | Integración editorial, llamadas, numeración y notas. |
 | Ecuaciones, símbolos y unidades | `gestor-ecuaciones-academicas` | Preservar significado, editabilidad, notación y referencias; no certifica por sí sola la validez del modelo. |

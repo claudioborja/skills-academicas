@@ -11,91 +11,62 @@ Los generadores de informes y perfiles exigen `--overwrite` para reemplazar sali
 
 Este skill actúa como una barrera de calidad antes de descargar, citar o aceptar una fuente. Su función es detectar señales de revista, editorial, congreso, plataforma o sitio clonado potencialmente depredador, sin convertir una lista de alerta en una acusación automática.
 
-## Regla central
+## Reglas de decisión
 
-Antes de usar una fuente bibliográfica, verifica tres capas:
-
-1. DOI verificable y texto completo accesible.
-2. Reputación editorial de la revista, editorial o plataforma.
-3. Coherencia entre sitio oficial, ISSN, indexación, política editorial, revisión por pares, APC, preservación y comité editorial.
-
-Si una fuente falla en DOI/acceso o cae en nivel rojo por reputación editorial, no la descargues ni la cites salvo instrucción explícita del usuario.
+- En la selección bibliográfica ordinaria, exige un DOI verificable que corresponda al recurso exacto y acceso a su texto completo antes de admitirlo. Excluye los recursos sin DOI, con DOI ajeno o cuya correspondencia no se pueda verificar. Si una consulta falla temporalmente, registra el DOI como no verificado y mantén la fuente fuera de la selección hasta resolver la incidencia.
+- Emite un dictamen editorial independiente sobre la revista, editorial, congreso o plataforma. En la selección ordinaria, la falta de DOI o de acceso al texto completo determina la inadmisibilidad del recurso. Sustenta el dictamen editorial en su propia evidencia.
+- Cuando el encargo solo evalúe una revista, editorial o congreso, o un protocolo de revisión delegue únicamente la procedencia, emite el dictamen editorial e indica que la admisibilidad del recurso no aplica al alcance del filtro.
+- En revisiones sistemáticas, comunica el dictamen de procedencia y los resultados de las comprobaciones solicitadas a la skill responsable. Aplica únicamente los criterios que indique el protocolo para el control delegado. La decisión de inclusión y sus efectos sobre el corpus corresponden al equipo de revisión.
 
 ## Cuándo activarlo
 
 Actívalo dentro de:
 
 - `$gestor-referencias-academicas`
-- `$gestor-referencias-academicas`
 - `$revisor-citas-consistencia-bibliografica`
 - `$ajustes-editoriales-bibliograficos`
 - `$editor-en-jefe`
+
+En revisiones sistemáticas, seguir el alcance indicado por [PRISMA](../revision-sistematica-prisma/SKILL.md) o por la [coordinación Kitchenham](../revision-sistematica-kitchenham/references/coordinacion-skills.md).
 
 También úsalo cuando el usuario pregunte si una revista, editorial, congreso o fuente es confiable.
 
 ## Flujo de verificación
 
-1. Identifica el nombre exacto de la revista, editorial, congreso o plataforma.
-2. Extrae ISSN, eISSN, DOI, URL oficial, editorial, país y base donde aparece.
-3. Ejecuta si conviene el script local:
-   `python skills/filtro-editoriales-depredadoras/scripts/check_editorial_risk.py "<nombre>"`
-4. Revisa coincidencias en la lista local de alerta.
-5. Verifica directamente, cuando sea posible, en fuentes externas confiables:
-   DOAJ, SciELO, Redalyc, Latindex Catálogo 2.0, Scopus Sources, Web of Science Master Journal List, COPE/OASPA y sitio oficial de la revista.
-6. Evalúa señales de riesgo mediante `references/criterios-verificacion.md`.
-7. Clasifica la fuente como verde, amarillo o rojo.
-8. Usa fuentes verdes. Usa fuentes amarillas solo si son imprescindibles y con nota de cautela. Descarta fuentes rojas.
+1. Identifica el recurso exacto y la entidad que lo publica. Registra DOI, URL e ISSN o eISSN cuando corresponda.
+2. En la selección ordinaria, resuelve y coteja el DOI, comprueba el acceso al texto completo y documenta el motivo de cualquier exclusión. En una revisión sistemática, comprueba solo los elementos delegados por el protocolo y entrega la evidencia al responsable del cribado.
+3. Contrasta entidad, dominio oficial, ISSN y período de cobertura con los registros de los índices que la entidad declara. Revisa las políticas públicas de revisión por pares, costos, identificación del comité y preservación.
+4. Consulta, si aporta evidencia, la lista local o su script. Trata las coincidencias, incluidos los alias exactos, como alertas que requieren corroboración. Aplica los [criterios de verificación](references/criterios-verificacion.md).
+5. Registra cada comprobación con fecha, enlace y resultado. Emite los dictámenes aplicables y la decisión de uso o, cuando corresponda, remite el hallazgo al responsable del cribado.
 
-## Clasificación
+## Dictamen editorial
 
-### Verde
-
-Puede usarse si además cumple DOI y acceso completo.
-
-- Indexación verificable en bases reconocidas.
-- DOI resuelve correctamente y coincide con título, revista y editorial.
-- Sitio oficial claro, HTTPS, ISSN verificable y políticas editoriales completas.
-- Revisión por pares descrita, comité editorial trazable, APC transparente.
-
-### Amarillo
-
-No usar como primera opción. Requiere verificación adicional.
-
-- Revista descontinuada en Scopus o con historial editorial irregular.
-- Indexación declarada pero no confirmada directamente.
-- APC, revisión por pares, comité editorial o preservación poco claros.
-- Sitio regional legítimo pero con información incompleta.
-- Nombre parecido a una revista legítima o riesgo de sitio clonado.
-
-### Rojo
-
-Descartar antes de descargar o citar.
-
-- Aparece en una lista de alerta reconocida o en la lista local del proyecto con estado rojo.
-- Tiene caso legal, sanción, sentencia o historial documentado de prácticas engañosas.
-- Usa métricas falsas, indexación falsa, revisión por pares garantizada o aceptación acelerada.
-- El sitio suplanta una revista legítima o no corresponde al ISSN oficial.
-- La fuente no tiene DOI verificable o no permite acceso completo.
+| Dictamen | Evidencia | Decisión |
+| --- | --- | --- |
+| Verde | Identidad corroborada, prácticas transparentes y ausencia de alertas corroboradas. | Usar si el recurso cumple los requisitos de admisibilidad. |
+| Amarillo | Alertas sin resolver, políticas incompletas, cobertura interrumpida o afirmaciones de indexación sin confirmar. | Priorizar alternativas. Usar solo si el recurso es admisible e imprescindible, con una nota de cautela. |
+| Rojo | Evidencia verificable de suplantación, prácticas engañosas, indexación falsa u otra falta grave atribuible a la entidad evaluada. | Descartar y buscar una alternativa. |
+| Sin dictamen | Evidencia insuficiente para evaluar la entidad o evaluación fuera del alcance. | Registrar el motivo. Si la evaluación editorial es necesaria para usar el recurso, mantenerlo fuera de la selección hasta completarla. |
 
 ## Salida esperada
 
 Cuando audites una fuente, entrega:
 
-- clasificación: verde, amarillo o rojo
-- evidencia consultada
-- decisión: usar, usar con cautela, reemplazar o descartar
-- motivo breve
-- alternativa de búsqueda si se descarta
+- **Admisibilidad del recurso.** Indica admisible, excluido o no aplica, con el DOI, el resultado del cotejo y el estado del acceso al texto completo.
+- **Dictamen editorial.** Indica verde, amarillo, rojo o sin dictamen, identifica la entidad evaluada y justifica el resultado con los hallazgos corroborados y las limitaciones.
+- **Evidencia.** Registra fecha, URL consultada, identificadores pertinentes, resultado de cada comprobación y período de cobertura cuando aplique.
+- **Decisión de uso.** Indica si se puede usar, usar con cautela, mantener fuera de la selección o reemplazar. Propón una alternativa de búsqueda si se descarta.
 
 ## Validación final
 
 Antes de cerrar:
 
-- no se citó ninguna fuente roja
-- las fuentes amarillas quedaron justificadas o reemplazadas
-- toda fuente usada tiene DOI verificable y texto completo accesible
-- no se confundió revista regional de acceso abierto legítimo con publicación depredadora
-- no se acusó una editorial o revista sin evidencia documental
+- en selección ordinaria, las fuentes con dictamen rojo quedaron fuera de la selección
+- en selección ordinaria, las fuentes amarillas quedaron justificadas o reemplazadas
+- en selección ordinaria, toda fuente usada tiene DOI cotejado y texto completo accesible
+- en una revisión sistemática, el informe entrega hallazgos ajustados al protocolo y deja el cierre de la elegibilidad al equipo de revisión
+- cada motivo de exclusión y cada alerta editorial tienen evidencia en el informe
+- la clasificación de revistas regionales de acceso abierto se apoya en los mismos criterios de evidencia
 
 ## Referencias de apoyo
 

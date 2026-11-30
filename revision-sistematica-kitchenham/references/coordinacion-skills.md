@@ -10,7 +10,7 @@ Kitchenham gobierna el método. Activar otras skills solo por necesidad técnica
 | Alcance inicial | `$explorador-temas-articulos` | Clasificar, detectar vocabulario y tabular | No usar protocolo, selector ni conteos PRISMA |
 | Guía PRISMA | `$revision-sistematica-prisma` | No activar por defecto | Solo si existe exigencia externa explícita; no desplaza Kitchenham ni crea una metodología combinada |
 | Metadatos | `$automatizador-referencias` | Inventariar DOI, fuentes y duplicados | No decidir inclusión |
-| Riesgo editorial | `$filtro-editoriales-depredadoras` | Detectar sitios clonados y riesgo | No excluir solo por ausencia de DOI si el protocolo no lo exige |
+| Procedencia y metadatos de fuentes | [Filtro editorial](../../filtro-editoriales-depredadoras/SKILL.md) | Aportar evidencia editorial y las comprobaciones bibliográficas que solicite el protocolo. | Aplicar los criterios de selección de la revisión y registrar su decisión. Mantener fuera del cribado el requisito de DOI del perfil bibliográfico ordinario. |
 | Bibliografía | `$gestor-referencias-academicas` | Formatear citas verificadas | No reemplazar criterios Kitchenham |
 | Consistencia | `$revisor-citas-consistencia-bibliografica` | Cruzar citas y referencias | No agregar fuentes no incluidas |
 | Informe | `$redaccion-articulo-cientifico-imryd` | Organizar si la revista exige IMRyD | No cambiar el método |

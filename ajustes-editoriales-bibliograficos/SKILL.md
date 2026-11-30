@@ -38,9 +38,9 @@ Primero identifica la norma bibliográfica base. Después aplica la política ed
 
 1. Identifica la norma bibliográfica base.
 2. Lista las reglas editoriales adicionales.
-3. Revisa el manuscrito y la bibliografía bajo esas reglas.
-4. Marca incumplimientos como editoriales, no como fallos de la norma base.
-5. Corrige, sustituye o elimina entradas según corresponda.
+3. Revisa el manuscrito y la bibliografía bajo esas reglas. Reutiliza el informe del [filtro editorial](../filtro-editoriales-depredadoras/SKILL.md) y solicita solo las comprobaciones pendientes.
+4. Registra por separado el incumplimiento de DOI o acceso, el dictamen editorial y los errores de formato. Conserva la evidencia y la fecha de verificación.
+5. Corrige, sustituye o elimina entradas según el alcance autorizado. Si un requisito modifica la elegibilidad de un corpus sujeto a protocolo, remite el conflicto al responsable de la revisión para documentar la enmienda.
 
 ## Salida esperada
 

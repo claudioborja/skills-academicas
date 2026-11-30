@@ -15,6 +15,8 @@ Consultar [la guía común de ejecución](../editor-en-jefe/references/portabili
 
 Usar Kitchenham y Charters (2007) como autoridad central. Usar Kitchenham (2004) como antecedente, Brereton et al. (2007) para lecciones de aplicación y Wohlin (2014) solo para operacionalizar snowballing compatible con el protocolo.
 
+Derivar de la pregunta de investigación los criterios de inclusión y exclusión, definirlos en el protocolo y pilotarlos según Kitchenham y Charters (2007, § 6.2.1). Mantener fuera de la selección los criterios editoriales que procedan únicamente de una skill auxiliar o de un perfil bibliográfico ordinario.
+
 No presentar el trabajo como PRISMA, PRISMA-ScR ni metodología combinada. No activar `$revision-sistematica-prisma` por defecto dentro de un proyecto Kitchenham. Si una skill auxiliar contradice Kitchenham o el protocolo congelado, aplicar Kitchenham y registrar cualquier enmienda.
 
 Leer:

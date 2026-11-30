@@ -28,8 +28,8 @@ Este skill audita la relación entre citas y referencias finales. Revisa integri
 3. Lista todas las entradas de la bibliografía.
 4. Cruza ambos conjuntos y detecta faltantes o sobrantes.
 5. Revisa inconsistencias de autor, año, título, DOI, revista/editorial y estilo.
-6. Activa `$filtro-editoriales-depredadoras` si aparecen revistas, editoriales, congresos, plataformas o URLs dudosas.
-7. Si existe una política editorial adicional, revisa también su cumplimiento y distingue entre error normativo y restricción editorial.
+6. Si el alcance incluye admisibilidad o procedencia, reutiliza el informe vigente del [filtro editorial](../filtro-editoriales-depredadoras/SKILL.md) y remite las fuentes pendientes o dudosas. Informa por separado el DOI y acceso, el dictamen editorial y los errores de citación.
+7. Si existe una política editorial adicional, revisa su cumplimiento. En un encargo de formato, conserva las fuentes. En una revisión sistemática, comunica al responsable del protocolo los hallazgos que puedan afectar a la inclusión y conserva el corpus hasta su resolución.
 
 ## Validación final
 
@@ -37,5 +37,5 @@ Este skill audita la relación entre citas y referencias finales. Revisa integri
 - toda referencia usada aparece citada
 - no hay mezcla de estilos
 - no hay años o autores inconsistentes
-- no hay fuentes clasificadas en rojo por reputación editorial
+- los hallazgos de admisibilidad y los dictámenes rojos, cuando se evaluaron, figuran por separado con su evidencia y estado
 - si existe una política editorial adicional, queda claramente separada de la norma bibliográfica base

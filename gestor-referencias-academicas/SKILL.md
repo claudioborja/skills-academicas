@@ -35,7 +35,7 @@ Para libros, aplicar la sección de evidencia de [producción editorial integrad
 1. Identificar norma, política de fuentes, alcance de la intervención y carpeta del proyecto.
 2. Usar `$automatizador-referencias` cuando haga falta inventariar metadatos, DOI, duplicados o correspondencia entre citas y bibliografía.
 3. En modo de respaldo, identificar la afirmación concreta y sus límites; buscar fuentes pertinentes según [references/busqueda-y-descarga.md](references/busqueda-y-descarga.md).
-4. Evaluar reputación y procedencia con `$filtro-editoriales-depredadoras`; distinguir una alerta de una exclusión justificada.
+4. En selección ordinaria, usar el [filtro editorial](../filtro-editoriales-depredadoras/SKILL.md) antes de admitir fuentes nuevas. Conservar por separado el resultado de DOI y acceso, el dictamen editorial y la evidencia. En una revisión sistemática, devolver los hallazgos al responsable del protocolo con el alcance que este indique.
 5. Leer la evidencia, registrar archivo/localizador y explicar qué afirmación respalda. No transferir conclusiones entre contextos sin justificación.
 6. Formatear con la guía de la norma activa. En IEEE, numerar por primera aparición y reutilizar el número; en APA, mantener autor-año y datos verificables.
 7. Comprobar citas frente a bibliografía con `$revisor-citas-consistencia-bibliografica` cuando el alcance lo requiera. Entregarle el informe mecánico disponible e indicar qué versión y norma se auditaron.

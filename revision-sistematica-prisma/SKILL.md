@@ -193,7 +193,7 @@ Clasificar el cierre como:
 
 - `$gestor-referencias-academicas`: localizar, verificar y citar fuentes; el protocolo decide elegibilidad.
 - `$automatizador-referencias`: deduplicación y metadatos; no decide inclusión.
-- `$filtro-editoriales-depredadoras`: evaluar procedencia dudosa sin usarlo como exclusión automática no protocolizada.
+- [Filtro editorial](../filtro-editoriales-depredadoras/SKILL.md): aportar evidencia de procedencia y las comprobaciones bibliográficas que solicite el protocolo. Mantener la política de DOI de la selección bibliográfica ordinaria fuera del cribado. El método de conducción y el protocolo determinan la elegibilidad. Conforme al ítem 5 de PRISMA 2020, reportar los criterios de inclusión y exclusión efectivamente usados y cómo se agruparon los estudios para las síntesis.
 - `$preprocesador-documentos`: convertir y segmentar textos obtenidos legítimamente.
 - `$gestor-tablas-figuras-pies`: integrar diagrama, tablas y llamadas en el manuscrito.
 - `$redaccion-articulo-cientifico-imryd`: adaptar el informe a revista sin alterar método o resultados.
