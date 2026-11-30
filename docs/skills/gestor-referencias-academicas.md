@@ -43,7 +43,7 @@ En libros, seguir la sección de evidencia de [producción editorial integrada](
 4. Evaluar reputación y procedencia con `$filtro-editoriales-depredadoras`; distinguir una alerta de una exclusión justificada.
 5. Leer la evidencia, registrar el archivo y el localizador, y precisar qué afirmación respalda. No trasladar conclusiones de un contexto a otro sin justificación.
 6. Formatear con la guía de la norma activa. En IEEE, numerar por primera aparición y reutilizar el número; en APA, mantener autor-año y datos verificables.
-7. Comprobar citas frente a bibliografía con `$revisor-citas-consistencia-bibliografica` cuando el alcance lo requiera.
+7. Comprobar citas frente a bibliografía con `$revisor-citas-consistencia-bibliografica` cuando el alcance lo requiera. Entregarle el informe mecánico disponible e indicar qué versión y norma se auditaron.
 8. Marcar datos o respaldos pendientes. Apartar fuentes descartadas conservando trazabilidad; no borrar originales automáticamente.
 
 ### Archivos
@@ -55,7 +55,7 @@ Respetar las rutas de un protocolo o proyecto existente. En libros con estructur
 Leer [../editor-en-jefe/references/portabilidad.md](../../editor-en-jefe/references/portabilidad.md) para intérpretes y dependencias.
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py gestor-referencias-academicas/scripts/pdf_a_contexto.py "ruta/fuente.pdf" --out "ruta/lectura.md" --json-out "ruta/lectura.json" --profile fuente
+python3 editor-en-jefe/scripts/ejecutar.py gestor-referencias-academicas/scripts/pdf_a_contexto.py "ruta/fuente.pdf" --out "ruta/lectura.md" --json-out "ruta/lectura.json" --profile fuente
 ```
 
 Acepta PDF, carpeta y URL directa. Para descargas, proporcionar `--download-dir` con la carpeta del proyecto. Los perfiles `fuente`, `imryd` y `tesis` solo priorizan vocabulario: no cambian el método ni verifican semánticamente la evidencia.

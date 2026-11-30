@@ -45,7 +45,7 @@ No usar LibreOffice. Para compatibilidad visual, validar la estructura mediante 
 Si se solicita un listado Word breve, generar un DOCX nativo con `python-docx`; no usar LibreOffice, renderizado de oficina ni una conversión de documento completo. El lanzador detecta el lock de esta herramienta y prepara el entorno Python en el primer uso. La instalación inicial puede descargar solo las ruedas declaradas por esta skill, pero las ejecuciones posteriores solo generan el archivo.
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py gestor-codigo-tecnico-editorial/scripts/generar_listado_docx.py "ejemplos/validar_nombre.py" --out "entregables/listado-1-1.docx" --titulo "Listado 1.1. Validación de un nombre." --lenguaje Python
+python3 editor-en-jefe/scripts/ejecutar.py gestor-codigo-tecnico-editorial/scripts/generar_listado_docx.py "ejemplos/validar_nombre.py" --out "entregables/listado-1-1.docx" --titulo "Listado 1.1. Validación de un nombre." --lenguaje Python
 ```
 
 El archivo de entrada se conserva literalmente y el código queda como texto editable monoespaciado. Para un manuscrito completo o una revisión visual de maquetación, usar el flujo de `$maquetacion-academica-preentrega`; no aplicarlo a un fragmento aislado salvo que el usuario lo pida.
@@ -57,7 +57,7 @@ Usar `$preprocesador-documentos` para preservar bloques de código al extraer ma
 Ejecutar este control sobre el manuscrito Markdown antes de exportar cuando contenga listados:
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py gestor-codigo-tecnico-editorial/scripts/auditar_listados_codigo.py manuscrito.md --out auditoria-listados.md --json-out auditoria-listados.json
+python3 editor-en-jefe/scripts/ejecutar.py gestor-codigo-tecnico-editorial/scripts/auditar_listados_codigo.py manuscrito.md --out auditoria-listados.md --json-out auditoria-listados.json
 ```
 
 El auditor detecta bloques sin lenguaje, título editorial, cierre o con marcadores de trabajo. Es una señal mecánica: no verifica compilación, seguridad, exactitud técnica, licencia ni compatibilidad. Resolver cada hallazgo en el manuscrito o justificarlo en el registro editorial.

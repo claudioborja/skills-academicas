@@ -29,7 +29,7 @@ No inventes metadatos. Si no puedes verificar el DOI, año, autoría, revista, v
 #### DOI A Referencia
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py automatizador-referencias/scripts/doi_a_referencia.py 10.xxxx/xxxxx --style apa --out refs.md --json-out refs.json
+python3 editor-en-jefe/scripts/ejecutar.py automatizador-referencias/scripts/doi_a_referencia.py 10.xxxx/xxxxx --style apa --out refs.md --json-out refs.json
 ```
 
 Acepta uno o varios DOI. Consulta Crossref si hay red; si falla, conserva el DOI y marca metadatos pendientes.
@@ -39,7 +39,7 @@ Los resultados son preliminares tanto en APA como en IEEE. En IEEE se generan bo
 #### Auditoría De Citas Y Bibliografía
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py automatizador-referencias/scripts/auditar_citas_bibliografia.py manuscrito.md --out auditoria.md --json-out auditoria.json
+python3 editor-en-jefe/scripts/ejecutar.py automatizador-referencias/scripts/auditar_citas_bibliografia.py manuscrito.md --out auditoria.md --json-out auditoria.json
 ```
 
 Localiza citas numéricas y posibles citas APA, referencias finales, DOI, citas sin entrada bibliográfica y referencias que no aparecen citadas.
@@ -49,7 +49,7 @@ Para una obra completa IEEE añadir `--style ieee --strict`: reconoce localizado
 #### Inventario De Fuentes
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py automatizador-referencias/scripts/inventario_fuentes.py referencias-descargadas --recursive --out fuentes.md --json-out fuentes.json
+python3 editor-en-jefe/scripts/ejecutar.py automatizador-referencias/scripts/inventario_fuentes.py referencias-descargadas --recursive --out fuentes.md --json-out fuentes.json
 ```
 
 Enumera los archivos fuente e informa su tamaño, extensión, DOI probable y decisión preliminar.
@@ -57,7 +57,7 @@ Enumera los archivos fuente e informa su tamaño, extensión, DOI probable y dec
 #### Normalizar Referencias
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py automatizador-referencias/scripts/normalizar_referencias.py bibliografia.md --out normalizadas.md --json-out normalizadas.json
+python3 editor-en-jefe/scripts/ejecutar.py automatizador-referencias/scripts/normalizar_referencias.py bibliografia.md --out normalizadas.md --json-out normalizadas.json
 ```
 
 Normaliza espacios y detecta el estilo probable, los DOI y los duplicados exactos.

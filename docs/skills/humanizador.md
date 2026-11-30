@@ -14,8 +14,8 @@ Los generadores de informes y perfiles exigen `--overwrite` para reemplazar sali
 
 ### Restricciones editoriales
 
-- En cada revisión o reescritura de prosa, consultar [Prohibiciones de escritura](../../writing-prohibitions/SKILL.md) para los criterios conceptuales y editoriales que correspondan al género. Aplicar las restricciones narrativas únicamente a pasajes de ficción.
-- Para prosa de no ficción, consultar también [Prohibiciones de escritura de no ficción](../../nonfiction-writing-prohibitions/SKILL.md). Aplicar las restricciones compatibles con las convenciones del género, la disciplina y la publicación.
+- En cada revisión o reescritura de prosa, consultar [Prohibiciones de escritura](../../humanizador/references/prohibiciones-de-escritura.md) para los criterios conceptuales y editoriales que correspondan al género. Aplicar las restricciones narrativas únicamente a pasajes de ficción.
+- Para prosa de no ficción, consultar también [Prohibiciones de escritura de no ficción](../../humanizador/references/prohibiciones-de-no-ficcion.md). Aplicar las restricciones compatibles con las convenciones del género, la disciplina y la publicación.
 
 Cuando el texto combine géneros, aplicar a cada pasaje los criterios que correspondan a su función. Conservar los hechos, las citas, el significado, la precisión conceptual y las explicaciones necesarias para el rigor académico.
 
@@ -59,7 +59,7 @@ Consultar [la guía de ejecución](../../editor-en-jefe/references/portabilidad.
 Ejemplo:
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py humanizador/scripts/analizar_marcas_ia.py "ruta/editado.md" --baseline "ruta/original.md" --json
+python3 editor-en-jefe/scripts/ejecutar.py humanizador/scripts/analizar_marcas_ia.py "ruta/editado.md" --baseline "ruta/original.md" --json
 ```
 
 ### Evidencia y reportes

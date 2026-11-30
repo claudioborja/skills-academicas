@@ -78,7 +78,7 @@ Los exportadores DOCX y TXT requieren `editor-en-jefe/scripts/archivos_seguros.p
 Usar el Python del entorno del preprocesador, que incluye `python-docx`:
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py maquetacion-academica-preentrega/scripts/markdown_a_docx.py "ruta/09_entregables/v02_revision/libro_completo.md" --out "ruta/09_entregables/v03_final_docx/libro_completo.docx"
+python3 editor-en-jefe/scripts/ejecutar.py maquetacion-academica-preentrega/scripts/markdown_a_docx.py "ruta/09_entregables/v02_revision/libro_completo.md" --out "ruta/09_entregables/v03_final_docx/libro_completo.docx"
 ```
 
 El script convierte encabezados, párrafos, listas, imágenes locales y tablas Markdown. Las tablas se crean como objetos nativos de Word con estilo de cuadrícula y encabezado repetible.
@@ -90,7 +90,7 @@ Guardar entregables separados del trabajo cotidiano. En estructura completa, la 
 La opción preferida para una colección o editorial es proporcionar una plantilla `.docx` en `plantillas/`. Puede contener tamaño de página, márgenes, estilos de títulos, tipografía, encabezados, pies y numeración. Ejemplo:
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py maquetacion-academica-preentrega/scripts/markdown_a_docx.py "ruta/09_entregables/v02_revision/libro_completo.md" --out "ruta/09_entregables/v03_final_docx/libro_completo.docx" --template "ruta/plantillas/plantilla_editorial.docx" --assets-root "ruta/06_recursos_visuales/imagenes"
+python3 editor-en-jefe/scripts/ejecutar.py maquetacion-academica-preentrega/scripts/markdown_a_docx.py "ruta/09_entregables/v02_revision/libro_completo.md" --out "ruta/09_entregables/v03_final_docx/libro_completo.docx" --template "ruta/plantillas/plantilla_editorial.docx" --assets-root "ruta/06_recursos_visuales/imagenes"
 ```
 
 Sin plantilla, el script aplica automáticamente A4, márgenes de 2,5 cm, Times New Roman 12 e interlineado 1,5. Se admiten `--font`, `--font-size`, `--margin-cm`, `--line-spacing`, `--page-size` y `--image-width` para excepciones expresas. Las imágenes Markdown `![pie](archivo.png)` se insertan como imágenes reales en el DOCX: primero se resuelven respecto al manuscrito y luego respecto a `--assets-root`.
@@ -116,7 +116,7 @@ Aplicar `mantener con el siguiente` al número y al título de cada tabla o figu
 ### Herramienta para el TXT final
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py maquetacion-academica-preentrega/scripts/markdown_a_txt_final.py "ruta/09_entregables/v02_revision/libro_completo.md" --out "ruta/09_entregables/v03_final_txt/libro_completo.txt"
+python3 editor-en-jefe/scripts/ejecutar.py maquetacion-academica-preentrega/scripts/markdown_a_txt_final.py "ruta/09_entregables/v02_revision/libro_completo.md" --out "ruta/09_entregables/v03_final_txt/libro_completo.txt"
 ```
 
 El script elimina o convierte marcas Markdown: encabezados `#`, enfasis `**`, enlaces, codigo inline, cercas de codigo, listas y tablas Markdown. Las tablas se vuelven texto alineado sin filas separadoras `|---|`.

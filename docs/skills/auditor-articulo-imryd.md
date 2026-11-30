@@ -5,7 +5,9 @@ Extrae secciones, fragmentos y señales mecánicas de artículos IMRyD para orie
 ## Ejemplo de uso
 
 ```text
-Usa $auditor-articulo-imryd para revisar estructura IMRyD, alineación objetivo-método-resultados y checklist de envío.
+Usa $auditor-articulo-imryd para revisar la estructura de mi artículo según las instrucciones de la revista que adjunto e indicar qué queda pendiente.
+
+También puedes hacer el mismo pedido a $editor-en-jefe.
 ```
 
 ## Guía operativa
@@ -21,12 +23,14 @@ Usa esta auditoría para obtener un panorama estructural del artículo antes de 
 ### Herramientas automatizadas
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py auditor-articulo-imryd/scripts/auditar_imryd.py articulo.md --out imryd.md --json-out imryd.json
-python skills/editor-en-jefe/scripts/ejecutar.py auditor-articulo-imryd/scripts/matriz_objetivo_metodo_resultados.py articulo.md --out matriz.md --json-out matriz.json
-python skills/editor-en-jefe/scripts/ejecutar.py auditor-articulo-imryd/scripts/check_envio_revista.py articulo.md --out envio.md --json-out envio.json
+python3 editor-en-jefe/scripts/ejecutar.py auditor-articulo-imryd/scripts/auditar_imryd.py articulo.md --out imryd.md --json-out imryd.json
+python3 editor-en-jefe/scripts/ejecutar.py auditor-articulo-imryd/scripts/matriz_objetivo_metodo_resultados.py articulo.md --out matriz.md --json-out matriz.json
+python3 editor-en-jefe/scripts/ejecutar.py auditor-articulo-imryd/scripts/check_envio_revista.py articulo.md --out envio.md --json-out envio.json
 ```
 
 ### Uso
+
+Si se conocen los requisitos de la revista, añadir `--perfil revista.json` a la comprobación de envío. Preparar el perfil a partir de las instrucciones editoriales. Informar cuáles son las comprobaciones pendientes e indicar el máximo de palabras del resumen si la revista lo especifica. [Formato del perfil](../../auditor-articulo-imryd/references/perfil-revista.md).
 
 Las expresiones regulares localizan encabezados y palabras. La evaluación de relaciones científicas requiere leer el texto. El aviso «No detectado» indica que la búsqueda no encontró coincidencias. Para confirmar una ausencia, comprueba el pasaje pertinente. Revisa los pasajes antes de concluir que hay desalineación, evidencia insuficiente o condiciones para enviar el artículo. La matriz reúne coincidencias posibles. Su sentido requiere revisión.
 

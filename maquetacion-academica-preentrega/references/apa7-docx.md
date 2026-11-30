@@ -52,8 +52,8 @@ No saltar niveles ni numerarlos por defecto. Capitalización según idioma: no t
 ## Automatización y límites
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py maquetacion-academica-preentrega/scripts/markdown_a_docx.py fuente.md --out salida.docx --apa7-strict
-python skills/editor-en-jefe/scripts/ejecutar.py maquetacion-academica-preentrega/scripts/auditar_docx_apa7.py salida.docx
+python3 editor-en-jefe/scripts/ejecutar.py maquetacion-academica-preentrega/scripts/markdown_a_docx.py fuente.md --out salida.docx --apa7-strict
+python3 editor-en-jefe/scripts/ejecutar.py maquetacion-academica-preentrega/scripts/auditar_docx_apa7.py salida.docx
 ```
 
 `--apa7-strict` conserva su nombre por compatibilidad: aplica **formato base**, no produce ni valida por sí solo un manuscrito completo. Usa carta, 2,54 cm, doble espacio, izquierda, cinco niveles, bloques `>` sin decoración y campo PAGE en encabezados vacíos. Documentar `--page-size A4` o `template` como excepción. Preserva encabezados no vacíos de plantillas: comprobar paginación y encabezado profesional.

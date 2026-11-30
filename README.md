@@ -208,7 +208,7 @@ skills/
     └── tests/
 ```
 
-Cada script especializado permanece dentro de la skill que lo posee. El único lanzador general es `editor-en-jefe/scripts/ejecutar.py`.
+Cada script especializado permanece dentro de la skill que lo posee. El único lanzador general es `editor-en-jefe/scripts/ejecutar.py`. Ejecuta los ejemplos desde la raíz del clon o desde la carpeta que contiene las skills instaladas. Para Windows, sustituye `python3` por `py -3`.
 
 ## Instalación de las skills
 

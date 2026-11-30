@@ -57,13 +57,13 @@ Si falta el módulo `venv`, instalar el soporte de entornos virtuales de la dist
 
 ## Herramientas individuales
 
-El lanzador común `skills/editor-en-jefe/scripts/ejecutar.py` selecciona el entorno local cuando está disponible y configura UTF-8. En estos ejemplos, sustituir `python` por `python3` en Linux/macOS o por `py -3` en Windows:
+El lanzador común `editor-en-jefe/scripts/ejecutar.py` selecciona el entorno local cuando está disponible y configura UTF-8. En estos ejemplos, usar `python3` en Linux o macOS y `py -3` en Windows:
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py --preparar
-python skills/editor-en-jefe/scripts/ejecutar.py preprocesador-documentos/scripts/documento_a_markdown.py "ruta/archivo.pdf" --out "ruta/salida.md" --json-out "ruta/salida.json"
-python skills/editor-en-jefe/scripts/ejecutar.py preprocesador-documentos/scripts/segmentar_manuscrito.py "ruta/salida.md" --out "ruta/segmentos.md" --json-out "ruta/segmentos.json"
-python skills/editor-en-jefe/scripts/ejecutar.py preprocesador-documentos/scripts/proteger_bloques.py "ruta/salida.md" --out "ruta/protegidos.md" --json-out "ruta/protegidos.json"
+python3 editor-en-jefe/scripts/ejecutar.py --preparar
+python3 editor-en-jefe/scripts/ejecutar.py preprocesador-documentos/scripts/documento_a_markdown.py "ruta/archivo.pdf" --out "ruta/salida.md" --json-out "ruta/salida.json"
+python3 editor-en-jefe/scripts/ejecutar.py preprocesador-documentos/scripts/segmentar_manuscrito.py "ruta/salida.md" --out "ruta/segmentos.md" --json-out "ruta/segmentos.json"
+python3 editor-en-jefe/scripts/ejecutar.py preprocesador-documentos/scripts/proteger_bloques.py "ruta/salida.md" --out "ruta/protegidos.md" --json-out "ruta/protegidos.json"
 ```
 
 En proyectos de libro, guardar la salida en `RUTA_LIBRO/00_contexto_y_diagnostico/preprocesado`. Conservar el original y evitar que las rutas de salida lo sobrescriban.

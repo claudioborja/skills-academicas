@@ -18,7 +18,7 @@ El README principal explica cómo instalar, ejecutar y distribuir la colección.
 | Pulir la voz o la fluidez de un borrador | [`humanizador`](skills/humanizador.md) |
 | Diseñar y entregar un libro Word editable | [`disenador-maquetador-word`](skills/disenador-maquetador-word.md) → [`maquetacion-academica-preentrega`](skills/maquetacion-academica-preentrega.md) |
 
-Si ya tienes un borrador, `$humanizador` puede revisar su ritmo y su voz sin modificar las citas, los datos ni el sentido. En un flujo de redacción, esa revisión se hace sobre la prosa redactada o reescrita. Las restricciones se eligen según el género del pasaje. [Restricciones generales y narrativas](skills/writing-prohibitions.md) y [restricciones de no ficción](skills/nonfiction-writing-prohibitions.md).
+Si ya tienes un borrador, `$humanizador` puede revisar su ritmo y su voz sin modificar las citas, los datos ni el sentido. En un flujo de redacción, esa revisión se hace sobre la prosa redactada o reescrita. Las restricciones se eligen según el género del pasaje. [Restricciones generales y narrativas](../humanizador/references/prohibiciones-de-escritura.md) y [restricciones de no ficción](../humanizador/references/prohibiciones-de-no-ficcion.md).
 
 ## Guías transversales
 

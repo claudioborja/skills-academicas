@@ -16,12 +16,12 @@ Generar inventarios compactos para que el agente no tenga que leer un manuscrito
 ## Herramientas automatizadas
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py auditor-documental-academico/scripts/inventariar_documento.py manuscrito.md --out inventario.md --json-out inventario.json
-python skills/editor-en-jefe/scripts/ejecutar.py auditor-documental-academico/scripts/inventariar_tablas_figuras.py manuscrito.md --out visual.md --json-out visual.json
-python skills/editor-en-jefe/scripts/ejecutar.py auditor-documental-academico/scripts/auditar_terminologia.py manuscrito.md --terms "aprendizaje automático" "machine learning" --out terminos.md --json-out terminos.json
-python skills/editor-en-jefe/scripts/ejecutar.py auditor-documental-academico/scripts/check_preentrega.py manuscrito.md --out preentrega.md --json-out preentrega.json
-python skills/editor-en-jefe/scripts/ejecutar.py auditor-documental-academico/scripts/check_preentrega.py manuscrito.md --estructura indice-autorizado.md --out preentrega.md --json-out preentrega.json
-python skills/editor-en-jefe/scripts/ejecutar.py auditor-documental-academico/scripts/analizar_repeticiones.py manuscrito.md --out repeticiones.md --json-out repeticiones.json
+python3 editor-en-jefe/scripts/ejecutar.py auditor-documental-academico/scripts/inventariar_documento.py manuscrito.md --out inventario.md --json-out inventario.json
+python3 editor-en-jefe/scripts/ejecutar.py auditor-documental-academico/scripts/inventariar_tablas_figuras.py manuscrito.md --out visual.md --json-out visual.json
+python3 editor-en-jefe/scripts/ejecutar.py auditor-documental-academico/scripts/auditar_terminologia.py manuscrito.md --terms "aprendizaje automático" "machine learning" --out terminos.md --json-out terminos.json
+python3 editor-en-jefe/scripts/ejecutar.py auditor-documental-academico/scripts/check_preentrega.py manuscrito.md --out preentrega.md --json-out preentrega.json
+python3 editor-en-jefe/scripts/ejecutar.py auditor-documental-academico/scripts/check_preentrega.py manuscrito.md --estructura indice-autorizado.md --out preentrega.md --json-out preentrega.json
+python3 editor-en-jefe/scripts/ejecutar.py auditor-documental-academico/scripts/analizar_repeticiones.py manuscrito.md --out repeticiones.md --json-out repeticiones.json
 ```
 
 ## Uso

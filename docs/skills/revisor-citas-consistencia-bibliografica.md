@@ -12,7 +12,7 @@ Usa $revisor-citas-consistencia-bibliografica para revisar la consistencia entre
 
 ### Automatización Previa
 
-Si el documento está en Markdown/TXT o fue convertido por `$preprocesador-documentos`, ejecutar primero `$automatizador-referencias`, especialmente `scripts/auditar_citas_bibliografia.py` y `scripts/normalizar_referencias.py`, para obtener faltantes, DOI, referencias no citadas y señales de mezcla APA/IEEE antes de revisar con criterio editorial.
+Reutilizar el informe de `$automatizador-referencias` si corresponde a la misma versión del manuscrito, la misma norma y el mismo alcance. Para IEEE, comprobar que se ejecutó sobre la obra completa con `--style ieee --strict`. Si falta un informe aplicable, ejecutar el cotejo de citas y bibliografía. Normalizar las entradas solo si la revisión lo requiere.
 
 ### Objetivo
 
@@ -28,7 +28,7 @@ Esta skill comprueba la correspondencia entre las citas del texto y las referenc
 ### Flujo de trabajo
 
 1. Identifica la norma bibliográfica activa.
-   - En IEEE, cargar la guía de `gestor-referencias-academicas` y ejecutar el auditor numérico con `--style ieee --strict` sobre la obra completa. Revisar localizadores, números repetidos, orden de primera aparición y rangos heredados; no renumerar ni borrar automáticamente. No confundir formato numérico con cumplimiento IEEE integral.
+   - En IEEE, cargar la guía de `gestor-referencias-academicas` y comprobar el informe numérico indicado en Automatización previa. Revisar localizadores, números repetidos, orden de primera aparición y rangos heredados; no renumerar ni borrar automáticamente. No confundir formato numérico con cumplimiento IEEE integral.
 2. Lista todas las citas del cuerpo.
 3. Lista todas las entradas de la bibliografía.
 4. Compara ambos conjuntos e identifica citas o referencias faltantes y sobrantes.

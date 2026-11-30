@@ -79,7 +79,7 @@ Priorizar, en este orden:
 Para crear el HTML auxiliar:
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py gestor-tablas-figuras-pies/scripts/exportar_tablas_html.py "ruta/02_manuscrito/libro_completo.md" --out "ruta/06_recursos_visuales/tablas_html/tablas_del_libro.html"
+python3 editor-en-jefe/scripts/ejecutar.py gestor-tablas-figuras-pies/scripts/exportar_tablas_html.py "ruta/02_manuscrito/libro_completo.md" --out "ruta/06_recursos_visuales/tablas_html/tablas_del_libro.html"
 ```
 
 El script detecta tablas Markdown, reutiliza como título la línea inmediatamente anterior cuando comienza con `Tabla`, y genera enlaces internos para cada elemento.

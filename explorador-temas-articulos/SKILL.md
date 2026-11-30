@@ -40,7 +40,7 @@ No presentar las propuestas como conclusiones definitivas. Los scripts producen 
 ### Clasificar Literatura
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/clasificar_literatura.py fuentes.csv --out clasificacion.md --json-out clasificacion.json --csv-out clasificacion.csv
+python3 editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/clasificar_literatura.py fuentes.csv --out clasificacion.md --json-out clasificacion.json --csv-out clasificacion.csv
 ```
 
 Clasifica documentos por tipo y tema probable usando titulo, resumen, palabras clave y fuente.
@@ -48,7 +48,7 @@ Clasifica documentos por tipo y tema probable usando titulo, resumen, palabras c
 ### Matriz Estado Del Arte
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/matriz_estado_arte.py clasificacion.csv --out matriz.md --json-out matriz.json --csv-out matriz.csv
+python3 editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/matriz_estado_arte.py clasificacion.csv --out matriz.md --json-out matriz.json --csv-out matriz.csv
 ```
 
 Agrupa literatura por tema y tipo de estudio, y produce vacios probables.
@@ -56,7 +56,7 @@ Agrupa literatura por tema y tipo de estudio, y produce vacios probables.
 ### Seleccionar Metodologia
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/seleccionar_metodologia.py clasificacion.csv --out metodologia.md --json-out metodologia.json
+python3 editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/seleccionar_metodologia.py clasificacion.csv --out metodologia.md --json-out metodologia.json
 ```
 
 Orienta una metodología o guía de reporte según el corpus o el objetivo. La recomendación debe ser confirmada por la skill especializada. Acepta `--goal revision`, `--goal scoping`, `--goal metaanalisis`, `--goal observacional`, `--goal ensayo`, `--goal cualitativo`, `--goal diagnostico`, `--goal predictivo`, `--goal caso` o `--goal protocolo`.
@@ -64,7 +64,7 @@ Orienta una metodología o guía de reporte según el corpus o el objetivo. La r
 ### Generar Protocolo De Revision
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/generar_protocolo_revision.py --topic "tema" --question "pregunta" --methodology revision_sistematica --concepts "termino 1; termino 2" --contexts "contexto" --years 2020-2026 --out protocolo.md --json-out protocolo.json
+python3 editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/generar_protocolo_revision.py --topic "tema" --question "pregunta" --methodology revision_sistematica --concepts "termino 1; termino 2" --contexts "contexto" --years 2020-2026 --out protocolo.md --json-out protocolo.json
 ```
 
 Genera un borrador de protocolo, criterios y cadenas por base de datos. Para PRISMA o PRISMA-ScR, someter ese borrador a `$revision-sistematica-prisma` antes de ejecutar o declarar conformidad.
@@ -72,7 +72,7 @@ Genera un borrador de protocolo, criterios y cadenas por base de datos. Para PRI
 ### Cribar Fuentes De Revision
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/cribar_fuentes_revision.py registros.csv --include-terms "concepto; contexto" --year-min 2020 --require-doi --require-full-text --exclude-red --out cribado.md --json-out cribado.json --csv-out cribado.csv
+python3 editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/cribar_fuentes_revision.py registros.csv --include-terms "concepto; contexto" --year-min 2020 --require-doi --require-full-text --exclude-red --out cribado.md --json-out cribado.json --csv-out cribado.csv
 ```
 
 Deduplica por DOI/título, aplica filtros mecánicos, registra razones y produce conteos preliminares. No sustituye el cribado humano protocolizado ni el diagrama oficial; `$revision-sistematica-prisma` valida el flujo cuando esa guía está activa.
@@ -80,7 +80,7 @@ Deduplica por DOI/título, aplica filtros mecánicos, registra razones y produce
 ### Proponer Temas
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/proponer_temas.py matriz.csv --out propuestas.md --json-out propuestas.json
+python3 editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/proponer_temas.py matriz.csv --out propuestas.md --json-out propuestas.json
 ```
 
 Sugiere temas, preguntas, tipo de articulo recomendado y siguientes pasos.
@@ -88,7 +88,7 @@ Sugiere temas, preguntas, tipo de articulo recomendado y siguientes pasos.
 ### Tabular Y Visualizar
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/tabular_visualizar.py clasificacion.csv --out-dir graficos --prefix exploracion
+python3 editor-en-jefe/scripts/ejecutar.py explorador-temas-articulos/scripts/tabular_visualizar.py clasificacion.csv --out-dir graficos --prefix exploracion
 ```
 
 Genera tablas CSV y graficos PNG. Usa `matplotlib` si esta instalado; si no, conserva tablas CSV y reporta la dependencia.

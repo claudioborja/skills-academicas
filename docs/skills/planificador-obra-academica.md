@@ -59,13 +59,13 @@ El inicializador depende del helper `editor-en-jefe/scripts/archivos_seguros.py`
 Ejecutar si se eligió la estructura completa. El script actual siempre crea esa estructura; no tiene una opción compacta:
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py planificador-obra-academica/scripts/inicializar_proyecto_libro.py "ruta/del/libro" --title "Título del libro"
+python3 editor-en-jefe/scripts/ejecutar.py planificador-obra-academica/scripts/inicializar_proyecto_libro.py "ruta/del/libro" --title "Título del libro"
 ```
 
 Para completar un proyecto existente sin sobrescribir archivos:
 
 ```text
-python skills/editor-en-jefe/scripts/ejecutar.py planificador-obra-academica/scripts/inicializar_proyecto_libro.py "ruta/del/libro" --title "Título del libro" --merge
+python3 editor-en-jefe/scripts/ejecutar.py planificador-obra-academica/scripts/inicializar_proyecto_libro.py "ruta/del/libro" --title "Título del libro" --merge
 ```
 
 Usar `--dry-run` para revisar las operaciones previstas. Leer `references/estructura-directorios-libro.md` antes de decidir dónde guardar un artefacto.
