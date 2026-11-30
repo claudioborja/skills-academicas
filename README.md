@@ -1,6 +1,6 @@
 # Skills académicas y editoriales para Codex
 
-![Skills académicas: investigación y edición académica](docs/assets/social-preview.png)
+![Skills académicas: investigación y edición académica](https://raw.githubusercontent.com/wiki/claudioborja/skills-academicas/social-preview.png)
 
 La colección reúne 36 skills para preparar tesis, libros, artículos científicos y revisiones sistemáticas. Puedes empezar con una tarea acotada, como revisar referencias IEEE, o coordinar varias etapas de una obra hasta la entrega en Word.
 
@@ -23,7 +23,7 @@ Si ya sabes qué necesitas, invoca la skill correspondiente. Para un encargo que
 - Exportación y control final de documentos Word y representaciones de revisión.
 - Auditorías reproducibles para localizar problemas que requieren juicio académico.
 
-Busca la especialidad por etapa del trabajo. Cada ficha explica cuándo usarla, qué materiales necesita y cómo ejecutar sus herramientas. [Catálogo completo](docs/skills/README.md).
+Consulta la [documentación en el wiki](https://github.com/claudioborja/skills-academicas/wiki) y busca la especialidad por etapa del trabajo. Cada ficha explica cuándo usarla, qué materiales necesita y cómo ejecutar sus herramientas. [Catálogo completo](https://github.com/claudioborja/skills-academicas/wiki/Catalogo).
 
 ## Mapa completo de skills
 
@@ -31,78 +31,78 @@ Busca la especialidad por etapa del trabajo. Cada ficha explica cuándo usarla, 
 
 | Skill | Función principal |
 | --- | --- |
-| [`editor-en-jefe`](docs/skills/editor-en-jefe.md) | Diagnostica el proyecto y coordina solo las especialidades necesarias. |
-| [`planificador-obra-academica`](docs/skills/planificador-obra-academica.md) | Diseña la arquitectura, alcance, índice y estructura de proyectos extensos. |
-| [`preprocesador-documentos`](docs/skills/preprocesador-documentos.md) | Convierte, protege, segmenta y prepara inventarios de documentos largos. |
-| [`auditor-documental-academico`](docs/skills/auditor-documental-academico.md) | Produce inventarios mecánicos de estructura, recursos y señales de preentrega. |
+| [`editor-en-jefe`](https://github.com/claudioborja/skills-academicas/wiki/editor-en-jefe) | Diagnostica el proyecto y coordina solo las especialidades necesarias. |
+| [`planificador-obra-academica`](https://github.com/claudioborja/skills-academicas/wiki/planificador-obra-academica) | Diseña la arquitectura, alcance, índice y estructura de proyectos extensos. |
+| [`preprocesador-documentos`](https://github.com/claudioborja/skills-academicas/wiki/preprocesador-documentos) | Convierte, protege, segmenta y prepara inventarios de documentos largos. |
+| [`auditor-documental-academico`](https://github.com/claudioborja/skills-academicas/wiki/auditor-documental-academico) | Produce inventarios mecánicos de estructura, recursos y señales de preentrega. |
 
 ### Tesis y libros
 
 | Skill | Función principal |
 | --- | --- |
-| [`constructor-tesis-academica`](docs/skills/constructor-tesis-academica.md) | Construye y revisa la coherencia integral de tesis y trabajos de grado. |
-| [`convertidor-tesis-a-libro`](docs/skills/convertidor-tesis-a-libro.md) | Transforma una tesis en una obra editorial sin perder evidencia. |
-| [`gestor-continuidad-libro`](docs/skills/gestor-continuidad-libro.md) | Mantiene progresión, voz y continuidad entre capítulos. |
-| [`gestor-marco-teorico-estado-del-arte`](docs/skills/gestor-marco-teorico-estado-del-arte.md) | Organiza debates, antecedentes, conceptos y vacíos de literatura. |
+| [`constructor-tesis-academica`](https://github.com/claudioborja/skills-academicas/wiki/constructor-tesis-academica) | Construye y revisa la coherencia integral de tesis y trabajos de grado. |
+| [`convertidor-tesis-a-libro`](https://github.com/claudioborja/skills-academicas/wiki/convertidor-tesis-a-libro) | Transforma una tesis en una obra editorial sin perder evidencia. |
+| [`gestor-continuidad-libro`](https://github.com/claudioborja/skills-academicas/wiki/gestor-continuidad-libro) | Mantiene progresión, voz y continuidad entre capítulos. |
+| [`gestor-marco-teorico-estado-del-arte`](https://github.com/claudioborja/skills-academicas/wiki/gestor-marco-teorico-estado-del-arte) | Organiza debates, antecedentes, conceptos y vacíos de literatura. |
 
 ### Artículos y revisiones
 
 | Skill | Función principal |
 | --- | --- |
-| [`explorador-temas-articulos`](docs/skills/explorador-temas-articulos.md) | Clasifica literatura, detecta vacíos y propone líneas investigables. |
-| [`redaccion-articulo-cientifico-imryd`](docs/skills/redaccion-articulo-cientifico-imryd.md) | Planifica, redacta y revisa artículos con lógica IMRyD. |
-| [`auditor-articulo-imryd`](docs/skills/auditor-articulo-imryd.md) | Extrae señales estructurales y prepara controles de envío. |
-| [`revision-sistematica-kitchenham`](docs/skills/revision-sistematica-kitchenham.md) | Conduce revisiones sistemáticas de ingeniería de software con Kitchenham. |
-| [`revision-sistematica-prisma`](docs/skills/revision-sistematica-prisma.md) | Selecciona y aplica PRISMA y sus extensiones al reporte. |
+| [`explorador-temas-articulos`](https://github.com/claudioborja/skills-academicas/wiki/explorador-temas-articulos) | Clasifica literatura, detecta vacíos y propone líneas investigables. |
+| [`redaccion-articulo-cientifico-imryd`](https://github.com/claudioborja/skills-academicas/wiki/redaccion-articulo-cientifico-imryd) | Planifica, redacta y revisa artículos con lógica IMRyD. |
+| [`auditor-articulo-imryd`](https://github.com/claudioborja/skills-academicas/wiki/auditor-articulo-imryd) | Extrae señales estructurales y prepara controles de envío. |
+| [`revision-sistematica-kitchenham`](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-kitchenham) | Conduce revisiones sistemáticas de ingeniería de software con Kitchenham. |
+| [`revision-sistematica-prisma`](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-prisma) | Selecciona y aplica PRISMA y sus extensiones al reporte. |
 
 ### Evidencia, resultados y referencias
 
 | Skill | Función principal |
 | --- | --- |
-| [`verificador-resultados-investigacion`](docs/skills/verificador-resultados-investigacion.md) | Comprueba resultados y documenta intervenciones trazables. |
-| [`gestor-referencias-academicas`](docs/skills/gestor-referencias-academicas.md) | Busca, verifica y aplica fuentes en APA 7 o IEEE. |
-| [`automatizador-referencias`](docs/skills/automatizador-referencias.md) | Automatiza controles repetibles de citas, DOI y bibliografía. |
-| [`revisor-citas-consistencia-bibliografica`](docs/skills/revisor-citas-consistencia-bibliografica.md) | Comprueba correspondencia final entre citas y referencias. |
-| [`ajustes-editoriales-bibliograficos`](docs/skills/ajustes-editoriales-bibliograficos.md) | Aplica restricciones bibliográficas institucionales o editoriales adicionales. |
-| [`filtro-editoriales-depredadoras`](docs/skills/filtro-editoriales-depredadoras.md) | Evalúa señales de riesgo en revistas, editoriales y fuentes. |
+| [`verificador-resultados-investigacion`](https://github.com/claudioborja/skills-academicas/wiki/verificador-resultados-investigacion) | Comprueba resultados y documenta intervenciones trazables. |
+| [`gestor-referencias-academicas`](https://github.com/claudioborja/skills-academicas/wiki/gestor-referencias-academicas) | Busca, verifica y aplica fuentes en APA 7 o IEEE. |
+| [`automatizador-referencias`](https://github.com/claudioborja/skills-academicas/wiki/automatizador-referencias) | Automatiza controles repetibles de citas, DOI y bibliografía. |
+| [`revisor-citas-consistencia-bibliografica`](https://github.com/claudioborja/skills-academicas/wiki/revisor-citas-consistencia-bibliografica) | Comprueba correspondencia final entre citas y referencias. |
+| [`ajustes-editoriales-bibliograficos`](https://github.com/claudioborja/skills-academicas/wiki/ajustes-editoriales-bibliograficos) | Aplica restricciones bibliográficas institucionales o editoriales adicionales. |
+| [`filtro-editoriales-depredadoras`](https://github.com/claudioborja/skills-academicas/wiki/filtro-editoriales-depredadoras) | Evalúa señales de riesgo en revistas, editoriales y fuentes. |
 
 ### Redacción y revisión
 
 | Skill | Función principal |
 | --- | --- |
-| [`gestor-redaccion-latinoamerica`](docs/skills/gestor-redaccion-latinoamerica.md) | Redacta y reescribe en español académico latinoamericano. |
-| [`humanizador`](docs/skills/humanizador.md) | Revisa la naturalidad, la continuidad y la voz de la prosa durante la revisión de estilo. |
-| [`writing-prohibitions`](docs/skills/writing-prohibitions.md) | Reúne restricciones editoriales generales y de ficción. |
-| [`nonfiction-writing-prohibitions`](docs/skills/nonfiction-writing-prohibitions.md) | Reúne restricciones editoriales para no ficción. |
-| [`correccion-estilo-ortotipografica`](docs/skills/correccion-estilo-ortotipografica.md) | Corrige lengua, ortotipografía y uniformidad editorial. |
-| [`auditor-coherencia-argumentativa`](docs/skills/auditor-coherencia-argumentativa.md) | Revisa tesis, lógica, transiciones y conclusiones. |
-| [`normalizador-terminologia-glosario`](docs/skills/normalizador-terminologia-glosario.md) | Uniforma términos, siglas, categorías y glosarios. |
-| [`revisor-resumen-abstract-palabras-clave`](docs/skills/revisor-resumen-abstract-palabras-clave.md) | Prepara resúmenes, abstracts, sinopsis y palabras clave. |
-| [`respondedor-observaciones-academicas`](docs/skills/respondedor-observaciones-academicas.md) | Convierte observaciones en respuestas y cambios trazables. |
+| [`gestor-redaccion-latinoamerica`](https://github.com/claudioborja/skills-academicas/wiki/gestor-redaccion-latinoamerica) | Redacta y reescribe en español académico latinoamericano. |
+| [`humanizador`](https://github.com/claudioborja/skills-academicas/wiki/humanizador) | Revisa la naturalidad, la continuidad y la voz de la prosa durante la revisión de estilo. |
+| [`writing-prohibitions`](https://github.com/claudioborja/skills-academicas/wiki/writing-prohibitions) | Reúne restricciones editoriales generales y de ficción. |
+| [`nonfiction-writing-prohibitions`](https://github.com/claudioborja/skills-academicas/wiki/nonfiction-writing-prohibitions) | Reúne restricciones editoriales para no ficción. |
+| [`correccion-estilo-ortotipografica`](https://github.com/claudioborja/skills-academicas/wiki/correccion-estilo-ortotipografica) | Corrige lengua, ortotipografía y uniformidad editorial. |
+| [`auditor-coherencia-argumentativa`](https://github.com/claudioborja/skills-academicas/wiki/auditor-coherencia-argumentativa) | Revisa tesis, lógica, transiciones y conclusiones. |
+| [`normalizador-terminologia-glosario`](https://github.com/claudioborja/skills-academicas/wiki/normalizador-terminologia-glosario) | Uniforma términos, siglas, categorías y glosarios. |
+| [`revisor-resumen-abstract-palabras-clave`](https://github.com/claudioborja/skills-academicas/wiki/revisor-resumen-abstract-palabras-clave) | Prepara resúmenes, abstracts, sinopsis y palabras clave. |
+| [`respondedor-observaciones-academicas`](https://github.com/claudioborja/skills-academicas/wiki/respondedor-observaciones-academicas) | Convierte observaciones en respuestas y cambios trazables. |
 
-Las skills de redacción consultan `$humanizador` durante la revisión de estilo. Invócalo directamente si ya tienes un borrador y solo quieres ajustar su voz o fluidez. En tus invocaciones guardadas, sustituye `$humanizar-redaccion-academica` por `$humanizador`. [Flujo de redacción y revisión](docs/orquestador.md#flujo-de-decisión).
+Las skills de redacción consultan `$humanizador` durante la revisión de estilo. Invócalo directamente si ya tienes un borrador y solo quieres ajustar su voz o fluidez. En tus invocaciones guardadas, sustituye `$humanizar-redaccion-academica` por `$humanizador`. [Flujo de redacción y revisión](https://github.com/claudioborja/skills-academicas/wiki/Orquestador#flujo-de-decisi%C3%B3n).
 
 ### Recursos técnicos y visuales
 
 | Skill | Función principal |
 | --- | --- |
-| [`gestor-tablas-figuras-pies`](docs/skills/gestor-tablas-figuras-pies.md) | Crea e integra tablas, figuras, títulos, notas y llamadas. |
-| [`gestor-imagenes-academicas-libros`](docs/skills/gestor-imagenes-academicas-libros.md) | Genera, localiza y documenta imágenes con licencia y trazabilidad. |
-| [`gestor-ecuaciones-academicas`](docs/skills/gestor-ecuaciones-academicas.md) | Conserva notación, editabilidad, numeración y presentación matemática. |
-| [`gestor-codigo-tecnico-editorial`](docs/skills/gestor-codigo-tecnico-editorial.md) | Presenta código y salidas técnicas como contenido editorial legible. |
+| [`gestor-tablas-figuras-pies`](https://github.com/claudioborja/skills-academicas/wiki/gestor-tablas-figuras-pies) | Crea e integra tablas, figuras, títulos, notas y llamadas. |
+| [`gestor-imagenes-academicas-libros`](https://github.com/claudioborja/skills-academicas/wiki/gestor-imagenes-academicas-libros) | Genera, localiza y documenta imágenes con licencia y trazabilidad. |
+| [`gestor-ecuaciones-academicas`](https://github.com/claudioborja/skills-academicas/wiki/gestor-ecuaciones-academicas) | Conserva notación, editabilidad, numeración y presentación matemática. |
+| [`gestor-codigo-tecnico-editorial`](https://github.com/claudioborja/skills-academicas/wiki/gestor-codigo-tecnico-editorial) | Presenta código y salidas técnicas como contenido editorial legible. |
 
 ### Edición, autoría y entrega
 
 | Skill | Función principal |
 | --- | --- |
-| [`gestor-contribuciones-autoria`](docs/skills/gestor-contribuciones-autoria.md) | Selecciona taxonomías, criterios de autoría y formatos de metadatos. |
-| [`gestor-control-editorial-libros`](docs/skills/gestor-control-editorial-libros.md) | Gestiona admisibilidad, front matter, BKCI opcional y control prepublicación. |
-| [`disenador-maquetador-word`](docs/skills/disenador-maquetador-word.md) | Diseña libros profesionales como DOCX editables y resistentes al reflujo. |
-| [`maquetacion-academica-preentrega`](docs/skills/maquetacion-academica-preentrega.md) | Comprueba formato, limpieza y condiciones finales de entrega. |
+| [`gestor-contribuciones-autoria`](https://github.com/claudioborja/skills-academicas/wiki/gestor-contribuciones-autoria) | Selecciona taxonomías, criterios de autoría y formatos de metadatos. |
+| [`gestor-control-editorial-libros`](https://github.com/claudioborja/skills-academicas/wiki/gestor-control-editorial-libros) | Gestiona admisibilidad, front matter, BKCI opcional y control prepublicación. |
+| [`disenador-maquetador-word`](https://github.com/claudioborja/skills-academicas/wiki/disenador-maquetador-word) | Diseña libros profesionales como DOCX editables y resistentes al reflujo. |
+| [`maquetacion-academica-preentrega`](https://github.com/claudioborja/skills-academicas/wiki/maquetacion-academica-preentrega) | Comprueba formato, limpieza y condiciones finales de entrega. |
 
 ## Editor en jefe
 
-Al recibir un encargo, `editor-en-jefe` identifica el producto final y la etapa del trabajo. Examina los materiales disponibles, el método y la norma aplicable para decidir qué especialistas intervienen. Cada uno conserva su responsabilidad sobre el método, la evidencia, la prosa, los recursos visuales o la maquetación. [Guía del orquestador](docs/orquestador.md) y [mapa de responsabilidades](editor-en-jefe/references/mapa-responsabilidades.md).
+Al recibir un encargo, `editor-en-jefe` identifica el producto final y la etapa del trabajo. Examina los materiales disponibles, el método y la norma aplicable para decidir qué especialistas intervienen. Cada uno conserva su responsabilidad sobre el método, la evidencia, la prosa, los recursos visuales o la maquetación. [Guía del orquestador](https://github.com/claudioborja/skills-academicas/wiki/Orquestador) y [mapa de responsabilidades](editor-en-jefe/references/mapa-responsabilidades.md).
 
 Ejemplo:
 
@@ -316,22 +316,22 @@ El código de salida 0 indica que los controles se ejecutaron sin fallos ni prue
 
 ## Regenerar la documentación
 
-El generador reconstruye las fichas de `docs/skills/` a partir de los `SKILL.md` y sus recursos. Al escribir en esa carpeta con `--overwrite`, la redacción de los `SKILL.md` reemplaza también los ajustes editoriales hechos directamente en las fichas.
+El generador prepara borradores a partir de los `SKILL.md` y sus recursos. Usa un directorio temporal fuera del repositorio para preparar una actualización:
 
 ```text
 python editor-en-jefe/scripts/generar_documentacion_skills.py \
   --root . \
-  --out docs/skills \
+  --out /ruta/temporal/fichas \
   --overwrite
 ```
 
-El generador excluye directorios ocultos, entornos, cachés y bytecode. Para evitar que un respaldo histórico termine enlazado en el catálogo, genera las fichas desde una copia limpia. Si trabajas desde una copia con respaldos, sustituye esos enlaces por una nota de exclusión antes de distribuirla.
+Genera los borradores desde una copia limpia. Antes de actualizar el wiki, conserva las mejoras editoriales, convierte los enlaces entre fichas en enlaces a páginas del wiki y apunta los enlaces a código y recursos a sus archivos en el repositorio principal. Comprueba los enlaces en la página publicada.
 
 Los entornos locales, credenciales y manuscritos privados quedan fuera del repositorio. Las dependencias instaladas en `.runtime/` no deben copiarse entre equipos.
 
 ## Distribución y carga del repositorio
 
-La distribución Git contiene las instrucciones, los scripts, las pruebas, la documentación y las versiones fijadas de las dependencias. El manifiesto del runtime documenta sus componentes. Los entornos instalados, intérpretes portables, wheels, cachés y respaldos históricos ZIP se mantienen fuera del paquete de fuentes.
+La distribución Git contiene las instrucciones, los scripts, las pruebas, los recursos de las skills y las versiones fijadas de las dependencias. El manifiesto del runtime documenta sus componentes. Los entornos instalados, intérpretes portables, wheels, cachés y respaldos históricos ZIP se mantienen fuera del paquete de fuentes.
 
 La preparación opcional de intérpretes y wheels descarga recursos externos. Consulta `python editor-en-jefe/scripts/preparar_runtime_portable.py --help` si necesitas distribuirlos. Hay recursos preparados para Linux x86_64, Windows x86_64 y macOS Intel/ARM. La ejecución nativa en Windows y macOS sigue pendiente.
 
