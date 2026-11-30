@@ -2,7 +2,7 @@
 
 ![Skills académicas: investigación y edición académica](https://raw.githubusercontent.com/wiki/claudioborja/skills-academicas/social-preview.png)
 
-La colección reúne 37 skills para preparar tesis, libros, artículos científicos y revisiones de evidencia. Puedes empezar con una tarea acotada, como revisar referencias IEEE, o coordinar varias etapas de una obra hasta la entrega en Word.
+La colección reúne 38 skills para preparar tesis, libros, artículos científicos y revisiones de evidencia. Puedes empezar con una tarea acotada, como revisar referencias IEEE, o coordinar varias etapas de una obra hasta la entrega en Word.
 
 Si ya sabes qué necesitas, invoca la skill correspondiente. Para un encargo que combina investigación, redacción o preentrega, empieza con **Editor en jefe** (`$editor-en-jefe`). El orquestador elige las especialidades, decide en qué orden intervienen y aprovecha el trabajo ya revisado.
 
@@ -12,6 +12,7 @@ Si ya sabes qué necesitas, invoca la skill correspondiente. Para un encargo que
 - Conversión de tesis en libros y redacción de artículos IMRyD.
 - Revisión sistemática Kitchenham para ingeniería de software.
 - [Revisión de alcance JBI](https://github.com/claudioborja/skills-academicas/wiki/revision-alcance-jbi) para mapear la evidencia y reportarla con PRISMA-ScR.
+- [Revisión sistemática Cochrane](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-cochrane) para sintetizar los efectos de intervenciones en salud.
 - [Revisión sistemática y metaanálisis con PRISMA](revision-sistematica-prisma/SKILL.md): PRISMA 2020, PRISMA-P, PRISMA-S y [extensiones/fuentes oficiales](revision-sistematica-prisma/references/fuentes-oficiales.md).
 - Búsqueda, verificación y consistencia de referencias APA 7 e IEEE.
 - [Verificación de resultados de investigación](verificador-resultados-investigacion/SKILL.md): controles reproducibles, revisión metodológica/interpretativa diferenciada e informe individual de cada intervención.
@@ -55,6 +56,7 @@ Consulta la [documentación en el wiki](https://github.com/claudioborja/skills-a
 | [`auditor-articulo-imryd`](https://github.com/claudioborja/skills-academicas/wiki/auditor-articulo-imryd) | Extrae señales estructurales y prepara controles de envío. |
 | [`revision-sistematica-kitchenham`](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-kitchenham) | Conduce revisiones sistemáticas de ingeniería de software con Kitchenham. |
 | [`revision-alcance-jbi`](https://github.com/claudioborja/skills-academicas/wiki/revision-alcance-jbi) | Conduce revisiones de alcance según el manual de JBI. |
+| [`revision-sistematica-cochrane`](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-cochrane) | Conduce revisiones sistemáticas de efectos de intervenciones en salud con Cochrane. |
 | [`revision-sistematica-prisma`](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-prisma) | Selecciona y aplica PRISMA y sus extensiones al reporte. |
 
 ### Evidencia, resultados y referencias

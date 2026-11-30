@@ -26,7 +26,8 @@ Leer [fuentes oficiales](references/fuentes-oficiales.md) antes de citar PRISMA 
 2. Consultar [selección de guía y extensiones](references/seleccion-guia-extension.md).
 3. Si es una revisión de alcance, usar PRISMA-ScR y respetar el método de conducción declarado. Si ese método es JBI, coordinar con [`$revision-alcance-jbi`](../revision-alcance-jbi/SKILL.md).
 4. Si es una revisión de ingeniería de software regida por Kitchenham, usar `$revision-sistematica-kitchenham`. No combinar autoridades salvo exigencia explícita y documentada del usuario, revista o institución.
-5. Si el usuario solo pide auditar un manuscrito existente, no rehacer la revisión ni cambiar criterios sin autorización.
+5. Si el método declarado es Cochrane para efectos de intervenciones en salud, coordinar la conducción con [`$revision-sistematica-cochrane`](../revision-sistematica-cochrane/SKILL.md) y aplicar PRISMA 2020 al reporte.
+6. Si el usuario solo pide auditar un manuscrito existente, no rehacer la revisión ni cambiar criterios sin autorización.
 
 ## Resultado esperado
 

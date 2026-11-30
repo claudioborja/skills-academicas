@@ -10,6 +10,7 @@ Elegir por el resultado solicitado. Las siguientes especialidades complementan a
 | Explorar temas y literatura inicial | `explorador-temas-articulos` | El protocolo elegido gobierna las revisiones posteriores. |
 | Revisión Kitchenham | `revision-sistematica-kitchenham` | Autoridad metodológica de su revisión; no importar PRISMA. |
 | Revisión de alcance conducida con JBI | [`revision-alcance-jbi`](../../revision-alcance-jbi/SKILL.md) | JBI conduce el protocolo, la búsqueda, el cribado y el mapeo. PRISMA-ScR guía el reporte. |
+| Revisión de efectos de intervenciones en salud conducida con Cochrane | [`revision-sistematica-cochrane`](../../revision-sistematica-cochrane/SKILL.md) | Cochrane guía el protocolo, la selección, la evaluación y la síntesis. PRISMA 2020 guía el reporte. |
 | Revisión reportada con PRISMA | `revision-sistematica-prisma` | PRISMA gobierna el reporte y sus extensiones; declarar aparte el método de conducción. |
 | Marco teórico y debates | `gestor-marco-teorico-estado-del-arte` | Sintetizar y relacionar literatura, no listar resúmenes. |
 | Artículo científico | `redaccion-articulo-cientifico-imryd` | Organizar el informe sin cambiar el diseño del estudio. |
