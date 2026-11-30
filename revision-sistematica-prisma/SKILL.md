@@ -30,7 +30,8 @@ Leer [fuentes oficiales](references/fuentes-oficiales.md) antes de citar PRISMA 
 6. Si el método declarado es Campbell para efectos de intervenciones sociales, coordinar con [`$revision-sistematica-campbell`](../revision-sistematica-campbell/SKILL.md) y aplicar la guía PRISMA que corresponda.
 7. Si el protocolo declara CEE para una revisión o mapa ambiental, transferir a [`$sintesis-evidencia-ambiental-cee`](../sintesis-evidencia-ambiental-cee/SKILL.md) para aplicar CEE y ROSES. Si también se declara un requisito PRISMA, documentarlo aparte.
 8. Si el protocolo declara el manual Cochrane–Campbell para una síntesis cualitativa, transferir a [`$sintesis-evidencia-cualitativa-cochrane-campbell`](../sintesis-evidencia-cualitativa-cochrane-campbell/SKILL.md) para elegir la guía de reporte del método.
-9. Si el usuario solo pide auditar un manuscrito existente, no rehacer la revisión ni cambiar criterios sin autorización.
+9. Para otras síntesis con método JBI, coordinar la conducción con [`$sintesis-evidencia-jbi`](../sintesis-evidencia-jbi/SKILL.md) y verificar la guía de reporte que corresponda al producto.
+10. Si el usuario solo pide auditar un manuscrito existente, no rehacer la revisión ni cambiar criterios sin autorización.
 
 ## Resultado esperado
 

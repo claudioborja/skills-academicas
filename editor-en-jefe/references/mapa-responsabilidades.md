@@ -9,6 +9,7 @@ Elegir por el resultado solicitado. Las siguientes especialidades complementan a
 | Transformar una tesis en libro | `convertidor-tesis-a-libro` | Cambia lector y género; conserva evidencia. |
 | Explorar temas y literatura inicial | `explorador-temas-articulos` | El protocolo elegido gobierna las revisiones posteriores. |
 | Revisión Kitchenham | `revision-sistematica-kitchenham` | Autoridad metodológica de su revisión; no importar PRISMA. |
+| Síntesis de evidencia cuya metodología es JBI | [`sintesis-evidencia-jbi`](../../sintesis-evidencia-jbi/SKILL.md) | Elige la modalidad según la pregunta y aplica el capítulo y la orientación de reporte que correspondan. |
 | Revisión de alcance conducida con JBI | [`revision-alcance-jbi`](../../revision-alcance-jbi/SKILL.md) | JBI conduce el protocolo, la búsqueda, el cribado y el mapeo. PRISMA-ScR guía el reporte. |
 | Revisión o mapa sistemático ambiental regido por CEE | [`sintesis-evidencia-ambiental-cee`](../../sintesis-evidencia-ambiental-cee/SKILL.md) | CEE guía el protocolo y la conducción. ROSES guía el reporte por producto y etapa. |
 | Síntesis cualitativa regida por el manual Cochrane–Campbell | [`sintesis-evidencia-cualitativa-cochrane-campbell`](../../sintesis-evidencia-cualitativa-cochrane-campbell/SKILL.md) | El manual guía la síntesis y el reporte según el método elegido. GRADE-CERQual evalúa la confianza por hallazgo. |

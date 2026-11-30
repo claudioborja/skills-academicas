@@ -2,7 +2,7 @@
 
 ![Skills académicas: investigación y edición académica](https://raw.githubusercontent.com/wiki/claudioborja/skills-academicas/social-preview.png)
 
-La colección reúne 41 skills para preparar tesis, libros, artículos científicos y revisiones de evidencia. Puedes empezar con una tarea acotada, como revisar referencias IEEE, o coordinar varias etapas de una obra hasta la entrega en Word.
+La colección reúne 49 skills para preparar tesis, libros, artículos científicos y revisiones de evidencia. Puedes empezar con una tarea acotada, como revisar referencias IEEE, o coordinar varias etapas de una obra hasta la entrega en Word.
 
 Si ya sabes qué necesitas, invoca la skill correspondiente. Para un encargo que combina investigación, redacción o preentrega, empieza con **Editor en jefe** (`$editor-en-jefe`). El orquestador elige las especialidades, decide en qué orden intervienen y aprovecha el trabajo ya revisado.
 
@@ -11,6 +11,7 @@ Si ya sabes qué necesitas, invoca la skill correspondiente. Para un encargo que
 - Arquitectura y continuidad de libros, tesis y manuscritos extensos.
 - Conversión de tesis en libros y redacción de artículos IMRyD.
 - Revisión sistemática Kitchenham para ingeniería de software.
+- [Síntesis de evidencia con JBI](https://github.com/claudioborja/skills-academicas/wiki/sintesis-evidencia-jbi) para elegir entre las ocho modalidades del manual.
 - [Revisión de alcance JBI](https://github.com/claudioborja/skills-academicas/wiki/revision-alcance-jbi) para mapear la evidencia y reportarla con PRISMA-ScR.
 - [Síntesis de evidencia ambiental con CEE](https://github.com/claudioborja/skills-academicas/wiki/sintesis-evidencia-ambiental-cee) para sintetizar o mapear evidencia ambiental.
 - [Síntesis de evidencia cualitativa con Cochrane–Campbell](https://github.com/claudioborja/skills-academicas/wiki/sintesis-evidencia-cualitativa-cochrane-campbell) para sintetizar experiencias y barreras.
@@ -58,6 +59,14 @@ Consulta la [documentación en el wiki](https://github.com/claudioborja/skills-a
 | [`redaccion-articulo-cientifico-imryd`](https://github.com/claudioborja/skills-academicas/wiki/redaccion-articulo-cientifico-imryd) | Planifica, redacta y revisa artículos con lógica IMRyD. |
 | [`auditor-articulo-imryd`](https://github.com/claudioborja/skills-academicas/wiki/auditor-articulo-imryd) | Extrae señales estructurales y prepara controles de envío. |
 | [`revision-sistematica-kitchenham`](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-kitchenham) | Conduce revisiones sistemáticas de ingeniería de software con Kitchenham. |
+| [`sintesis-evidencia-jbi`](https://github.com/claudioborja/skills-academicas/wiki/sintesis-evidencia-jbi) | Selecciona y coordina las ocho modalidades del manual JBI. |
+| [`revision-cualitativa-jbi`](https://github.com/claudioborja/skills-academicas/wiki/revision-cualitativa-jbi) | Sintetiza hallazgos cualitativos con metaagregación y valora su confianza con ConQual. |
+| [`revision-efectividad-jbi`](https://github.com/claudioborja/skills-academicas/wiki/revision-efectividad-jbi) | Sintetiza los efectos de intervenciones y evalúa su certeza por desenlace con GRADE. |
+| [`revision-textual-jbi`](https://github.com/claudioborja/skills-academicas/wiki/revision-textual-jbi) | Sintetiza textos narrativos, opiniones expertas y documentos de política según su procedencia y respaldo. |
+| [`revision-economica-jbi`](https://github.com/claudioborja/skills-academicas/wiki/revision-economica-jbi) | Sintetiza evaluaciones económicas y examina la transferibilidad de costos y resultados. |
+| [`revision-etiologia-riesgo-jbi`](https://github.com/claudioborja/skills-academicas/wiki/revision-etiologia-riesgo-jbi) | Sintetiza asociaciones entre exposiciones y desenlaces con atención a temporalidad y confusión. |
+| [`revision-metodos-mixtos-jbi`](https://github.com/claudioborja/skills-academicas/wiki/revision-metodos-mixtos-jbi) | Integra evidencia cuantitativa y cualitativa con el enfoque convergente de JBI. |
+| [`revision-paraguas-jbi`](https://github.com/claudioborja/skills-academicas/wiki/revision-paraguas-jbi) | Sintetiza revisiones previas y documenta su calidad y el solapamiento de estudios primarios. |
 | [`revision-alcance-jbi`](https://github.com/claudioborja/skills-academicas/wiki/revision-alcance-jbi) | Conduce revisiones de alcance según el manual de JBI. |
 | [`sintesis-evidencia-ambiental-cee`](https://github.com/claudioborja/skills-academicas/wiki/sintesis-evidencia-ambiental-cee) | Conduce revisiones y mapas sistemáticos ambientales con CEE y ROSES. |
 | [`sintesis-evidencia-cualitativa-cochrane-campbell`](https://github.com/claudioborja/skills-academicas/wiki/sintesis-evidencia-cualitativa-cochrane-campbell) | Sintetiza experiencias, barreras e implementación y evalúa la confianza con GRADE-CERQual. |
