@@ -8,14 +8,14 @@ Elegir por el resultado solicitado. Las siguientes especialidades complementan a
 | Construir o revisar una tesis | `constructor-tesis-academica` | El producto sigue siendo tesis. |
 | Transformar una tesis en libro | `convertidor-tesis-a-libro` | Cambia lector y género; conserva evidencia. |
 | Explorar temas y literatura inicial | `explorador-temas-articulos` | El protocolo elegido gobierna las revisiones posteriores. |
-| Revisión Kitchenham | `revision-sistematica-kitchenham` | Autoridad metodológica de su revisión; no importar PRISMA. |
-| Síntesis de evidencia cuya metodología es JBI | [`sintesis-evidencia-jbi`](../../sintesis-evidencia-jbi/SKILL.md) | Elige la modalidad según la pregunta y aplica el capítulo y la orientación de reporte que correspondan. |
+| Revisión de ingeniería de software conducida con Kitchenham y Charters | [`revision-sistematica-kitchenham`](../../revision-sistematica-kitchenham/SKILL.md) | Su protocolo gobierna la conducción y el informe. Aplicar los requisitos propios del método y documentar cualquier exigencia externa separada. |
+| Síntesis de evidencia cuya metodología es JBI | [`sintesis-evidencia-jbi`](../../sintesis-evidencia-jbi/SKILL.md) | Si la modalidad ya está definida, usar su skill directamente. Si está por elegir, aplicar el selector JBI y la orientación de reporte del capítulo elegido. |
 | Revisión de alcance conducida con JBI | [`revision-alcance-jbi`](../../revision-alcance-jbi/SKILL.md) | JBI conduce el protocolo, la búsqueda, el cribado y el mapeo. PRISMA-ScR guía el reporte. |
 | Revisión o mapa sistemático ambiental regido por CEE | [`sintesis-evidencia-ambiental-cee`](../../sintesis-evidencia-ambiental-cee/SKILL.md) | CEE guía el protocolo y la conducción. ROSES guía el reporte por producto y etapa. |
 | Síntesis cualitativa regida por el manual Cochrane–Campbell | [`sintesis-evidencia-cualitativa-cochrane-campbell`](../../sintesis-evidencia-cualitativa-cochrane-campbell/SKILL.md) | El manual guía la síntesis y el reporte según el método elegido. GRADE-CERQual evalúa la confianza por hallazgo. |
 | Revisión de efectos de intervenciones sociales conducida con Campbell | [`revision-sistematica-campbell`](../../revision-sistematica-campbell/SKILL.md) | Los Campbell Standards guían la conducción y el reporte, con la guía PRISMA aplicable. |
 | Revisión de efectos de intervenciones en salud conducida con Cochrane | [`revision-sistematica-cochrane`](../../revision-sistematica-cochrane/SKILL.md) | Cochrane guía el protocolo, la selección, la evaluación y la síntesis. PRISMA 2020 guía el reporte. |
-| Revisión reportada con PRISMA | `revision-sistematica-prisma` | PRISMA gobierna el reporte y sus extensiones; declarar aparte el método de conducción. |
+| Revisión reportada con PRISMA | [`revision-sistematica-prisma`](../../revision-sistematica-prisma/SKILL.md) | Aplicar la guía o extensión pertinente al reporte y registrar el método de conducción. |
 | Marco teórico y debates | `gestor-marco-teorico-estado-del-arte` | Sintetizar y relacionar literatura, no listar resúmenes. |
 | Artículo científico | `redaccion-articulo-cientifico-imryd` | Organizar el informe sin cambiar el diseño del estudio. |
 | Verificar resultados y documentar correcciones | `verificador-resultados-investigacion` | Reproduce controles y coordina revisión; no certifica validez científica ni modifica fuentes sin autorización. |
